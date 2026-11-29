@@ -626,6 +626,436 @@
     final: true
     hold: 1.8
     say: Follow for a brand new story.
+- id: chair-31-1
+  format: stickman
+  series: CHAIR 31
+  day: 1
+  day_label: NIGHT
+  meter_label: CABLE
+  place: PELL RIDGE
+  title: "I run a ski lift at night. At 3 AM, chair 31 came down with someone on it 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: room
+      time: "10:00 PM"
+      place: BOTTOM HUT
+      light: 100
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.4, action: idle, facing: 1}
+      say: "You take the night job at Pell Ridge, a little ski resort. Ten PM to six AM, in the hut at the bottom of the old chairlift. It runs all night, empty, so the cable doesn't freeze."
+    - scene: radio
+      time: "10:05 PM"
+      on: radio
+      chip: {text: "Ingrid · resort owner", cue: ingrid, y: 470}
+      radio_label: "RADIO · INGRID"
+      say:
+        - "Ingrid, who owns the resort, radios the rules."
+        - radio: "Three rules. Never stop the lift. Every chair comes down empty, and if one doesn't, don't help them off. Let it go round. And never ride the lift after dark."
+    - scene: title
+      say: "Chair 31. Night one."
+    - scene: street
+      time: "11:00 PM"
+      place: THE LIFT LINE
+      light: 99
+      stop: 0
+      snow: true
+      dark: 0.55
+      you: {light: true, facing: 1}
+      rule: {n: 1, text: Never stop the lift}
+      say: "Rule number one. Never stop the lift. If it stops in this cold, the cable freezes solid, and it won't start again till spring. Tonight's goal: keep it running until six."
+    - scene: street
+      time: "1:00 AM"
+      light: 97
+      stop: 0
+      snow: true
+      dark: 0.6
+      you: {light: true, facing: -1}
+      rule: {n: 3, text: Never ride after dark}
+      say: "Rule number three. Never ride the lift after dark. Sixty chairs swing past you, up into the black, and come back down. Every one of them empty."
+    - scene: street
+      time: "3:00 AM"
+      light: 93
+      stop: 0
+      snow: true
+      dark: 0.65
+      you: {light: true, facing: 1}
+      people: [{x: 1.1, action: idle, facing: -1, color: "#c0392b", drift: -420, cue: red}]
+      rule: {n: 2, text: "A rider? Don't help them off"}
+      heartbeat: red
+      say: "Rule number two. At three AM, chair thirty one comes down. Someone is sitting on it. A girl in an old red ski jacket, with a race number on her chest. Nobody went up tonight. Nobody."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, snow: true, dark: 0.65, you: {light: true, facing: 1}, people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b"}]}
+      question: "Let it go round or speak to her?"
+      options:
+        - {text: Let it go, cue: let}
+        - {text: Speak to her, cue: speak}
+      say: "Do you let the chair go round... or speak to her?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night two."
+
+- id: chair-31-2
+  format: stickman
+  series: CHAIR 31
+  day: 2
+  day_label: NIGHT
+  meter_label: CABLE
+  place: PELL RIDGE
+  title: "Every night at 3 AM the same girl rides my ski lift down. Then back up again 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:01 AM"
+      place: THE LIFT LINE
+      light: 92
+      stop: 0
+      snow: true
+      dark: 0.65
+      you: {light: true, facing: 1}
+      people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b"}]
+      say: "Last night, at three AM, chair thirty one came down with a girl in a red ski jacket on it. Nobody went up."
+    - scene: title
+      say: "Chair 31. Night two."
+    - scene: street
+      time: "3:02 AM"
+      light: 91
+      stop: 0
+      snow: true
+      dark: 0.65
+      you: {light: true, facing: 1}
+      people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b", drift: 520, cue: up}]
+      say: "You speak to her. Are you okay? She looks at you. Her lips are blue. She holds up a ski pass, and whispers, I still have my run. Then the chair swings round, and carries her back up into the dark."
+    - scene: map
+      time: "3:10 AM"
+      place: LIFT MAP
+      light: 90
+      route: [[0.5, 0.95], [0.5, 0.15]]
+      route_cue: 0
+      route_end: top
+      stops:
+        - {x: 0.5, y: 0.85, label: "Bottom hut · you", cue: hut}
+        - {x: 0.5, y: 0.5, label: "Chair 31", ghost: true, cue: chair}
+        - {x: 0.5, y: 0.15, label: "Top station · the race run", cue: top}
+      say: "Tonight's goal: find out who she is. You watch the lift map. Chair thirty one goes all the way up to the top station, past the start of the old race run, and comes back down. With her still on it. Every single lap."
+    - scene: room
+      time: "6:00 AM"
+      place: BOTTOM HUT
+      light: 88
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: scared, facing: 1}
+      heartbeat: bib
+      say: "At dawn, chair thirty one comes down empty. But on the seat, frozen to the metal, is a paper race bib. Number seven. Pell Ridge Cup. Nineteen seventy six."
+    - scene: choice
+      time: "6:01 AM"
+      base: {scene: room, wall: "#5a6a78", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.45, action: scared, facing: 1}}
+      question: "Ask Ingrid or search the old hut?"
+      options:
+        - {text: Ask Ingrid, cue: ask}
+        - {text: Search, cue: search}
+      say: "Do you ask Ingrid... or search the old hut yourself?"
+    - scene: endcard
+      time: "6:01 AM"
+      hold: 1.6
+      say: "Follow for night three."
+
+- id: chair-31-3
+  format: stickman
+  series: CHAIR 31
+  day: 3
+  day_label: NIGHT
+  meter_label: CABLE
+  place: BOTTOM HUT
+  title: "I found out who rides chair 31 on my ski lift every night. She went up in 1976 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: room
+      recap: true
+      time: "6:01 AM"
+      place: BOTTOM HUT
+      light: 98
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: scared, facing: 1}
+      say: "Last night, the girl on chair thirty one said she still had her run, and left a race bib from nineteen seventy six."
+    - scene: title
+      say: "Chair 31. Night three."
+    - scene: radio
+      time: "10:05 PM"
+      on: radio
+      chip: {text: "Ingrid · resort owner", cue: ingrid, y: 470}
+      radio_label: "RADIO · INGRID"
+      say:
+        - "Tonight's goal: find out who she was. You ask Ingrid. The radio is quiet for a long time."
+        - radio: "Lena Vos. Nineteen seventy six. A storm stopped the lift at night, with her on chair thirty one. At dawn, the chair came down empty. Just follow the rules."
+    - scene: map
+      time: "10:20 PM"
+      place: OLD RACE POSTER
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: winner
+      stops:
+        - {x: 0.3, y: 0.85, label: "Pell Ridge Cup · 1976", cue: cup}
+        - {x: 0.3, y: 0.65, label: "No. 7 · Lena Vos · favourite", ghost: true, cue: lena}
+        - {x: 0.3, y: 0.45, label: "Winner · No. 12 · Ingrid Holm", cue: winner}
+      say: "On the hut wall hangs an old race poster. Pell Ridge Cup, nineteen seventy six. Number seven, Lena Vos, the favourite. The race was the morning after the storm. And the winner, written in pen, number twelve. Ingrid Holm."
+    - scene: street
+      time: "3:00 AM"
+      place: THE LIFT LINE
+      light: 93
+      stop: 0
+      snow: {n: 120, speed: 1.4, wind: 0.5}
+      dark: 0.7
+      you: {light: true, facing: 1}
+      people: [{x: 1.1, action: idle, facing: -1, color: "#c0392b", drift: -420, cue: again}]
+      heartbeat: again
+      say: "At three AM, chair thirty one comes down again. Lena looks straight at the poster in your window, and then at you. She doesn't say a word."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, snow: true, dark: 0.7, you: {light: true, facing: 1}, people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b"}]}
+      question: "Ask Ingrid about the race or check the lift log?"
+      options:
+        - {text: Ask Ingrid, cue: ask}
+        - {text: The lift log, cue: log}
+      say: "Do you ask Ingrid about the race... or check the old lift log?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night four."
+
+- id: chair-31-4
+  format: stickman
+  series: CHAIR 31
+  day: 4
+  day_label: NIGHT
+  meter_label: CABLE
+  place: BOTTOM HUT
+  title: "The 1976 ski lift log shows who stopped the lift with the girl still on it 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: map
+      recap: true
+      time: "3:01 AM"
+      place: OLD RACE POSTER
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: lena
+      stops:
+        - {x: 0.3, y: 0.85, label: "Pell Ridge Cup · 1976", cue: lena}
+        - {x: 0.3, y: 0.65, label: "No. 7 · Lena Vos", ghost: true, cue: lena}
+        - {x: 0.3, y: 0.45, label: "Winner · Ingrid Holm", cue: lena}
+      say: "Last time, you learned Lena was the favourite in the nineteen seventy six race. And Ingrid won it."
+    - scene: title
+      say: "Chair 31. Night four."
+    - scene: inventory
+      time: "10:30 PM"
+      place: BOTTOM HUT
+      light: 99
+      items:
+        - {icon: key, count: 1, label: cabinet key, cue: key}
+        - {icon: flashlight, count: 1, label: torch, cue: torch}
+      total: {text: "LIFT LOG 1976", cue: log}
+      say: "Tonight's goal: read the lift log for that night. Behind the old cabinet, under a pile of broken goggles and dusty ski passes, you find it. Lift log, nineteen seventy six."
+    - scene: map
+      time: "10:40 PM"
+      place: LIFT LOG · 1976
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: holm
+      stops:
+        - {x: 0.3, y: 0.85, label: "11:40 PM · light snow, wind calm", cue: calm}
+        - {x: 0.3, y: 0.65, label: "11:52 PM · lift stopped by hand", ghost: true, cue: hand}
+        - {x: 0.3, y: 0.45, label: "Operator · I. Holm", ghost: true, cue: holm}
+      say: "Eleven forty PM. Light snow. Wind calm. There was no storm. Eleven fifty two. Lift stopped, by hand. Night operator, I. Holm. You read it three times, just to be sure."
+    - scene: room
+      time: "10:50 PM"
+      place: BOTTOM HUT
+      light: 97
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: scared, facing: 1}
+      heartbeat: rules
+      say: "Ingrid was the night operator. She stopped the lift, with her rival on it, the night before the race. And every rule she gave you keeps Lena going round and round. Never ride. Never help them off. For fifty years, Ingrid made sure nobody ever let Lena finish her run."
+    - scene: choice
+      time: "10:51 PM"
+      base: {scene: room, wall: "#5a6a78", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.45, action: scared, facing: 1}}
+      question: "Confront Ingrid or help Lena tonight?"
+      options:
+        - {text: Confront her, cue: confront}
+        - {text: Help Lena, cue: help}
+      say: "Do you confront Ingrid... or help Lena tonight?"
+    - scene: endcard
+      time: "10:51 PM"
+      hold: 1.6
+      say: "Follow for night five."
+
+- id: chair-31-5
+  format: stickman
+  series: CHAIR 31
+  day: 5
+  day_label: NIGHT
+  meter_label: CABLE
+  place: PELL RIDGE
+  title: "I told the ski resort owner I knew what she did in 1976. Then she cut the power 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: room
+      recap: true
+      time: "10:51 PM"
+      place: BOTTOM HUT
+      light: 98
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: scared, facing: 1}
+      say: "Last time, the old lift log showed Ingrid stopped the lift by hand in nineteen seventy six, with Lena on it."
+    - scene: title
+      say: "Chair 31. Night five."
+    - scene: radio
+      time: "11:00 PM"
+      on: radio
+      chip: {text: "Ingrid · resort owner", cue: ingrid, y: 470}
+      radio_label: "RADIO · INGRID"
+      say:
+        - "You radio Ingrid, and read her the log. Silence. Then her voice goes cold."
+        - radio: "I only meant to scare her. Just one cold night. I came back at dawn, and the chair was empty. You'll keep the rules. Or you'll lose this job."
+    - scene: street
+      time: "2:55 AM"
+      place: THE LIFT LINE
+      light: [90, 40]
+      stop: 0
+      snow: {n: 120, speed: 1.4, wind: 0.5}
+      dark: 0.75
+      you: {light: true, facing: 1}
+      sfx: [{name: boom, at: groans, gain: 0.5}]
+      shake_at: [groans]
+      say: "Tonight's goal: keep the lift alive. At two fifty five, the cable groans. The lift is slowing down. Somebody has switched off the main power from the resort office. Ingrid is stopping it again."
+    - scene: street
+      time: "3:00 AM"
+      light: 38
+      stop: 0
+      snow: {n: 120, speed: 1.4, wind: 0.5}
+      dark: 0.8
+      you: {light: true, facing: 1}
+      people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b", cue: lena}]
+      heartbeat: lena
+      say: "You throw the emergency switch. The old backup motor coughs, and catches. The chairs crawl on. And chair thirty one stops right in front of you. Lena looks at you, and at the empty seat beside her."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, snow: true, dark: 0.8, you: {light: true, facing: 1}, people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b"}]}
+      question: "Ride up with her or stay at the hut?"
+      options:
+        - {text: Ride up, cue: ride}
+        - {text: Stay, cue: stay}
+      say: "Do you break rule three and ride up with her... or stay at the hut?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for the last night."
+
+- id: chair-31-6
+  format: stickman
+  series: CHAIR 31
+  day: 6
+  day_label: NIGHT
+  meter_label: CABLE
+  place: PELL RIDGE
+  title: "I rode the ski lift at 3 AM with a girl who'd been waiting since 1976 for her last run 🎿"
+  tags: [stickman, animation, horror, story, ski, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:01 AM"
+      place: THE LIFT LINE
+      light: 38
+      stop: 0
+      snow: true
+      dark: 0.8
+      you: {light: true, facing: 1}
+      people: [{x: 0.68, action: idle, facing: -1, color: "#c0392b"}]
+      say: "Last time, Ingrid tried to stop the lift again, and Lena waited for you on chair thirty one."
+    - scene: title
+      say: "Chair 31. The last night."
+    - scene: street
+      time: "3:02 AM"
+      place: CHAIR 31
+      light: 37
+      rooftop: true
+      pace: walk
+      speed: 120
+      snow: {n: 120, speed: 1.2, wind: 0.6}
+      dark: 0.7
+      you: {light: true}
+      say: "Tonight's goal: get her to the top. You sit down beside her, and the chair lifts you into the dark. The snow blows sideways. She doesn't speak. She just holds her ski pass tight, the whole way up."
+    - scene: street
+      time: "3:14 AM"
+      place: TOP STATION
+      light: 36
+      stop: 0
+      snow: true
+      dark: 0.6
+      you: {light: true, facing: 1}
+      people: [{x: 0.7, action: run, facing: 1, color: "#c0392b", drift: 600, cue: pushes}]
+      sfx: [{name: whoosh, at: pushes, gain: 0.8}]
+      say: "At the top station, she steps off. Clicks into a pair of old wooden skis. Looks back at you, and smiles. Then she pushes off down the race run, fast and clean, in the moonlight."
+    - scene: room
+      time: "6:30 AM"
+      place: BOTTOM HUT
+      light: 35
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      say: "In the morning, the race clock at the bottom shows a time from three fourteen AM. A new course record. By number seven."
+    - scene: room
+      time: "7:00 AM"
+      light: 34
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#5a5a6a", cue: ingrid}]
+      heartbeat: trophy
+      say: "Ingrid comes in, old and grey. She looks at the clock for a long time. Then she puts the resort keys on your desk, and next to them, her nineteen seventy six trophy. And she walks out into the snow."
+    - scene: choice
+      time: "7:01 AM"
+      base: {scene: room, wall: "#5a6a78", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.35, action: idle, facing: 1}}
+      question: "Tell everyone or keep her secret?"
+      options:
+        - {text: Tell everyone, cue: tell}
+        - {text: Keep it, cue: keep}
+      say: "So. Do you tell everyone what Ingrid did... or keep her secret?"
+    - scene: endcard
+      time: "7:01 AM"
+      final: true
+      hold: 1.8
+      say: "Follow for a brand new story."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
