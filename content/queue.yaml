@@ -15,120 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: single-fare-2
-  format: stickman
-  series: SINGLE FARE
-  day: 2
-  day_label: NIGHT
-  meter_label: FUEL
-  place: GWYN FERRY
-  title: The woman on the night ferry paid with a coin from 1952. Nobody has lived on that side since 1953 ⛴️
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - ferry
-  - mystery
-  shots:
-  - scene: street
-    recap: true
-    time: 3:01 AM
-    place: MORFA SLIPWAY
-    light: 93
-    stop: 0
-    sea: true
-    dark: 0.65
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#8a8f96'
-    say: Last night, at three AM, a woman in a grey coat asked for a return. And you're only allowed to sell her a single.
-  - scene: title
-    say: Single Fare. Night two.
-  - scene: street
-    time: 3:05 AM
-    place: MID-RIVER
-    light: 92
-    pace: walk
-    speed: 60
-    sea: true
-    dark: 0.65
-    fog:
-      top: 0.6
-      density: 0.5
-      color: '#8e9aa4'
-    you:
-      light: true
-    people:
-    - x: 0.75
-      action: idle
-      facing: 1
-      color: '#8a8f96'
-    say: You sell her a single. She pays with a big old silver coin, dated nineteen fifty two. The whole way across, she stands at the rail, staring up at the wheelhouse. She doesn't blink.
-  - scene: street
-    time: 3:20 AM
-    place: PENTIR SLIPWAY
-    light: 90
-    stop: 0
-    sea: true
-    dark: 0.6
-    fog:
-      top: 0.6
-      density: 0.5
-      color: '#8e9aa4'
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.6
-      action: walk
-      facing: 1
-      color: '#8a8f96'
-      drift: 300
-      fade: fog
-    say: 'At Pentir, she walks up the ramp into the fog, and she''s gone. Tonight''s goal: find out who she is. Because the next night, at three, she''s back on the Morfa side. Waiting under the lamp.'
-  - scene: room
-    time: 6:10 AM
-    place: FERRY OFFICE
-    light: 88
-    wall: '#4f6470'
-    furniture: false
-    desk: true
-    clock: true
-    you:
-      x: 0.45
-      action: scared
-      facing: 1
-    heartbeat: flood
-    say: In the ferry office, an old map on the wall. Morfa used to be a village. In nineteen fifty three, a flood took every house. Nobody has lived there since.
-  - scene: choice
-    time: 6:11 AM
-    base:
-      scene: room
-      wall: '#4f6470'
-      furniture: false
-      desk: true
-      clock: true
-      you:
-        x: 0.45
-        action: scared
-        facing: 1
-    question: Ask Bryn or read the old logbook?
-    options:
-    - text: Ask Bryn
-      cue: ask
-    - text: The logbook
-      cue: logbook
-    say: Do you ask Captain Bryn... or read the ferry's old logbook?
-  - scene: endcard
-    time: 6:11 AM
-    hold: 1.6
-    say: Follow for night three.
 - id: single-fare-3
   format: stickman
   series: SINGLE FARE
@@ -660,85 +546,141 @@
   day_label: NIGHT
   meter_label: TORCH
   place: SALTMOUTH AQUARIUM
-  title: "I'm the night keeper at an old aquarium. Something in Tank 7 taps on the glass 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: I'm the night keeper at an old aquarium. Something in Tank 7 taps on the glass 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: hallway
-      time: "10:00 PM"
-      place: THE TANK HALL
-      light: 100
-      lights: "on"
-      wall: "#2f6f86"
-      floor: "#123a48"
-      carpet: "#1c5468"
-      ceiling: "#0e2630"
-      exit_color: "#8fe0ff"
-      say: "You take the night job at the old Saltmouth Aquarium. Ten PM to six AM. Long blue halls of glowing tanks, and one in the basement that nobody visits. Tank Seven."
-    - scene: radio
-      time: "10:05 PM"
-      on: phone
-      chip: {text: "Dr. Okoro · curator", cue: okoro, y: 470}
-      radio_label: "PHONE · DR. OKORO"
-      say:
-        - "Dr. Okoro, the curator, phones with the rules."
-        - radio: "Three rules. The lights in the Tank Seven room stay on all night. Feed it at midnight through the hatch, and never look into the water. And if it taps on the glass, never tap back."
-    - scene: title
-      say: "Tank Seven. Night one."
-    - scene: room
-      time: "11:00 PM"
-      place: TANK SEVEN
-      light: 99
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.3
-      you: {x: 0.3, action: idle, facing: 1}
-      rule: {n: 1, text: Tank 7 lights on all night}
-      say: "Rule number one. The lights in the Tank Seven room stay on all night. It's a bare concrete room. One huge dark window of murky water. Tonight's goal: get to six."
-    - scene: room
-      time: "12:00 AM"
-      light: 98
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.3
-      you: {x: 0.55, action: scared, facing: 1}
-      rule: {n: 2, text: "Feed at 12. Never look in"}
-      sfx: [{name: whoosh, at: yanked, gain: 0.7}]
-      shake_at: [yanked]
-      say: "Rule number two. At midnight, you tip a bucket of herring through the hatch, eyes shut. Something takes the bucket. It's yanked right out of your hands."
-    - scene: room
-      time: "3:00 AM"
-      light: 94
-      wall: "#1e4654"
+  - scene: hallway
+    time: 10:00 PM
+    place: THE TANK HALL
+    light: 100
+    lights: 'on'
+    wall: '#2f6f86'
+    floor: '#123a48'
+    carpet: '#1c5468'
+    ceiling: '#0e2630'
+    exit_color: '#8fe0ff'
+    say: You take the night job at the old Saltmouth Aquarium. Ten PM to six AM. Long blue halls of glowing tanks, and one in the basement that nobody visits. Tank Seven.
+  - scene: radio
+    time: 10:05 PM
+    true: phone
+    chip:
+      text: Dr. Okoro · curator
+      cue: okoro
+      y: 470
+    radio_label: PHONE · DR. OKORO
+    say:
+    - Dr. Okoro, the curator, phones with the rules.
+    - radio: Three rules. The lights in the Tank Seven room stay on all night. Feed it at midnight through the hatch, and never look into the water. And if it taps on the glass, never tap back.
+  - scene: title
+    say: Tank Seven. Night one.
+  - scene: room
+    time: 11:00 PM
+    place: TANK SEVEN
+    light: 99
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.3
+    you:
+      x: 0.3
+      action: idle
+      facing: 1
+    rule:
+      n: 1
+      text: Tank 7 lights on all night
+    say: 'Rule number one. The lights in the Tank Seven room stay on all night. It''s a bare concrete room. One huge dark window of murky water. Tonight''s goal: get to six.'
+  - scene: room
+    time: 12:00 AM
+    light: 98
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.3
+    you:
+      x: 0.55
+      action: scared
+      facing: 1
+    rule:
+      n: 2
+      text: Feed at 12. Never look in
+    sfx:
+    - name: whoosh
+      at: yanked
+      gain: 0.7
+    shake_at:
+    - yanked
+    say: Rule number two. At midnight, you tip a bucket of herring through the hatch, eyes shut. Something takes the bucket. It's yanked right out of your hands.
+  - scene: room
+    time: 3:00 AM
+    light: 94
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.45
+    you:
+      x: 0.3
+      action: scared
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.55
+      color: '#e8f4d0'
+      cue: eye
+      n: 1
+    rule:
+      n: 3
+      text: Never tap back
+    sfx:
+    - name: knock
+      at: tap
+      gain: 0.7
+    - name: knock
+      at: 80%
+      gain: 0.7
+    heartbeat: eye
+    say: Rule number three. At three AM, it taps on the glass. Tap, tap. A pause. Tap, tap. Then, in the murk, one pale eye opens. It's as big as a dinner plate.
+  - scene: choice
+    time: 3:01 AM
+    base:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
       dark: 0.45
-      you: {x: 0.3, action: scared, facing: 1}
-      window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", cue: eye, n: 1}]
-      rule: {n: 3, text: Never tap back}
-      sfx: [{name: knock, at: tap, gain: 0.7}, {name: knock, at: "80%", gain: 0.7}]
-      heartbeat: eye
-      say: "Rule number three. At three AM, it taps on the glass. Tap, tap. A pause. Tap, tap. Then, in the murk, one pale eye opens. It's as big as a dinner plate."
-    - scene: choice
-      time: "3:01 AM"
-      base: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.45, you: {x: 0.3, action: scared, facing: 1}, window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1}]}
-      question: "Tap back or leave the room?"
-      options:
-        - {text: Tap back, cue: tap}
-        - {text: Leave, cue: leave}
-      say: "Do you tap back... or leave the room?"
-    - scene: endcard
-      time: "3:01 AM"
-      hold: 1.6
-      say: "Follow for night two."
-
+      you:
+        x: 0.3
+        action: scared
+        facing: 1
+      window_lights:
+      - x: 0.5
+        y: 0.55
+        color: '#e8f4d0'
+        n: 1
+    question: Tap back or leave the room?
+    options:
+    - text: Tap back
+      cue: tap
+    - text: Leave
+      cue: leave
+    say: Do you tap back... or leave the room?
+  - scene: endcard
+    time: 3:01 AM
+    hold: 1.6
+    say: Follow for night two.
 - id: tank-seven-2
   format: stickman
   series: TANK SEVEN
@@ -746,70 +688,136 @@
   day_label: NIGHT
   meter_label: TORCH
   place: SALTMOUTH AQUARIUM
-  title: "The aquarium's 1979 logbook says nobody knows what lives in Tank 7 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: The aquarium's 1979 logbook says nobody knows what lives in Tank 7 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: room
-      recap: true
-      time: "3:01 AM"
-      place: TANK SEVEN
-      light: 93
-      wall: "#1e4654"
+  - scene: room
+    recap: true
+    time: 3:01 AM
+    place: TANK SEVEN
+    light: 93
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.45
+    you:
+      x: 0.3
+      action: scared
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.55
+      color: '#e8f4d0'
+      n: 1
+    say: Last night, something in Tank Seven tapped on the glass, and opened one giant eye.
+  - scene: title
+    say: Tank Seven. Night two.
+  - scene: map
+    time: 10:00 PM
+    place: LOGBOOK · TANK 7
+    light: 100
+    route:
+    - - 0.3
+      - 0.98
+    - - 0.3
+      - 0.2
+    route_cue: 0
+    route_end: crane
+    stops:
+    - x: 0.3
+      y: 0.85
+      label: 1979 · from a trawler net
+      cue: net
+    - x: 0.3
+      y: 0.65
+      label: 'Species: unknown'
+      ghost: true
+      cue: unknown
+    - x: 0.3
+      y: 0.45
+      label: 1986 · keeper Crane. Tank closed.
+      cue: crane
+    say: 'You left the room. Tonight''s goal: find out what''s in there. The old logbook. Nineteen seventy nine, brought up in a trawler net. Species, unknown. Nineteen eighty six, keeper Crane. Tank closed. Nothing after that. Not one visitor in forty years.'
+  - scene: room
+    time: 12:00 AM
+    place: TANK SEVEN
+    light: 96
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.3
+    you:
+      x: 0.55
+      action: idle
+      facing: 1
+    say: At midnight, you feed it again, eyes shut. This time, the bucket isn't snatched. A moment later, it's pushed gently back through the hatch. Empty, and rinsed clean.
+  - scene: cctv
+    time: 3:00 AM
+    cam: CAM 07 · TANK SEVEN
+    light: 92
+    view:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
-      dark: 0.45
-      you: {x: 0.3, action: scared, facing: 1}
-      window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1}]
-      say: "Last night, something in Tank Seven tapped on the glass, and opened one giant eye."
-    - scene: title
-      say: "Tank Seven. Night two."
-    - scene: map
-      time: "10:00 PM"
-      place: LOGBOOK · TANK 7
-      light: 100
-      route: [[0.3, 0.98], [0.3, 0.2]]
-      route_cue: 0
-      route_end: crane
-      stops:
-        - {x: 0.3, y: 0.85, label: "1979 · from a trawler net", cue: net}
-        - {x: 0.3, y: 0.65, label: "Species: unknown", ghost: true, cue: unknown}
-        - {x: 0.3, y: 0.45, label: "1986 · keeper Crane. Tank closed.", cue: crane}
-      say: "You left the room. Tonight's goal: find out what's in there. The old logbook. Nineteen seventy nine, brought up in a trawler net. Species, unknown. Nineteen eighty six, keeper Crane. Tank closed. Nothing after that. Not one visitor in forty years."
-    - scene: room
-      time: "12:00 AM"
-      place: TANK SEVEN
-      light: 96
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.3
-      you: {x: 0.55, action: idle, facing: 1}
-      say: "At midnight, you feed it again, eyes shut. This time, the bucket isn't snatched. A moment later, it's pushed gently back through the hatch. Empty, and rinsed clean."
-    - scene: cctv
-      time: "3:00 AM"
-      cam: "CAM 07 · TANK SEVEN"
-      light: 92
-      view: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: [[0.3, 0], [0.9, dark]], window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1, cue: dark}]}
-      sfx: [{name: click, at: switch, gain: 0.7}]
-      heartbeat: dark
-      say: "At three AM, you watch on the camera. A long grey arm slides out of the feeding hatch. It feels along the wall, finds the light switch, and flicks it off. The room goes dark."
-    - scene: choice
-      time: "3:01 AM"
-      base: {scene: cctv, cam: "CAM 07 · TANK SEVEN", view: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.9, window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1}]}}
-      question: "Turn the light back on or leave it dark?"
-      options:
-        - {text: Light on, cue: on}
-        - {text: Leave it dark, cue: dark}
-      say: "Do you go down and turn the light back on... or leave it dark?"
-    - scene: endcard
-      time: "3:01 AM"
-      hold: 1.6
-      say: "Follow for night three."
-
+      dark:
+      - - 0.3
+        - 0
+      - - 0.9
+        - dark
+      window_lights:
+      - x: 0.5
+        y: 0.55
+        color: '#e8f4d0'
+        n: 1
+        cue: dark
+    sfx:
+    - name: click
+      at: switch
+      gain: 0.7
+    heartbeat: dark
+    say: At three AM, you watch on the camera. A long grey arm slides out of the feeding hatch. It feels along the wall, finds the light switch, and flicks it off. The room goes dark.
+  - scene: choice
+    time: 3:01 AM
+    base:
+      scene: cctv
+      cam: CAM 07 · TANK SEVEN
+      view:
+        scene: room
+        wall: '#1e4654'
+        window_view: tank
+        door: false
+        furniture: false
+        desk: false
+        dark: 0.9
+        window_lights:
+        - x: 0.5
+          y: 0.55
+          color: '#e8f4d0'
+          n: 1
+    question: Turn the light back on or leave it dark?
+    options:
+    - text: Light on
+      cue: true
+    - text: Leave it dark
+      cue: dark
+    say: Do you go down and turn the light back on... or leave it dark?
+  - scene: endcard
+    time: 3:01 AM
+    hold: 1.6
+    say: Follow for night three.
 - id: tank-seven-3
   format: stickman
   series: TANK SEVEN
@@ -817,65 +825,127 @@
   day_label: NIGHT
   meter_label: TORCH
   place: SALTMOUTH AQUARIUM
-  title: "I left Tank 7 in the dark like it wanted. Then I found the old keeper's notebook 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: I left Tank 7 in the dark like it wanted. Then I found the old keeper's notebook 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: cctv
-      recap: true
-      time: "3:01 AM"
-      cam: "CAM 07 · TANK SEVEN"
-      light: 98
-      view: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.9, window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1}]}
-      say: "Last time, a long arm came out of Tank Seven, and switched off the light."
-    - scene: title
-      say: "Tank Seven. Night three."
-    - scene: room
-      time: "3:05 AM"
-      place: TANK SEVEN
-      light: 97
-      wall: "#1e4654"
+  - scene: cctv
+    recap: true
+    time: 3:01 AM
+    cam: CAM 07 · TANK SEVEN
+    light: 98
+    view:
+      scene: room
+      wall: '#1e4654'
+      window_view: tank
+      door: false
+      furniture: false
+      desk: false
+      dark: 0.9
+      window_lights:
+      - x: 0.5
+        y: 0.55
+        color: '#e8f4d0'
+        n: 1
+    say: Last time, a long arm came out of Tank Seven, and switched off the light.
+  - scene: title
+    say: Tank Seven. Night three.
+  - scene: room
+    time: 3:05 AM
+    place: TANK SEVEN
+    light: 97
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.85
+    you:
+      x: 0.3
+      action: idle
+      facing: 1
+    window_lights:
+    - x: 0.3
+      y: 0.4
+      color: '#7fe3ff'
+      n: 6
+      drift: 0.3
+      cue: glow
+    say: You leave it dark. And in the dark, something changes. No tapping. Instead, little blue lights glow and drift behind the glass, like it's finally calm. You can hear it breathing, slow and deep, like something falling asleep.
+  - scene: radio
+    time: 9:00 AM
+    true: phone
+    chip:
+      text: Dr. Okoro · curator
+      cue: okoro
+      y: 470
+    radio_label: PHONE · DR. OKORO
+    say:
+    - 'Tonight''s goal: find out where the rules came from. You phone Dr. Okoro.'
+    - radio: They were here before me. From Crane's old notebook. I never asked why. It's in the bottom drawer, if you want it.
+  - scene: map
+    time: 10:00 PM
+    place: CRANE'S NOTEBOOK
+    light: 96
+    route:
+    - - 0.3
+      - 0.98
+    - - 0.3
+      - 0.2
+    route_cue: 0
+    route_end: hides
+    stops:
+    - x: 0.3
+      y: 0.85
+      label: Lights on. It hates the light.
+      cue: hates
+    - x: 0.3
+      y: 0.65
+      label: Two taps = it's scared
+      cue: scared
+    - x: 0.3
+      y: 0.45
+      label: Bang back and it hides. Good.
+      ghost: true
+      cue: hides
+    heartbeat: hides
+    say: In Crane's handwriting. Lights on. It hates the light. Two taps means it's scared. Bang the glass back, and it hides. Good. The rules weren't to keep you safe. They were to keep it frightened.
+  - scene: choice
+    time: 10:01 PM
+    base:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
       dark: 0.85
-      you: {x: 0.3, action: idle, facing: 1}
-      window_lights: [{x: 0.3, y: 0.4, color: "#7fe3ff", n: 6, drift: 0.3, cue: glow}]
-      say: "You leave it dark. And in the dark, something changes. No tapping. Instead, little blue lights glow and drift behind the glass, like it's finally calm. You can hear it breathing, slow and deep, like something falling asleep."
-    - scene: radio
-      time: "9:00 AM"
-      on: phone
-      chip: {text: "Dr. Okoro · curator", cue: okoro, y: 470}
-      radio_label: "PHONE · DR. OKORO"
-      say:
-        - "Tonight's goal: find out where the rules came from. You phone Dr. Okoro."
-        - radio: "They were here before me. From Crane's old notebook. I never asked why. It's in the bottom drawer, if you want it."
-    - scene: map
-      time: "10:00 PM"
-      place: CRANE'S NOTEBOOK
-      light: 96
-      route: [[0.3, 0.98], [0.3, 0.2]]
-      route_cue: 0
-      route_end: hides
-      stops:
-        - {x: 0.3, y: 0.85, label: "Lights on. It hates the light.", cue: hates}
-        - {x: 0.3, y: 0.65, label: "Two taps = it's scared", cue: scared}
-        - {x: 0.3, y: 0.45, label: "Bang back and it hides. Good.", ghost: true, cue: hides}
-      heartbeat: hides
-      say: "In Crane's handwriting. Lights on. It hates the light. Two taps means it's scared. Bang the glass back, and it hides. Good. The rules weren't to keep you safe. They were to keep it frightened."
-    - scene: choice
-      time: "10:01 PM"
-      base: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.85, you: {x: 0.3, action: idle, facing: 1}, window_lights: [{x: 0.3, y: 0.4, color: "#7fe3ff", n: 6, drift: 0.3}]}
-      question: "Sit with it or tell Dr. Okoro?"
-      options:
-        - {text: Sit with it, cue: sit}
-        - {text: Tell Okoro, cue: tell}
-      say: "Do you sit with it in the dark... or tell Dr. Okoro?"
-    - scene: endcard
-      time: "10:01 PM"
-      hold: 1.6
-      say: "Follow for night four."
-
+      you:
+        x: 0.3
+        action: idle
+        facing: 1
+      window_lights:
+      - x: 0.3
+        y: 0.4
+        color: '#7fe3ff'
+        n: 6
+        drift: 0.3
+    question: Sit with it or tell Dr. Okoro?
+    options:
+    - text: Sit with it
+      cue: sit
+    - text: Tell Okoro
+      cue: tell
+    say: Do you sit with it in the dark... or tell Dr. Okoro?
+  - scene: endcard
+    time: 10:01 PM
+    hold: 1.6
+    say: Follow for night four.
 - id: tank-seven-4
   format: stickman
   series: TANK SEVEN
@@ -883,75 +953,149 @@
   day_label: NIGHT
   meter_label: TORCH
   place: TANK SEVEN
-  title: "I sat in the dark with the thing in Tank 7. It showed me what it was hiding 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: I sat in the dark with the thing in Tank 7. It showed me what it was hiding 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: map
-      recap: true
-      time: "10:01 PM"
-      place: CRANE'S NOTEBOOK
-      light: 98
-      route: [[0.3, 0.98], [0.3, 0.2]]
-      route_cue: 0
-      route_end: hides
-      stops:
-        - {x: 0.3, y: 0.85, label: "Lights on. It hates the light.", cue: hides}
-        - {x: 0.3, y: 0.65, label: "Two taps = it's scared", cue: hides}
-        - {x: 0.3, y: 0.45, label: "Bang back and it hides. Good.", ghost: true, cue: hides}
-      say: "Last time, Crane's notebook showed the rules were made to keep the thing in Tank Seven frightened."
-    - scene: title
-      say: "Tank Seven. Night four."
-    - scene: room
-      time: "3:00 AM"
-      place: TANK SEVEN
-      light: 97
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.85
-      you: {x: 0.35, action: sit, facing: 1}
-      window_lights: [{x: 0.5, y: 0.55, color: "#e8f4d0", n: 1, cue: close}, {x: 0.3, y: 0.4, color: "#7fe3ff", n: 6, drift: 0.3}]
-      say: "Tonight's goal: earn its trust. You sit on the cold floor, in the dark, and wait. After an hour, the big eye comes close. A grey arm spreads out flat on the glass. Like a hand. It doesn't hurt you. It just waits."
-    - scene: room
-      time: "3:20 AM"
-      light: 96
-      wall: "#1e4654"
+  - scene: map
+    recap: true
+    time: 10:01 PM
+    place: CRANE'S NOTEBOOK
+    light: 98
+    route:
+    - - 0.3
+      - 0.98
+    - - 0.3
+      - 0.2
+    route_cue: 0
+    route_end: hides
+    stops:
+    - x: 0.3
+      y: 0.85
+      label: Lights on. It hates the light.
+      cue: hides
+    - x: 0.3
+      y: 0.65
+      label: Two taps = it's scared
+      cue: hides
+    - x: 0.3
+      y: 0.45
+      label: Bang back and it hides. Good.
+      ghost: true
+      cue: hides
+    say: Last time, Crane's notebook showed the rules were made to keep the thing in Tank Seven frightened.
+  - scene: title
+    say: Tank Seven. Night four.
+  - scene: room
+    time: 3:00 AM
+    place: TANK SEVEN
+    light: 97
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.85
+    you:
+      x: 0.35
+      action: sit
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.55
+      color: '#e8f4d0'
+      n: 1
+      cue: close
+    - x: 0.3
+      y: 0.4
+      color: '#7fe3ff'
+      n: 6
+      drift: 0.3
+    say: 'Tonight''s goal: earn its trust. You sit on the cold floor, in the dark, and wait. After an hour, the big eye comes close. A grey arm spreads out flat on the glass. Like a hand. It doesn''t hurt you. It just waits.'
+  - scene: room
+    time: 3:20 AM
+    light: 96
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.8
+    you:
+      x: 0.45
+      action: idle
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.75
+      color: '#fff2b0'
+      n: 1
+      cue: egg
+    heartbeat: egg
+    say: Then it moves aside. In the sand at the bottom of the tank, half buried, there's something round and pale. Glowing softly. An egg, as big as a football. And it's moving.
+  - scene: map
+    time: 3:30 AM
+    place: TANK 7 PLAN
+    light: 95
+    route:
+    - - 0.3
+      - 0.8
+    - - 0.8
+      - 0.8
+    - - 0.8
+      - 0.2
+    route_cue: 0
+    route_end: harbour
+    stops:
+    - x: 0.3
+      y: 0.8
+      label: Tank 7
+      cue: tank
+    - x: 0.8
+      y: 0.5
+      label: Old sea gate · rusted shut
+      ghost: true
+      cue: gate
+    - x: 0.8
+      y: 0.2
+      label: The harbour
+      cue: harbour
+    say: On the old plan in the hall, you see it. A pipe from Tank Seven to the harbour, with an old sea gate. Rusted shut since nineteen eighty six.
+  - scene: choice
+    time: 3:31 AM
+    base:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
       dark: 0.8
-      you: {x: 0.45, action: idle, facing: 1}
-      window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1, cue: egg}]
-      heartbeat: egg
-      say: "Then it moves aside. In the sand at the bottom of the tank, half buried, there's something round and pale. Glowing softly. An egg, as big as a football. And it's moving."
-    - scene: map
-      time: "3:30 AM"
-      place: TANK 7 PLAN
-      light: 95
-      route: [[0.3, 0.8], [0.8, 0.8], [0.8, 0.2]]
-      route_cue: 0
-      route_end: harbour
-      stops:
-        - {x: 0.3, y: 0.8, label: "Tank 7", cue: tank}
-        - {x: 0.8, y: 0.5, label: "Old sea gate · rusted shut", ghost: true, cue: gate}
-        - {x: 0.8, y: 0.2, label: "The harbour", cue: harbour}
-      say: "On the old plan in the hall, you see it. A pipe from Tank Seven to the harbour, with an old sea gate. Rusted shut since nineteen eighty six."
-    - scene: choice
-      time: "3:31 AM"
-      base: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.8, you: {x: 0.45, action: idle, facing: 1}, window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1}]}
-      question: "Open the sea gate or keep it a secret?"
-      options:
-        - {text: Open the gate, cue: open}
-        - {text: Keep it secret, cue: secret}
-      say: "Do you try to open the sea gate... or keep the egg a secret?"
-    - scene: endcard
-      time: "3:31 AM"
-      hold: 1.6
-      say: "Follow for night five."
-
+      you:
+        x: 0.45
+        action: idle
+        facing: 1
+      window_lights:
+      - x: 0.5
+        y: 0.75
+        color: '#fff2b0'
+        n: 1
+    question: Open the sea gate or keep it a secret?
+    options:
+    - text: Open the gate
+      cue: open
+    - text: Keep it secret
+      cue: secret
+    say: Do you try to open the sea gate... or keep the egg a secret?
+  - scene: endcard
+    time: 3:31 AM
+    hold: 1.6
+    say: Follow for night five.
 - id: tank-seven-5
   format: stickman
   series: TANK SEVEN
@@ -959,75 +1103,141 @@
   day_label: NIGHT
   meter_label: TORCH
   place: SALTMOUTH AQUARIUM
-  title: "The last page of the old keeper's notebook explained why it never left Tank 7 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: The last page of the old keeper's notebook explained why it never left Tank 7 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: room
-      recap: true
-      time: "3:31 AM"
-      place: TANK SEVEN
-      light: 98
-      wall: "#1e4654"
+  - scene: room
+    recap: true
+    time: 3:31 AM
+    place: TANK SEVEN
+    light: 98
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.8
+    you:
+      x: 0.45
+      action: idle
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.75
+      color: '#fff2b0'
+      n: 1
+    say: Last time, the thing in Tank Seven showed you a glowing egg, and you found an old sea gate to the harbour.
+  - scene: title
+    say: Tank Seven. Night five.
+  - scene: inventory
+    time: 10:30 PM
+    place: MAINTENANCE ROOM
+    light: 99
+    items:
+    - icon: can
+      count: 1
+      label: rust oil
+      cue: oil
+    - icon: key
+      count: 1
+      label: gate wheel key
+      cue: key
+    - icon: flashlight
+      count: 1
+      label: torch
+      cue: torch
+    total:
+      text: 'Gate wheel: frees at high tide'
+      cue: tide
+    say: 'Tonight''s goal: get the sea gate working. In the maintenance room, a can of rust oil, the key for the gate wheel, and your torch. The old sign says, gate opens at high tide only.'
+  - scene: map
+    time: 11:00 PM
+    place: CRANE'S NOTEBOOK · LAST PAGE
+    light: 98
+    route:
+    - - 0.3
+      - 0.98
+    - - 0.3
+      - 0.2
+    route_cue: 0
+    route_end: egg
+    stops:
+    - x: 0.3
+      y: 0.85
+      label: 1986 · opened the sea gate
+      cue: opened
+    - x: 0.3
+      y: 0.65
+      label: It wouldn't go.
+      cue: go
+    - x: 0.3
+      y: 0.45
+      label: It stayed with the egg.
+      ghost: true
+      cue: egg
+    say: Then, stuck to the back cover of Crane's notebook, one last page. Nineteen eighty six. Opened the sea gate to get rid of it. It wouldn't go. It stayed with the egg.
+  - scene: room
+    time: 3:00 AM
+    place: TANK SEVEN
+    light: 96
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.8
+    you:
+      x: 0.45
+      action: scared
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.75
+      color: '#fff2b0'
+      n: 1
+      cue: crack
+    sfx:
+    - name: hit
+      at: crack
+      gain: 0.6
+    heartbeat: crack
+    say: Forty years, guarding one egg in a dark tank. At three AM, you hear a sound through the glass. A crack. The egg is hatching. And outside, the tide is coming in.
+  - scene: choice
+    time: 3:01 AM
+    base:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
       dark: 0.8
-      you: {x: 0.45, action: idle, facing: 1}
-      window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1}]
-      say: "Last time, the thing in Tank Seven showed you a glowing egg, and you found an old sea gate to the harbour."
-    - scene: title
-      say: "Tank Seven. Night five."
-    - scene: inventory
-      time: "10:30 PM"
-      place: MAINTENANCE ROOM
-      light: 99
-      items:
-        - {icon: can, count: 1, label: rust oil, cue: oil}
-        - {icon: key, count: 1, label: gate wheel key, cue: key}
-        - {icon: flashlight, count: 1, label: torch, cue: torch}
-      total: {text: "Gate wheel: frees at high tide", cue: tide}
-      say: "Tonight's goal: get the sea gate working. In the maintenance room, a can of rust oil, the key for the gate wheel, and your torch. The old sign says, gate opens at high tide only."
-    - scene: map
-      time: "11:00 PM"
-      place: CRANE'S NOTEBOOK · LAST PAGE
-      light: 98
-      route: [[0.3, 0.98], [0.3, 0.2]]
-      route_cue: 0
-      route_end: egg
-      stops:
-        - {x: 0.3, y: 0.85, label: "1986 · opened the sea gate", cue: opened}
-        - {x: 0.3, y: 0.65, label: "It wouldn't go.", cue: go}
-        - {x: 0.3, y: 0.45, label: "It stayed with the egg.", ghost: true, cue: egg}
-      say: "Then, stuck to the back cover of Crane's notebook, one last page. Nineteen eighty six. Opened the sea gate to get rid of it. It wouldn't go. It stayed with the egg."
-    - scene: room
-      time: "3:00 AM"
-      place: TANK SEVEN
-      light: 96
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.8
-      you: {x: 0.45, action: scared, facing: 1}
-      window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1, cue: crack}]
-      sfx: [{name: hit, at: crack, gain: 0.6}]
-      heartbeat: crack
-      say: "Forty years, guarding one egg in a dark tank. At three AM, you hear a sound through the glass. A crack. The egg is hatching. And outside, the tide is coming in."
-    - scene: choice
-      time: "3:01 AM"
-      base: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.8, you: {x: 0.45, action: scared, facing: 1}, window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1}]}
-      question: "Open the gate now or wait for the hatch?"
-      options:
-        - {text: Open it now, cue: now}
-        - {text: Wait, cue: wait}
-      say: "Do you open the gate now... or wait for the egg to hatch?"
-    - scene: endcard
-      time: "3:01 AM"
-      hold: 1.6
-      say: "Follow for the last night."
-
+      you:
+        x: 0.45
+        action: scared
+        facing: 1
+      window_lights:
+      - x: 0.5
+        y: 0.75
+        color: '#fff2b0'
+        n: 1
+    question: Open the gate now or wait for the hatch?
+    options:
+    - text: Open it now
+      cue: now
+    - text: Wait
+      cue: wait
+    say: Do you open the gate now... or wait for the egg to hatch?
+  - scene: endcard
+    time: 3:01 AM
+    hold: 1.6
+    say: Follow for the last night.
 - id: tank-seven-6
   format: stickman
   series: TANK SEVEN
@@ -1035,78 +1245,144 @@
   day_label: NIGHT
   meter_label: TORCH
   place: TANK SEVEN
-  title: "I opened the sea gate under Tank 7. Something swam home after 40 years. Something didn't 🐙"
-  tags: [stickman, animation, horror, story, aquarium, mystery]
+  title: I opened the sea gate under Tank 7. Something swam home after 40 years. Something didn't 🐙
+  tags:
+  - stickman
+  - animation
+  - horror
+  - story
+  - aquarium
+  - mystery
   shots:
-    - scene: room
-      recap: true
-      time: "3:01 AM"
-      place: TANK SEVEN
-      light: 95
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.8
-      you: {x: 0.45, action: scared, facing: 1}
-      window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 1}]
-      say: "Last time, the egg in Tank Seven started hatching, and the tide was coming in."
-    - scene: title
-      say: "Tank Seven. The last night."
-    - scene: room
-      time: "3:40 AM"
-      light: 94
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.8
-      you: {x: 0.4, action: sit, facing: 1}
-      window_lights: [{x: 0.5, y: 0.75, color: "#fff2b0", n: 3, drift: 0.2, cue: tiny}]
-      say: "Tonight's goal: send her home. You wait. At three forty, the shell splits, and something tiny and pale drifts out, glowing. The big arm curls around it, very gently."
-    - scene: room
-      time: "4:00 AM"
-      light: 93
-      wall: "#1e4654"
-      window_view: tank
-      door: false
-      furniture: false
-      desk: false
-      dark: 0.75
-      you: {x: 0.6, action: idle, facing: -1}
-      sfx: [{name: boom, at: groans, gain: 0.5}, {name: whoosh, at: rushes, gain: 0.8}]
-      shake_at: [groans]
-      say: "At high tide, you oil the wheel and heave. The old sea gate groans open, and cold sea water rushes into the tank. The big eye looks at you one last time. Then it's gone, down the pipe, out to sea."
-    - scene: room
-      time: "6:00 AM"
-      light: 92
-      wall: "#1e4654"
+  - scene: room
+    recap: true
+    time: 3:01 AM
+    place: TANK SEVEN
+    light: 95
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.8
+    you:
+      x: 0.45
+      action: scared
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.75
+      color: '#fff2b0'
+      n: 1
+    say: Last time, the egg in Tank Seven started hatching, and the tide was coming in.
+  - scene: title
+    say: Tank Seven. The last night.
+  - scene: room
+    time: 3:40 AM
+    light: 94
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.8
+    you:
+      x: 0.4
+      action: sit
+      facing: 1
+    window_lights:
+    - x: 0.5
+      y: 0.75
+      color: '#fff2b0'
+      n: 3
+      drift: 0.2
+      cue: tiny
+    say: 'Tonight''s goal: send her home. You wait. At three forty, the shell splits, and something tiny and pale drifts out, glowing. The big arm curls around it, very gently.'
+  - scene: room
+    time: 4:00 AM
+    light: 93
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.75
+    you:
+      x: 0.6
+      action: idle
+      facing: -1
+    sfx:
+    - name: boom
+      at: groans
+      gain: 0.5
+    - name: whoosh
+      at: rushes
+      gain: 0.8
+    shake_at:
+    - groans
+    say: At high tide, you oil the wheel and heave. The old sea gate groans open, and cold sea water rushes into the tank. The big eye looks at you one last time. Then it's gone, down the pipe, out to sea.
+  - scene: room
+    time: 6:00 AM
+    light: 92
+    wall: '#1e4654'
+    window_view: tank
+    door: false
+    furniture: false
+    desk: false
+    dark: 0.5
+    you:
+      x: 0.35
+      action: idle
+      facing: 1
+    people:
+    - x: 0.65
+      action: idle
+      facing: -1
+      color: '#6a4a7a'
+    window_lights:
+    - x: 0.5
+      y: 0.6
+      color: '#fff2b0'
+      n: 1
+      cue: blinks
+    heartbeat: blinks
+    say: At six, Dr. Okoro comes down. Tank Seven looks empty. Then, at the glass, a tiny pale eye blinks at you. She didn't take it. She left her baby. For you.
+  - scene: choice
+    time: 6:01 AM
+    base:
+      scene: room
+      wall: '#1e4654'
       window_view: tank
       door: false
       furniture: false
       desk: false
       dark: 0.5
-      you: {x: 0.35, action: idle, facing: 1}
-      people: [{x: 0.65, action: idle, facing: -1, color: "#6a4a7a"}]
-      window_lights: [{x: 0.5, y: 0.6, color: "#fff2b0", n: 1, cue: blinks}]
-      heartbeat: blinks
-      say: "At six, Dr. Okoro comes down. Tank Seven looks empty. Then, at the glass, a tiny pale eye blinks at you. She didn't take it. She left her baby. For you."
-    - scene: choice
-      time: "6:01 AM"
-      base: {scene: room, wall: "#1e4654", window_view: tank, door: false, furniture: false, desk: false, dark: 0.5, you: {x: 0.35, action: idle, facing: 1}, people: [{x: 0.65, action: idle, facing: -1, color: "#6a4a7a"}], window_lights: [{x: 0.5, y: 0.6, color: "#fff2b0", n: 1}]}
-      question: "Keep the baby or open the gate again?"
-      options:
-        - {text: Keep it, cue: keep}
-        - {text: Open the gate, cue: gate}
-      say: "So. Do you keep the baby and look after it... or open the gate again tonight?"
-    - scene: endcard
-      time: "6:01 AM"
-      final: true
-      hold: 1.8
-      say: "Follow for a brand new story."
-
+      you:
+        x: 0.35
+        action: idle
+        facing: 1
+      people:
+      - x: 0.65
+        action: idle
+        facing: -1
+        color: '#6a4a7a'
+      window_lights:
+      - x: 0.5
+        y: 0.6
+        color: '#fff2b0'
+        n: 1
+    question: Keep the baby or open the gate again?
+    options:
+    - text: Keep it
+      cue: keep
+    - text: Open the gate
+      cue: gate
+    say: So. Do you keep the baby and look after it... or open the gate again tonight?
+  - scene: endcard
+    time: 6:01 AM
+    final: true
+    hold: 1.8
+    say: Follow for a brand new story.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
