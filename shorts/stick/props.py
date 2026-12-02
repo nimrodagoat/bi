@@ -353,7 +353,7 @@ def door(ctx, x, y, w, h, alpha=1.0, color="#6b3f22", open_amount=0.0, dark=Fals
     ctx.fill()
 
 
-def window(ctx, x, y, w, h, t=0.0, moon=True, alpha=1.0, city_lights=0.0, forest=False, cinema=False):
+def window(ctx, x, y, w, h, t=0.0, moon=True, alpha=1.0, city_lights=0.0, forest=False, cinema=False, tank=False):
     g = cairo.LinearGradient(0, y, 0, y + h)
     g.add_color_stop_rgb(0, *rgb("#0b1530"))
     g.add_color_stop_rgb(1, *rgb("#1c2440"))
@@ -365,6 +365,44 @@ def window(ctx, x, y, w, h, t=0.0, moon=True, alpha=1.0, city_lights=0.0, forest
         set_color(ctx, "#e8ecf5")
         ctx.arc(x + w * 0.72, y + h * 0.25, w * 0.07, 0, 2 * math.pi)
         ctx.fill()
+    if tank:  # an aquarium tank: murky water, slow light rays, bubbles, sand; steel frame, no bars
+        g = cairo.LinearGradient(0, y, 0, y + h)
+        g.add_color_stop_rgb(0, *rgb("#0f3a44"))
+        g.add_color_stop_rgb(1, *rgb("#061a20"))
+        ctx.set_source(g)
+        ctx.rectangle(x, y, w, h)
+        ctx.fill()
+        ctx.save()
+        ctx.rectangle(x, y, w, h)
+        ctx.clip()
+        for i in range(3):
+            rx = x + w * (0.2 + 0.3 * i) + 20 * math.sin(t * 0.4 + i)
+            ctx.move_to(rx - w * 0.05, y)
+            ctx.line_to(rx + w * 0.05, y)
+            ctx.line_to(rx + w * 0.16, y + h)
+            ctx.line_to(rx - w * 0.02, y + h)
+            ctx.close_path()
+            set_color(ctx, "#7fd6e0", 0.06)
+            ctx.fill()
+        for i in range(9):
+            bx_ = x + w * ((i * 0.137 + 0.05) % 1)
+            by_ = y + h - ((t * 40 + i * 53) % h)
+            ctx.arc(bx_, by_, 3 + i % 3, 0, 2 * math.pi)
+            set_color(ctx, "#bfeff5", 0.35)
+            ctx.fill()
+        ctx.move_to(x, y + h)
+        for i in range(9):
+            ctx.line_to(x + w * i / 8, y + h * (0.86 + 0.03 * math.sin(i * 1.7)))
+        ctx.line_to(x + w, y + h)
+        ctx.close_path()
+        set_color(ctx, "#2a2a22")
+        ctx.fill()
+        ctx.restore()
+        set_color(ctx, "#5c6a70", alpha)
+        ctx.set_line_width(18)
+        ctx.rectangle(x, y, w, h)
+        ctx.stroke()
+        return
     if cinema:  # a projection booth: the hall below, the lit screen far away, rows of heads
         ctx.rectangle(x, y, w, h)
         set_color(ctx, "#050507")

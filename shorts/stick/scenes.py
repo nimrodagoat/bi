@@ -284,7 +284,8 @@ def room(cv, shot, t):
                 ctx.fill()
         glow(ctx, 550, 630, 420, "#7fb6c4", 0.18)
     elif o.get("window", True):
-        props.window(ctx, 400, 470, 300, 330, t, moon=True, city_lights=float(o.get("city_lights", 0)),
+        tank = o.get("window_view") == "tank"
+        props.window(ctx, 400, 470, 300, 330, t, moon=not tank, city_lights=float(o.get("city_lights", 0)), tank=tank,
                      forest=o.get("window_view") == "forest", cinema=o.get("window_view") == "cinema")
         ctx.save()  # lights out in the night beyond the glass: [{x, y, color, cue, n, drift}]
         ctx.rectangle(407, 477, 286, 316)
