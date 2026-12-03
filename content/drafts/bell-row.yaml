@@ -1,0 +1,432 @@
+# BELL ROW (6 parts). You are the night groundskeeper at Hollin Hill, an old
+# Victorian cemetery, ten PM to six AM.
+# Cast: you (groundskeeper, in the gate lodge), Mr. Pask (the superintendent,
+# on the phone), and the Ringer: a man in an old coat with a lantern who walks
+# Bell Row at 3 AM and rings every grave bell.
+# The idea, said plainly: on Bell Row, graves from the 1880s still have small
+# iron bells on posts, with a cord down into the coffin, in case someone was
+# buried by mistake. In 1886 a bell rang on plot 217 (Ada Fenn, 19); the night
+# groundskeeper, Silas Pask, followed the rule and ignored it. When they dug,
+# the coffin was empty. Silas has rung every bell every night since, waiting
+# for an answer. The chapel bell at dawn used to mean "watch over, all safe".
+# Twist: Ada dug herself out with a hairpin, walked home in the rain, and
+# lived to 94 as the village teacher; she never told anyone. You tell Silas;
+# he asks you to ring the chapel bell, and his watch ends. Sting: at dawn a
+# bell rings on a brand-new grave, plot 221, from yesterday's funeral.
+- id: bell-row-1
+  format: stickman
+  series: BELL ROW
+  day: 1
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: HOLLIN HILL CEMETERY
+  title: "I'm the night groundskeeper at an old cemetery. At 3 AM the grave bells started ringing 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: room
+      time: "10:00 PM"
+      place: THE GATE LODGE
+      light: 100
+      wall: "#4e4a44"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.4, action: idle, facing: 1}
+      say: "You take the night job at Hollin Hill, an old Victorian cemetery. Ten PM to six AM, in the little lodge by the gates. Lock up, walk the paths, keep the book."
+    - scene: radio
+      time: "10:05 PM"
+      on: phone
+      chip: {text: "Mr. Pask · superintendent", cue: pask, y: 470}
+      radio_label: "PHONE · MR. PASK"
+      say:
+        - "Mr. Pask, the superintendent, phones with the rules."
+        - radio: "Three rules. Lock the gates at ten. If a bell rings on Bell Row, don't go near it. Just write the plot number in the book. And never, ever ring the chapel bell."
+    - scene: title
+      say: "Bell Row. Night one."
+    - scene: street
+      time: "10:10 PM"
+      place: THE MAIN GATE
+      light: 99
+      stop: 0
+      dark: 0.6
+      fog: {top: 0.65, density: 0.4, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      rule: {n: 1, text: Lock the gates at ten}
+      sfx: [{name: click, at: lock, gain: 0.7}]
+      say: "Rule number one. You lock the big iron gates at ten. Nobody comes in after dark. Tonight's goal: walk the paths, and keep the book until six."
+    - scene: map
+      time: "11:00 PM"
+      place: BELL ROW
+      light: 98
+      rule: {n: 2, text: "A bell rings? Write the plot"}
+      route: [[0.2, 0.9], [0.2, 0.2]]
+      route_cue: 0
+      route_end: cords
+      stops:
+        - {x: 0.2, y: 0.8, label: "Plot 214 · 1884", cue: row}
+        - {x: 0.2, y: 0.65, label: "Plot 215 · 1885", cue: row}
+        - {x: 0.2, y: 0.5, label: "Plot 216 · 1885", cue: row}
+        - {x: 0.2, y: 0.35, label: "Plot 217 · 1886", ghost: true, cue: cords}
+      say: "Rule number two. Bell Row. Graves from the eighteen eighties, each with a little iron bell on a post. A cord runs from each bell, down into the coffin. In case someone was buried by mistake."
+    - scene: street
+      time: "3:00 AM"
+      place: BELL ROW
+      light: 94
+      stop: 0
+      dark: 0.7
+      fog: {top: 0.6, density: 0.5, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      rule: {n: 3, text: Never ring the chapel bell}
+      sfx: [{name: tick, at: ding, gain: 0.9}, {name: tick, at: "75%", gain: 0.9}]
+      heartbeat: ding
+      say: "Rule number three. Never ring the chapel bell. Then, at three AM, across the dark cemetery. Ding. A bell on Bell Row. Plot two fourteen. Then the next one. Two fifteen."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, dark: 0.7, you: {light: true, facing: 1}}
+      question: "Write it down or go and look?"
+      options:
+        - {text: Write it down, cue: write}
+        - {text: Go and look, cue: look}
+      say: "Do you write it in the book... or go and look?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night two."
+
+- id: bell-row-2
+  format: stickman
+  series: BELL ROW
+  day: 2
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: HOLLIN HILL CEMETERY
+  title: "The cemetery's bell book shows the same graves ringing every night since 1886 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:01 AM"
+      place: BELL ROW
+      light: 93
+      stop: 0
+      dark: 0.7
+      you: {light: true, facing: 1}
+      say: "Last night, at three AM, the old grave bells on Bell Row started ringing. One after another."
+    - scene: title
+      say: "Bell Row. Night two."
+    - scene: map
+      time: "3:30 AM"
+      place: THE BELL BOOK
+      light: 92
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: same
+      stops:
+        - {x: 0.3, y: 0.85, label: "1886 · 214, 215, 216 ... 220", cue: first}
+        - {x: 0.3, y: 0.65, label: "1950 · 214, 215, 216 ... 220", cue: fifty}
+        - {x: 0.3, y: 0.45, label: "Last night · 214, 215, 216 ... 220", ghost: true, cue: same}
+      say: "You write it in the book. Then you flip back through the old pages. Every night, since eighteen eighty six. The same bells. Two fourteen, fifteen, sixteen, all the way to two twenty. Same order. Same time. And every groundskeeper wrote the same words underneath. Bells rang. Did not go near."
+    - scene: cctv
+      time: "3:00 AM"
+      cam: "CAM 02 · BELL ROW"
+      light: 90
+      view: {scene: street, stop: 0, dark: 0.7, you: {x: -0.5}, people: [{x: 0.25, action: walk, facing: 1, color: "#3a3a32", drift: 300, cue: lantern}]}
+      heartbeat: lantern
+      say: "Tonight's goal: find out who rings them. The next night, you watch the camera on Bell Row. At three, a man in a long old coat walks along the graves, holding a lantern. At each bell, he rings it, and bends down. Like he's listening. He wears an old groundskeeper's cap, just like yours."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: cctv, cam: "CAM 02 · BELL ROW", view: {scene: street, stop: 0, dark: 0.7, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#3a3a32"}]}}
+      question: "Phone Mr. Pask or go to the row?"
+      options:
+        - {text: Phone Pask, cue: phone}
+        - {text: Go to the row, cue: go}
+      say: "Do you phone Mr. Pask... or go out to the row?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night three."
+
+- id: bell-row-3
+  format: stickman
+  series: BELL ROW
+  day: 3
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: THE GATE LODGE
+  title: "The man ringing the cemetery bells at 3 AM was the groundskeeper in 1886 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: cctv
+      recap: true
+      time: "3:01 AM"
+      cam: "CAM 02 · BELL ROW"
+      light: 98
+      view: {scene: street, stop: 0, dark: 0.7, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#3a3a32"}]}
+      say: "Last time, the camera showed a man with a lantern, ringing every bell on Bell Row, and listening."
+    - scene: title
+      say: "Bell Row. Night three."
+    - scene: radio
+      time: "3:05 AM"
+      on: phone
+      chip: {text: "Mr. Pask · superintendent", cue: pask, y: 470}
+      radio_label: "PHONE · MR. PASK"
+      say:
+        - "You phone Mr. Pask. He sighs, like he's been waiting for this call."
+        - radio: "That's Silas. My great great grandfather. He was the night groundskeeper in eighteen eighty six. One night, a bell rang. The rules said ignore it. So he did."
+    - scene: map
+      time: "10:00 PM"
+      place: BURIAL REGISTER 1886
+      light: 97
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: empty
+      stops:
+        - {x: 0.3, y: 0.85, label: "Plot 217 · Ada Fenn, 19", cue: ada}
+        - {x: 0.3, y: 0.65, label: "Bell heard · 7 Nov 1886", cue: heard}
+        - {x: 0.3, y: 0.45, label: "Grave opened 9 Nov · EMPTY", ghost: true, cue: empty}
+      heartbeat: empty
+      say: "Tonight's goal: find out what happened. In the old burial register. Plot two seventeen. Ada Fenn, nineteen. Bell heard, seventh of November. Grave opened, ninth of November. Empty."
+    - scene: street
+      time: "3:00 AM"
+      place: BELL ROW
+      light: 92
+      stop: 0
+      dark: 0.7
+      fog: {top: 0.6, density: 0.5, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      sfx: [{name: tick, at: ding, gain: 0.9}]
+      say: "At three AM, the bells start again. Ding. Ding. And when the lantern reaches plot two seventeen, it stops for a long time, much longer than at the others. His lantern shakes in the fog."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, dark: 0.7, you: {light: true, facing: 1}}
+      question: "Visit plot 217 or read Silas's diary?"
+      options:
+        - {text: Plot 217, cue: plot}
+        - {text: The diary, cue: diary}
+      say: "Do you go to plot two seventeen... or find Silas's old diary?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night four."
+
+- id: bell-row-4
+  format: stickman
+  series: BELL ROW
+  day: 4
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: THE GATE LODGE
+  title: "The 1886 groundskeeper's diary explained why he still rings the cemetery bells 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: map
+      recap: true
+      time: "3:01 AM"
+      place: BURIAL REGISTER 1886
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: empty
+      stops:
+        - {x: 0.3, y: 0.85, label: "Plot 217 · Ada Fenn, 19", cue: empty}
+        - {x: 0.3, y: 0.65, label: "Bell heard · 7 Nov 1886", cue: empty}
+        - {x: 0.3, y: 0.45, label: "Grave opened 9 Nov · EMPTY", ghost: true, cue: empty}
+      say: "Last time, you learned a bell rang on Ada Fenn's grave in eighteen eighty six. When they dug, it was empty."
+    - scene: title
+      say: "Bell Row. Night four."
+    - scene: room
+      time: "10:30 PM"
+      place: THE GATE LODGE
+      light: 99
+      wall: "#4e4a44"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: idle, facing: 1}
+      say: "Tonight's goal: find out why he never stops. In the lodge attic, in a rusty tin box under the floorboards, you find Silas Pask's diary."
+    - scene: map
+      time: "10:40 PM"
+      place: SILAS'S DIARY
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: answers
+      stops:
+        - {x: 0.3, y: 0.85, label: "I heard the bell. I did nothing.", cue: nothing}
+        - {x: 0.3, y: 0.65, label: "When we dug, she was gone.", cue: gone}
+        - {x: 0.3, y: 0.45, label: "I'll ring every bell till one answers.", ghost: true, cue: answers}
+      say: "In his shaky writing. I heard the bell, and I did nothing. When we dug, she was gone. I will ring every bell, every night, until one answers. Every one. Every night. Forever."
+    - scene: radio
+      time: "11:00 PM"
+      place: THE GATE LODGE
+      on: phone
+      chip: {text: "Mr. Pask · superintendent", cue: pask, y: 470}
+      radio_label: "PHONE · MR. PASK"
+      heartbeat: dawn
+      say:
+        - "You ask Mr. Pask about rule three. He goes quiet."
+        - radio: "In the old days, the chapel bell rang at dawn to say, the watch is over. All are safe. Ring it, and Silas stops. And then who watches the row?"
+    - scene: choice
+      time: "11:01 PM"
+      base: {scene: room, wall: "#4e4a44", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.45, action: idle, facing: 1}}
+      question: "Ring the chapel bell or find out about Ada?"
+      options:
+        - {text: Ring it, cue: ring}
+        - {text: Find Ada, cue: find}
+      say: "Do you ring the chapel bell... or find out what happened to Ada?"
+    - scene: endcard
+      time: "11:01 PM"
+      hold: 1.6
+      say: "Follow for night five."
+
+- id: bell-row-5
+  format: stickman
+  series: BELL ROW
+  day: 5
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: HOLLIN HILL CEMETERY
+  title: "I found out what really happened to the girl in the empty 1886 grave 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: room
+      recap: true
+      time: "11:01 PM"
+      place: THE GATE LODGE
+      light: 98
+      wall: "#4e4a44"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.45, action: idle, facing: 1}
+      say: "Last time, Silas's diary said he'll ring every bell, every night, until one answers."
+    - scene: title
+      say: "Bell Row. Night five."
+    - scene: map
+      time: "11:00 AM"
+      place: VILLAGE ARCHIVE
+      light: 97
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: teacher
+      stops:
+        - {x: 0.3, y: 0.85, label: "Ada Fenn · 1867 to 1961", cue: born}
+        - {x: 0.3, y: 0.65, label: "Dug herself out with a hairpin", cue: hairpin}
+        - {x: 0.3, y: 0.45, label: "Village teacher for 50 years", ghost: true, cue: teacher}
+      say: "Tonight's goal: find Ada. In the village archive, an old newspaper. Ada Fenn, eighteen sixty seven to nineteen sixty one. As a girl, she was buried by mistake. She dug herself out with a hairpin, and walked home in the rain. She became the village teacher."
+    - scene: room
+      time: "11:10 AM"
+      place: VILLAGE ARCHIVE
+      light: 96
+      wall: "#5a5448"
+      furniture: false
+      desk: true
+      you: {x: 0.45, action: scared, facing: 1}
+      say: "She lived to ninety four. She never told the groundskeeper. She thought he'd get the sack. Silas never knew. He's been ringing for a girl who got home safe. Nobody ever told him."
+    - scene: street
+      time: "3:00 AM"
+      place: BELL ROW
+      light: 92
+      stop: 0
+      dark: 0.7
+      fog: {top: 0.6, density: 0.5, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      people: [{x: 0.75, action: walk, facing: -1, color: "#3a3a32", drift: -120, cue: lantern}]
+      sfx: [{name: tick, at: ding, gain: 0.9}]
+      heartbeat: lantern
+      say: "At three AM, you stand on Bell Row in the fog. Ding. Ding. The lantern comes closer, bell by bell. He looks up, and sees you. He stops."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, dark: 0.7, you: {light: true, facing: 1}, people: [{x: 0.65, action: idle, facing: -1, color: "#3a3a32"}]}
+      question: "Speak to him or run for the chapel bell?"
+      options:
+        - {text: Speak to him, cue: speak}
+        - {text: The chapel, cue: chapel}
+      say: "Do you speak to him... or run for the chapel bell?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for the last night."
+
+- id: bell-row-6
+  format: stickman
+  series: BELL ROW
+  day: 6
+  day_label: NIGHT
+  meter_label: LANTERN
+  place: BELL ROW
+  title: "I told the ghost of the old groundskeeper the truth. Then a new grave bell rang 🔔"
+  tags: [stickman, animation, horror, story, cemetery, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:01 AM"
+      place: BELL ROW
+      light: 92
+      stop: 0
+      dark: 0.7
+      you: {light: true, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#3a3a32"}]
+      say: "Last time, you learned Ada got out of her grave alive in eighteen eighty six. And Silas never knew."
+    - scene: title
+      say: "Bell Row. The last night."
+    - scene: street
+      time: "3:02 AM"
+      light: 91
+      stop: 0
+      dark: 0.65
+      fog: {top: 0.6, density: 0.5, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#3a3a32"}]
+      say: "Tonight's goal: give him the truth. You speak. Silas, she got out. Ada dug herself out, and walked home. She lived to ninety four. She taught every child in this village. He goes very still. Then, for the first time, he puts his lantern down."
+    - scene: street
+      time: "3:05 AM"
+      light: 90
+      stop: 0
+      dark: 0.6
+      fog: {top: 0.6, density: 0.4, color: "#8a9088"}
+      you: {light: true, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#3a3a32", fade: ring}]
+      sfx: [{name: boom, at: ring, gain: 0.7}]
+      heartbeat: ring
+      say: "Then ring it, he whispers. You run to the chapel, grab the old rope, and pull. The big bell booms across the hill. When you look back, the lantern is still on the path. But Silas is gone."
+    - scene: room
+      time: "6:00 AM"
+      place: THE GATE LODGE
+      light: 89
+      wall: "#4e4a44"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#5a6a5a"}]
+      say: "At six, Mr. Pask arrives, and opens the bell book. Under last night's date, in old brown ink, one new line. All safe. S. Pask."
+    - scene: street
+      time: "6:05 AM"
+      place: BELL ROW
+      light: 88
+      stop: 0
+      dawn: true
+      dark: 0.1
+      fog: {top: 0.45, density: 0.8, color: "#b0a898"}
+      you: {light: false, facing: 1}
+      sfx: [{name: tick, at: ding, gain: 0.9}]
+      heartbeat: ding
+      say: "Then, across the cemetery, in the early light. Ding. A bell. But not on the old row. On plot two twenty one. The brand new grave, from yesterday's funeral."
+    - scene: choice
+      time: "6:06 AM"
+      base: {scene: street, stop: 0, dawn: true, dark: 0.1, fog: {top: 0.45, density: 0.8, color: "#b0a898"}, you: {light: false, facing: 1}}
+      question: "Start digging or call Mr. Pask?"
+      options:
+        - {text: Dig, cue: dig}
+        - {text: Call Pask, cue: call}
+      say: "So. Do you start digging... or call Mr. Pask?"
+    - scene: endcard
+      time: "6:06 AM"
+      final: true
+      hold: 1.8
+      say: "Follow for a brand new story."

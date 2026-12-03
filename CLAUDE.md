@@ -62,7 +62,8 @@ the Night Sack for the Courier; twist: he is Arthur, the dead night sorter, and 
 it looks for the old lamp-lit grass strip; twist: it went down off the strip, it needed to be found, not land). CHAIR 31 (6, ski-resort night lift operator; a 1976 racer rides chair 31 every night;
 villain twist: the owner Ingrid stopped the lift on her rival; you ride up and Lena skis her last run). SINGLE FARE (6, river-ferry night deckhand; a woman from the 1953 flood asks for a return;
 the captain only allows singles; twist: she is old Captain Bryn's mother, and a return lets her finish the trip home). TANK SEVEN (6, aquarium night keeper; something unknown in Tank 7 since 1979; room
-`window_view: tank`; twist: the rules kept it frightened; it was guarding an egg, swims home and leaves the baby to you). Never reuse a premise; keep every series
+`window_view: tank`; twist: the rules kept it frightened; it was guarding an egg, swims home and leaves the baby to you). BELL ROW (6, Victorian-cemetery night groundskeeper; safety-coffin bells ring nightly;
+the 1886 groundskeeper Silas rings them waiting for an answer; twist: Ada dug herself out and lived to 94; sting: a new grave rings). Never reuse a premise; keep every series
 original (never copy other channels, e.g. "14 Floors Up").
 Nov 2: the owner is weighing a switch to how-it-works explainers (2D `style: explainer` cut-aways with
 stickman wizards, or 3D via Blender: `tools/blender/`, `.github/workflows/preview-3d.yml`); previews go
