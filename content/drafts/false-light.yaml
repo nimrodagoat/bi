@@ -1,0 +1,469 @@
+# FALSE LIGHT (6 parts). You are the night keeper at Gannet Point lighthouse,
+# kept lit by a heritage trust, ten PM to six AM.
+# Cast: you (keeper), Mr. Treve (the trust's owner, on the radio), and the
+# Saint Bride: a sailing ship's lights that come in at 3 AM and head straight
+# for the rocks called the Teeth, then vanish.
+# The idea, said plainly: "leading lights" are two lights, one high and one
+# low; line them up and you're in the safe channel. In 1868 someone moved the
+# rear (harbour) lamp twenty yards, so the line led onto the Teeth. Forty died
+# on the Saint Bride; the Treve family got rich on the salvage.
+# The rules (never light the harbour lamp, never signal a ship) keep it so.
+# Twist: you move the lamp back to its old bolt holes and light it; the ghost
+# ship lines up and sails safely into harbour. At dawn its bell is on the
+# harbour wall. The 1868 portrait of Josiah Treve has Mr. Treve's face.
+# Sting: the next night, the lamp has been moved again, and a second ship's
+# lights are coming in.
+- id: false-light-1
+  format: stickman
+  series: FALSE LIGHT
+  day: 1
+  day_label: NIGHT
+  meter_label: LAMP
+  place: GANNET POINT
+  title: "I'm the night keeper at an old lighthouse. At 3 AM a ship sailed straight for the rocks 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: room
+      time: "10:00 PM"
+      place: THE LAMP ROOM
+      light: 100
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.3
+      you: {x: 0.4, action: idle, facing: 1}
+      say: "You take the night job at Gannet Point lighthouse. Ten PM to six AM. The old light still turns every night, and your job is to keep it turning."
+    - scene: radio
+      time: "10:05 PM"
+      on: radio
+      chip: {text: "Mr. Treve · lighthouse trust", cue: treve, y: 470}
+      radio_label: "RADIO · MR. TREVE"
+      say:
+        - "Mr. Treve, who owns the lighthouse trust, radios the rules."
+        - radio: "Three rules. Keep the light turning all night. Never light the old harbour lamp on the cliff. And if you see a ship's lights at three, don't signal it. Not ever."
+    - scene: title
+      say: "False Light. Night one."
+    - scene: street
+      time: "11:00 PM"
+      place: THE CLIFF PATH
+      light: 99
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.55
+      floodlights: turning
+      you: {light: true, facing: 1}
+      rule: {n: 1, text: Keep the light turning}
+      say: "Rule number one. Keep the light turning all night. Out past the point are the Teeth. A line of black rocks, just under the water. Tonight's goal: keep the light going until six."
+    - scene: map
+      time: "12:00 AM"
+      place: HARBOUR CHART
+      light: 98
+      rule: {n: 2, text: Never light the harbour lamp}
+      route: [[0.3, 0.95], [0.3, 0.2]]
+      route_cue: 0
+      route_end: lamp
+      stops:
+        - {x: 0.3, y: 0.8, label: "Gannet Point lighthouse", cue: point}
+        - {x: 0.3, y: 0.55, label: "The Teeth · rocks", ghost: true, cue: teeth}
+        - {x: 0.3, y: 0.25, label: "Old harbour lamp · unlit", cue: lamp}
+      say: "Rule number two. Never light the old harbour lamp. It's an iron post on the cliff above the harbour, boarded up for as long as anyone remembers."
+    - scene: room
+      time: "3:00 AM"
+      place: THE LAMP ROOM
+      light: 94
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.6
+      you: {x: 0.35, action: scared, facing: 1}
+      window_lights: [{x: 0.2, y: 0.55, color: "#ffd27a", n: 3, drift: 0.5, cue: ship}]
+      rule: {n: 3, text: Never signal a ship}
+      heartbeat: ship
+      say: "Rule number three. At three AM, out at sea, the lights of an old sailing ship. No engine. Just lanterns, swaying. And it's heading straight for the Teeth."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: room, wall: "#5a5a50", furniture: false, desk: true, clock: true, window_view: forest, dark: 0.6, you: {x: 0.35, action: scared, facing: 1}, window_lights: [{x: 0.4, y: 0.55, color: "#ffd27a", n: 3}]}
+      question: "Signal the ship or follow the rules?"
+      options:
+        - {text: Signal it, cue: signal}
+        - {text: The rules, cue: rules}
+      say: "Do you signal the ship... or follow the rules?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night two."
+
+- id: false-light-2
+  format: stickman
+  series: FALSE LIGHT
+  day: 2
+  day_label: NIGHT
+  meter_label: LAMP
+  place: GANNET POINT
+  title: "The ship that hits the rocks below my lighthouse every night sank in 1868 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: room
+      recap: true
+      time: "3:01 AM"
+      place: THE LAMP ROOM
+      light: 93
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.6
+      you: {x: 0.35, action: scared, facing: 1}
+      window_lights: [{x: 0.4, y: 0.55, color: "#ffd27a", n: 3}]
+      say: "Last night, at three AM, an old sailing ship came in, heading straight for the rocks."
+    - scene: title
+      say: "False Light. Night two."
+    - scene: room
+      time: "3:05 AM"
+      light: 92
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.65
+      you: {x: 0.35, action: scared, facing: 1}
+      window_lights: [{x: 0.4, y: 0.55, color: "#ffd27a", n: 3, drift: 0.3}]
+      sfx: [{name: hit, at: lanterns, gain: 0.6}, {name: tick, at: bell, gain: 0.7}]
+      say: "You follow the rules. The ship sails on. Then, at the Teeth, all its lanterns go out at once. Under the waves, a ship's bell rings. Once. Then the sea is dark and quiet."
+    - scene: map
+      time: "10:00 AM"
+      place: WRECK CHART
+      light: 91
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: forty
+      stops:
+        - {x: 0.3, y: 0.85, label: "Saint Bride · sailing ship", cue: bride}
+        - {x: 0.3, y: 0.65, label: "Wrecked on the Teeth · 1868", ghost: true, cue: wrecked}
+        - {x: 0.3, y: 0.45, label: "40 lost · bell never found", cue: forty}
+      say: "Tonight's goal: find out what ship it was. On the old wreck chart in the hallway. The Saint Bride. Wrecked on the Teeth in eighteen sixty eight. Forty lost. Her bell was never found."
+    - scene: radio
+      time: "10:10 AM"
+      on: radio
+      chip: {text: "Mr. Treve · lighthouse trust", cue: treve, y: 470}
+      radio_label: "RADIO · MR. TREVE"
+      heartbeat: storm
+      say:
+        - "You radio Mr. Treve about the ship. He laughs, too quickly."
+        - radio: "Old storm, old ship, old story. Keep the light turning, and keep away from that harbour lamp. That's all you need to know."
+    - scene: choice
+      time: "10:11 AM"
+      base: {scene: room, wall: "#5a5a50", furniture: false, desk: true, clock: true, window_view: forest, dark: 0.3, you: {x: 0.35, action: idle, facing: 1}}
+      question: "Climb to the harbour lamp or read the old logbook?"
+      options:
+        - {text: The lamp, cue: lamp}
+        - {text: The logbook, cue: logbook}
+      say: "Do you climb up to the old harbour lamp... or read the lighthouse logbook?"
+    - scene: endcard
+      time: "10:11 AM"
+      hold: 1.6
+      say: "Follow for night three."
+
+- id: false-light-3
+  format: stickman
+  series: FALSE LIGHT
+  day: 3
+  day_label: NIGHT
+  meter_label: LAMP
+  place: THE CLIFF
+  title: "I climbed to the old harbour lamp my boss told me never to light. It had been moved 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: map
+      recap: true
+      time: "10:11 AM"
+      place: WRECK CHART
+      light: 98
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: forty
+      stops:
+        - {x: 0.3, y: 0.85, label: "Saint Bride · sailing ship", cue: forty}
+        - {x: 0.3, y: 0.65, label: "Wrecked on the Teeth · 1868", ghost: true, cue: forty}
+        - {x: 0.3, y: 0.45, label: "40 lost · bell never found", cue: forty}
+      say: "Last time, you learned the ship was the Saint Bride, wrecked on the Teeth in eighteen sixty eight."
+    - scene: title
+      say: "False Light. Night three."
+    - scene: street
+      time: "11:00 PM"
+      place: THE CLIFF
+      light: 97
+      pace: walk
+      speed: 140
+      sea: true
+      rooftop: true
+      dark: 0.6
+      you: {light: true}
+      say: "Tonight's goal: find out what the harbour lamp is for. You climb the cliff path to it. A tall iron post, an old glass lamp on top, boarded up. A rusty plaque on the side."
+    - scene: map
+      time: "11:10 PM"
+      place: THE PLAQUE
+      light: 96
+      route: [[0.3, 0.95], [0.3, 0.2]]
+      route_cue: 0
+      route_end: safe
+      stops:
+        - {x: 0.3, y: 0.8, label: "Front light · lighthouse", cue: front}
+        - {x: 0.3, y: 0.55, label: "Rear light · this lamp", cue: rear}
+        - {x: 0.3, y: 0.3, label: "Lined up = safe channel", ghost: true, cue: safe}
+      say: "Rear leading light. Here's how it worked. From the sea, a sailor sees two lights, the lighthouse and this lamp. Steer so one sits right above the other, and you're in the safe channel. Away from the Teeth."
+    - scene: street
+      time: "11:20 PM"
+      light: 95
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.6
+      you: {light: true, facing: -1}
+      heartbeat: holes
+      say: "Then your torch finds something in the grass. Twenty yards to the left, four old bolt holes in the rock. Rusty. Square. Exactly the size of the post's base. Someone moved this lamp."
+    - scene: choice
+      time: "11:21 PM"
+      base: {scene: street, stop: 0, sea: true, rooftop: true, dark: 0.6, you: {light: true, facing: -1}}
+      question: "Check the chart or ask Mr. Treve?"
+      options:
+        - {text: The chart, cue: chart}
+        - {text: Ask him, cue: ask}
+      say: "Do you check the old harbour chart... or ask Mr. Treve why it was moved?"
+    - scene: endcard
+      time: "11:21 PM"
+      hold: 1.6
+      say: "Follow for night four."
+
+- id: false-light-4
+  format: stickman
+  series: FALSE LIGHT
+  day: 4
+  day_label: NIGHT
+  meter_label: LAMP
+  place: GANNET POINT
+  title: "Somebody moved the harbour lamp in 1868. Now the safe line points at the rocks 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "11:21 PM"
+      place: THE CLIFF
+      light: 98
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.6
+      you: {light: true, facing: -1}
+      say: "Last time, you found old bolt holes beside the harbour lamp. Someone moved it, twenty yards."
+    - scene: title
+      say: "False Light. Night four."
+    - scene: map
+      time: "10:00 PM"
+      place: HARBOUR CHART
+      light: 97
+      route: [[0.3, 0.95], [0.3, 0.15]]
+      route_cue: 0
+      route_end: teeth
+      stops:
+        - {x: 0.3, y: 0.8, label: "Old spot · safe channel", cue: old}
+        - {x: 0.3, y: 0.5, label: "New spot · onto the Teeth", ghost: true, cue: teeth}
+      danger: [{x: 0.3, y: 0.5, r: 0.12, cue: teeth}]
+      say: "Tonight's goal: find out what moving it did. On the chart, you draw both lines. From the old spot, the two lights lead ships safely down the channel. From the new spot, they lead ships straight onto the Teeth."
+    - scene: map
+      time: "10:20 PM"
+      place: TOWN RECORDS 1868
+      light: 96
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: rich
+      stops:
+        - {x: 0.3, y: 0.85, label: "Winter 1868 · four wrecks", cue: four}
+        - {x: 0.3, y: 0.65, label: "Salvaged by the Treves", ghost: true, cue: salvaged}
+        - {x: 0.3, y: 0.45, label: "Treve House built, 1869", cue: rich}
+      heartbeat: salvaged
+      say: "In the town records. Winter eighteen sixty eight. Four wrecks on the Teeth. Every cargo salvaged, and sold, by the Treve family. The next year, they built Treve House. The biggest house in town. Mr. Treve still lives in it."
+    - scene: room
+      time: "3:00 AM"
+      place: THE LAMP ROOM
+      light: 92
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.6
+      you: {x: 0.35, action: scared, facing: 1}
+      window_lights: [{x: 0.2, y: 0.55, color: "#ffd27a", n: 3, drift: 0.5, cue: again}]
+      say: "At three AM, the Saint Bride's lanterns come in again. Following the two lights. Straight for the rocks. Again. And again, a single bell rings under the waves, and the sea goes quiet."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: room, wall: "#5a5a50", furniture: false, desk: true, clock: true, window_view: forest, dark: 0.6, you: {x: 0.35, action: scared, facing: 1}, window_lights: [{x: 0.4, y: 0.55, color: "#ffd27a", n: 3}]}
+      question: "Move the lamp back or confront Mr. Treve?"
+      options:
+        - {text: Move it back, cue: move}
+        - {text: Confront him, cue: confront}
+      say: "Do you move the lamp back yourself... or confront Mr. Treve?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night five."
+
+- id: false-light-5
+  format: stickman
+  series: FALSE LIGHT
+  day: 5
+  day_label: NIGHT
+  meter_label: LAMP
+  place: THE CLIFF
+  title: "I moved the old harbour lamp back. Then my boss came up the cliff in the dark 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: map
+      recap: true
+      time: "3:01 AM"
+      place: HARBOUR CHART
+      light: 98
+      route: [[0.3, 0.95], [0.3, 0.15]]
+      route_cue: 0
+      route_end: teeth
+      stops:
+        - {x: 0.3, y: 0.8, label: "Old spot · the safe channel", cue: teeth}
+        - {x: 0.3, y: 0.5, label: "New spot · onto the Teeth", ghost: true, cue: teeth}
+      say: "Last time, you learned the moved lamp leads ships onto the rocks, and the Treve family got rich from the wrecks."
+    - scene: title
+      say: "False Light. Night five."
+    - scene: inventory
+      time: "10:30 PM"
+      place: THE STORE ROOM
+      light: 99
+      items:
+        - {icon: key, count: 1, label: big spanner, cue: spanner}
+        - {icon: can, count: 1, label: lamp oil, cue: oil}
+        - {icon: matches, count: 1, label: matches, cue: matches}
+      total: {text: "Move it back. Light it.", cue: back}
+      say: "Tonight's goal: put the lamp back where it belongs. A big spanner for the bolts. A can of lamp oil. A box of matches. And not much time before three."
+    - scene: street
+      time: "1:00 AM"
+      place: THE CLIFF
+      light: [98, 80]
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.65
+      you: {light: true, facing: -1, action: scared}
+      sfx: [{name: hit, at: bolt, gain: 0.7}, {name: hit, at: "70%", gain: 0.7}]
+      say: "It takes two hours. Bolt by rusty bolt, you drag the iron post back, twenty yards, onto the old holes. Your hands are cut and bleeding. Then, below you on the path, a torch."
+    - scene: street
+      time: "2:55 AM"
+      light: 78
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.7
+      you: {light: true, facing: 1}
+      people: [{x: 0.8, action: walk, facing: -1, color: "#2c2c34", drift: -160, cue: treve}]
+      heartbeat: treve
+      say: "Mr. Treve. Climbing toward you in a long black coat. Leave it, he says, very calmly. My family has kept that lamp dark for a hundred and fifty years. Out at sea, the Saint Bride's lanterns are coming in."
+    - scene: choice
+      time: "2:56 AM"
+      base: {scene: street, stop: 0, sea: true, rooftop: true, dark: 0.7, you: {light: true, facing: 1}, people: [{x: 0.65, action: idle, facing: -1, color: "#2c2c34"}]}
+      question: "Light the lamp or run?"
+      options:
+        - {text: Light it, cue: light}
+        - {text: Run, cue: run}
+      say: "Do you light the lamp... or run?"
+    - scene: endcard
+      time: "2:56 AM"
+      hold: 1.6
+      say: "Follow for the last night."
+
+- id: false-light-6
+  format: stickman
+  series: FALSE LIGHT
+  day: 6
+  day_label: NIGHT
+  meter_label: LAMP
+  place: THE CLIFF
+  title: "I lit the old harbour lamp. The ship that sank in 1868 finally came home 🌊"
+  tags: [stickman, animation, horror, story, lighthouse, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "2:56 AM"
+      place: THE CLIFF
+      light: 78
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.7
+      you: {light: true, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#2c2c34"}]
+      say: "Last time, you moved the lamp back, and Mr. Treve came up the cliff to stop you."
+    - scene: title
+      say: "False Light. The last night."
+    - scene: street
+      time: "2:58 AM"
+      light: [77, 99]
+      stop: 0
+      sea: true
+      rooftop: true
+      dark: 0.5
+      you: {light: true, facing: -1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#2c2c34", fade: flares}]
+      sfx: [{name: whoosh, at: flares, gain: 0.8}]
+      say: "Tonight's goal: light it. You rip off the boards, pour the oil, and strike a match. The old lamp flares up, bright and gold. When you turn round, Mr. Treve is gone. Just gone."
+    - scene: room
+      time: "3:00 AM"
+      place: THE LAMP ROOM
+      light: 97
+      wall: "#5a5a50"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      dark: 0.5
+      you: {x: 0.35, action: idle, facing: 1}
+      window_lights: [{x: 0.15, y: 0.6, color: "#ffd27a", n: 3, drift: 0.9, cue: swing}]
+      say: "From the tower, you watch. The Saint Bride's lanterns swing round. They line up the two lights, and glide down the true channel, past the Teeth. Into the harbour. On the wind, you hear men cheering."
+    - scene: street
+      time: "6:00 AM"
+      place: THE HARBOUR
+      light: 96
+      stop: 0
+      sea: true
+      dawn: true
+      dark: 0.05
+      you: {light: false, facing: 1}
+      say: "At dawn, on the harbour wall, sits a ship's bell. Green with age, still dripping. Engraved on it, Saint Bride, eighteen sixty eight."
+    - scene: room
+      time: "9:00 AM"
+      place: TRUST OFFICE
+      light: 95
+      wall: "#6a5a4a"
+      furniture: false
+      desk: true
+      clock: true
+      you: {x: 0.45, action: scared, facing: 1}
+      heartbeat: face
+      say: "In the trust office, behind Mr. Treve's desk, an old oil painting. Josiah Treve, eighteen sixty eight. It's the same face. Exactly the same face. And that night, at three, someone has moved the harbour lamp again. And new lanterns are coming in."
+    - scene: choice
+      time: "9:01 AM"
+      base: {scene: room, wall: "#6a5a4a", furniture: false, desk: true, clock: true, you: {x: 0.45, action: scared, facing: 1}}
+      question: "Run to the lamp or call the coastguard?"
+      options:
+        - {text: The lamp, cue: lamp}
+        - {text: Coastguard, cue: coastguard}
+      say: "So. Do you run back up to the lamp... or call the coastguard?"
+    - scene: endcard
+      time: "9:01 AM"
+      final: true
+      hold: 1.8
+      say: "Follow for a brand new story."
