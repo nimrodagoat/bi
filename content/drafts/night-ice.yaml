@@ -1,0 +1,466 @@
+# NIGHT ICE (6 parts). You are the night ice-keeper at Elm Park ice rink,
+# ten PM to six AM: resurface the ice, watch the cameras.
+# Cast: you (ice-keeper, in the booth), Pete Dane (the owner, on the phone),
+# and the Skater: a small figure in a white skating dress and a knitted hat,
+# who skates the empty rink at 3 AM while the old record player plays a waltz.
+# The idea, said plainly: Rosa and Leo Dane won the 1959 national pairs title
+# here. Leo died in 1961. Rosa, now 88, lives in the flat above the rink and
+# has memory problems; when she hears the waltz she comes down to skate their
+# routine. Pete's rules (resurface over any marks, don't follow them, never
+# play the music) are to keep her safe, and her secret.
+# Twist: the "ghost" is alive. Final: Pete skates Leo's part with his mum.
+# Sting: the next night Rosa is asleep upstairs, yet the fresh ice shows two
+# sets of skate marks side by side, and the record player is spinning.
+- id: night-ice-1
+  format: stickman
+  series: NIGHT ICE
+  day: 1
+  day_label: NIGHT
+  meter_label: ICE
+  place: ELM PARK ICE RINK
+  title: "I'm the night keeper at an ice rink. At 3 AM I found fresh skate marks on the empty ice ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: room
+      time: "10:00 PM"
+      place: THE BOOTH
+      light: 100
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      monitors: true
+      you: {x: 0.4, action: idle, facing: 1}
+      say: "You take the night job at Elm Park ice rink. Ten PM to six AM. You keep the ice smooth, and watch the cameras from the little booth above the rink."
+    - scene: radio
+      time: "10:05 PM"
+      on: phone
+      chip: {text: "Pete Dane · owner", cue: pete, y: 470}
+      radio_label: "PHONE · PETE DANE"
+      say:
+        - "Pete Dane, the owner, phones with the rules."
+        - radio: "Three rules. Smooth the ice at midnight and at four. If you find skate marks on fresh ice, smooth them over, and don't follow them. And never play the old record player in the booth."
+    - scene: title
+      say: "Night Ice. Night one."
+    - scene: hallway
+      time: "12:00 AM"
+      place: THE RINK
+      light: 99
+      lights: "on"
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      rule: {n: 1, text: "Smooth the ice at 12 and 4"}
+      say: "Rule number one. At midnight, you drive the big ice machine round and round, until the whole rink is smooth as glass. Tonight's goal: keep it perfect until six."
+    - scene: hallway
+      time: "1:00 AM"
+      light: 98
+      lights: "on"
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      rule: {n: 3, text: Never play the record player}
+      say: "Rule number three. Never play the old record player in the booth. It's covered in dust, with one record still on it. A waltz, from nineteen fifty nine."
+    - scene: hallway
+      time: "3:00 AM"
+      light: 94
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      rule: {n: 2, text: "Skate marks? Smooth them, don't follow"}
+      heartbeat: marks
+      say: "Rule number two. At three AM, you check the ice. In the middle of the empty rink, there are fresh skate marks. A perfect figure eight. Nobody came in. The doors are locked."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff"}
+      question: "Smooth them over or follow them?"
+      options:
+        - {text: Smooth them, cue: smooth}
+        - {text: Follow them, cue: follow}
+      say: "Do you smooth them over... or follow them?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night two."
+
+- id: night-ice-2
+  format: stickman
+  series: NIGHT ICE
+  day: 2
+  day_label: NIGHT
+  meter_label: ICE
+  place: ELM PARK ICE RINK
+  title: "At 3 AM the record player at my ice rink started playing a waltz by itself ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: hallway
+      recap: true
+      time: "3:01 AM"
+      place: THE RINK
+      light: 93
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      say: "Last night, you found a perfect figure eight carved into the empty ice at three AM."
+    - scene: title
+      say: "Night Ice. Night two."
+    - scene: hallway
+      time: "3:05 AM"
+      light: 92
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      say: "You smooth them over, like the rules say. But the next night, before three, you sit in the booth and watch the camera. Tonight's goal: see who's making the marks. Your coffee goes cold."
+    - scene: room
+      time: "3:00 AM"
+      place: THE BOOTH
+      light: 90
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      monitors: true
+      dark: 0.4
+      you: {x: 0.35, action: scared, facing: 1}
+      sfx: [{name: click, at: needle, gain: 0.6}]
+      heartbeat: waltz
+      say: "At three, behind you, there's a click. The old record player is turning, all by itself. The needle drops. Crackling, slow and sad, a waltz fills the empty rink."
+    - scene: cctv
+      time: "3:02 AM"
+      cam: "CAM 01 · THE RINK"
+      light: 89
+      view: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 4.0, x: -0.3, to_z: 3.0, cue: white}]}
+      say: "And on the rink camera, a small figure in a white skating dress glides out onto the ice. No sound of blades. Just the music. Round, and round. Her arms are held out, as if someone is holding her hands. But she's all alone."
+    - scene: choice
+      time: "3:03 AM"
+      base: {scene: cctv, cam: "CAM 01 · THE RINK", view: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 3.0, x: -0.3}]}}
+      question: "Phone Pete or go down to the ice?"
+      options:
+        - {text: Phone Pete, cue: phone}
+        - {text: Go down, cue: down}
+      say: "Do you phone Pete... or go down to the ice?"
+    - scene: endcard
+      time: "3:03 AM"
+      hold: 1.6
+      say: "Follow for night three."
+
+- id: night-ice-3
+  format: stickman
+  series: NIGHT ICE
+  day: 3
+  day_label: NIGHT
+  meter_label: ICE
+  place: ELM PARK ICE RINK
+  title: "The skate marks on my empty ice rink spelled out a name ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: cctv
+      recap: true
+      time: "3:03 AM"
+      cam: "CAM 01 · THE RINK"
+      light: 98
+      view: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 3.0, x: -0.3}]}
+      say: "Last time, the old record player played a waltz by itself, and a figure in white skated the empty rink."
+    - scene: title
+      say: "Night Ice. Night three."
+    - scene: radio
+      time: "3:04 AM"
+      on: phone
+      chip: {text: "Pete Dane · owner", cue: pete, y: 470}
+      radio_label: "PHONE · PETE DANE"
+      say:
+        - "You phone Pete. He answers on the first ring, wide awake."
+        - radio: "Turn the music off. Don't go on the ice. Please. Just do what I said."
+    - scene: map
+      time: "10:00 PM"
+      place: TROPHY CABINET
+      light: 97
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: died
+      stops:
+        - {x: 0.3, y: 0.85, label: "1959 · National Pairs Champions", cue: champions}
+        - {x: 0.3, y: 0.65, label: "Rosa and Leo Dane · Elm Park", cue: rosa}
+        - {x: 0.3, y: 0.45, label: "Leo Dane · 1931 to 1961", ghost: true, cue: died}
+      say: "Tonight's goal: find out who skated here. In the dusty trophy cabinet. Nineteen fifty nine, national pairs champions. Rosa and Leo Dane, of Elm Park. And a small brass plate. Leo Dane, died nineteen sixty one."
+    - scene: hallway
+      time: "3:30 AM"
+      place: THE RINK
+      light: 92
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      heartbeat: leo
+      say: "That night, after the waltz stops, you go down to look at the ice. The skate marks aren't a figure eight this time. They're letters. Three big letters, carved across the rink. L. E. O. The cuts are fresh and deep."
+    - scene: choice
+      time: "3:31 AM"
+      base: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff"}
+      question: "Turn the music off or let it play?"
+      options:
+        - {text: Music off, cue: off}
+        - {text: Let it play, cue: play}
+      say: "Tomorrow night, do you turn the music off... or let it play?"
+    - scene: endcard
+      time: "3:31 AM"
+      hold: 1.6
+      say: "Follow for night four."
+
+- id: night-ice-4
+  format: stickman
+  series: NIGHT ICE
+  day: 4
+  day_label: NIGHT
+  meter_label: ICE
+  place: THE RINK
+  title: "I let the waltz play and went down onto the ice. The skater took my hand ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: hallway
+      recap: true
+      time: "3:31 AM"
+      place: THE RINK
+      light: 98
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      say: "Last time, the skate marks spelled a name. Leo. The 1959 champion who died in 1961."
+    - scene: title
+      say: "Night Ice. Night four."
+    - scene: hallway
+      time: "3:00 AM"
+      light: 97
+      lights: "off"
+      dark: 0.45
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 5.0, x: 0.3, to_z: 2.5, cue: glides}]
+      say: "Tonight's goal: talk to her. You let the waltz play, and step out onto the ice in your boots. She glides out of the dark. Small. A white dress. A knitted hat pulled down low. She circles you, slowly. Her skates make no sound at all. Round and round, closer each time, like she's looking for someone."
+    - scene: hallway
+      time: "3:05 AM"
+      light: 96
+      lights: "off"
+      dark: 0.45
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.5, x: 0.1}]
+      heartbeat: leo
+      say: "Then she stops, right in front of you, and whispers. Leo? Is that you? Her voice is tiny, and hopeful, and very old."
+    - scene: hallway
+      time: "3:06 AM"
+      light: 95
+      lights: "off"
+      dark: 0.45
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.0, x: 0.05}]
+      sfx: [{name: hit, at: stumbles, gain: 0.5}]
+      say: "She stumbles. You catch her hand without thinking. And it isn't cold. It's warm. Thin, and shaking, and very real. She looks up at you, puzzled, like she's waking from a dream."
+    - scene: choice
+      time: "3:07 AM"
+      base: {scene: hallway, lights: "off", dark: 0.45, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 2.0, x: 0.05}]}
+      question: "Ask her name or call Pete?"
+      options:
+        - {text: Ask her name, cue: ask}
+        - {text: Call Pete, cue: call}
+      say: "Do you ask her name... or call Pete?"
+    - scene: endcard
+      time: "3:07 AM"
+      hold: 1.6
+      say: "Follow for night five."
+
+- id: night-ice-5
+  format: stickman
+  series: NIGHT ICE
+  day: 5
+  day_label: NIGHT
+  meter_label: ICE
+  place: THE RINK
+  title: "The skater on my empty ice rink at 3 AM wasn't a ghost ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: hallway
+      recap: true
+      time: "3:07 AM"
+      place: THE RINK
+      light: 98
+      lights: "off"
+      dark: 0.45
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.0, x: 0.05}]
+      say: "Last time, the skater called you Leo, and when you caught her hand, it was warm."
+    - scene: title
+      say: "Night Ice. Night five."
+    - scene: hallway
+      time: "3:08 AM"
+      light: 97
+      lights: "on"
+      dark: 0.2
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.0, x: 0.05}]
+      say: "Tonight's goal: find out who she is. You ask her name. She smiles. Rosa. She pulls off her hat. Her hair is snow white. She's old. Very old. Not a ghost at all."
+    - scene: hallway
+      time: "3:10 AM"
+      light: 96
+      lights: "on"
+      dark: 0.2
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.0, x: 0.05}, {who: person, z: 6.0, x: -0.4, to_z: 3.0, cue: mum}]
+      say: "Then the side door bangs open. Pete runs onto the ice in his pyjamas. Mum! It's Rosa Dane. Eighty eight years old. She lives in the flat above the rink."
+    - scene: radio
+      time: "3:20 AM"
+      on: pete
+      chip: {text: "Pete Dane · owner", cue: pete, y: 470}
+      radio_label: "PETE DANE"
+      say:
+        - "Pete sits on the ice with you, and tells you everything."
+        - radio: "Her memory's going. Some nights she hears that waltz in her head and comes down to skate it. Their routine. Hers and Dad's. The rules were to keep her safe. And to keep it quiet."
+    - scene: choice
+      time: "3:21 AM"
+      base: {scene: hallway, lights: "on", dark: 0.2, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 2.0, x: 0.05}, {who: person, z: 3.0, x: -0.4}]}
+      question: "Help her finish the routine or take her upstairs?"
+      options:
+        - {text: Finish it, cue: finish}
+        - {text: Upstairs, cue: upstairs}
+      say: "Do you help her finish the routine... or take her back upstairs?"
+    - scene: endcard
+      time: "3:21 AM"
+      hold: 1.6
+      say: "Follow for the last night."
+
+- id: night-ice-6
+  format: stickman
+  series: NIGHT ICE
+  day: 6
+  day_label: NIGHT
+  meter_label: ICE
+  place: THE RINK
+  title: "I helped an 88-year-old champion skate her last routine. Then I checked the ice ⛸️"
+  tags: [stickman, animation, horror, story, ice rink, mystery]
+  shots:
+    - scene: hallway
+      recap: true
+      time: "3:21 AM"
+      place: THE RINK
+      light: 95
+      lights: "on"
+      dark: 0.2
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      figures: [{who: person, z: 2.0, x: 0.05}, {who: person, z: 3.0, x: -0.4}]
+      say: "Last time, the skater turned out to be Rosa Dane, eighty eight, skating the routine she did with her late husband."
+    - scene: title
+      say: "Night Ice. The last night."
+    - scene: room
+      time: "3:25 AM"
+      place: THE BOOTH
+      light: 94
+      wall: "#5a6a78"
+      furniture: false
+      desk: true
+      clock: true
+      monitors: true
+      you: {x: 0.4, action: idle, facing: 1}
+      sfx: [{name: click, at: needle, gain: 0.6}]
+      say: "Tonight's goal: let her finish. You run up to the booth, lift the needle back to the start, and turn the waltz up loud. Down on the ice, Pete is lacing up an old pair of skates."
+    - scene: cctv
+      time: "3:30 AM"
+      cam: "CAM 01 · THE RINK"
+      light: 93
+      view: {scene: hallway, lights: "on", dark: 0.2, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff", figures: [{who: person, z: 3.0, x: 0.1, to_z: 2.2}, {who: person, z: 3.2, x: -0.2, to_z: 2.4}]}
+      say: "Pete takes his dad's part. Mother and son skate the nineteen fifty nine routine, slow and careful, all the way to the end. Rosa is laughing. Afterwards, she pats your cheek. Same time tomorrow, Leo."
+    - scene: radio
+      time: "3:00 AM"
+      on: phone
+      chip: {text: "Pete Dane · owner", cue: pete, y: 470}
+      radio_label: "PHONE · PETE DANE"
+      say:
+        - "The next night, at three, Pete phones."
+        - radio: "Mum's fast asleep tonight. I'm sitting right next to her. Just wanted you to know."
+    - scene: hallway
+      time: "3:30 AM"
+      light: 92
+      lights: "off"
+      dark: 0.5
+      boards: true
+      wall: "#7f98aa"
+      floor: "#e6f0f6"
+      carpet: "#d4e4ee"
+      ceiling: "#1e2a36"
+      exit_color: "#ffffff"
+      heartbeat: two
+      say: "But behind you, the record player is spinning. And on the fresh ice, there are skate marks. Two sets, side by side. A perfect pairs routine."
+    - scene: choice
+      time: "3:31 AM"
+      base: {scene: hallway, lights: "off", dark: 0.5, boards: true, wall: "#7f98aa", floor: "#e6f0f6", carpet: "#d4e4ee", ceiling: "#1e2a36", exit_color: "#ffffff"}
+      question: "Watch the camera or stop the record?"
+      options:
+        - {text: Watch, cue: watch}
+        - {text: Stop it, cue: stop}
+      say: "So. Do you watch the camera... or stop the record?"
+    - scene: endcard
+      time: "3:31 AM"
+      final: true
+      hold: 1.8
+      say: "Follow for a brand new story."

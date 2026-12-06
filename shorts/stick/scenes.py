@@ -498,6 +498,14 @@ def hallway(cv, shot, t):
     for k, (sx, z) in enumerate([(-1, 1.5), (1, 2.3), (-1, 3.5), (1, 4.5), (-1, 5.7), (1, 6.9), (-1, 8.0)]):
         sh = 1 / (1 + 0.17 * (z - Z0))
         pts = [proj(sx, -1, z), proj(sx, 0.75, z), proj(sx, 0.75, z + 0.5), proj(sx, -1, z + 0.5)]
+        if o.get("boards"):  # an ice rink: low white barrier boards with a coloured kick-strip, no doors
+            board = [proj(sx, -1, z - 0.3), proj(sx, -0.55, z - 0.3), proj(sx, -0.55, z + 0.85), proj(sx, -1, z + 0.85)]
+            fill(ctx, board, shade("#e8eef2", sh))
+            strip = [proj(sx, -0.62, z - 0.3), proj(sx, -0.55, z - 0.3), proj(sx, -0.55, z + 0.85), proj(sx, -0.62, z + 0.85)]
+            fill(ctx, strip, shade("#c0392b", sh))
+            kick = [proj(sx, -1, z - 0.3), proj(sx, -0.92, z - 0.3), proj(sx, -0.92, z + 0.85), proj(sx, -1, z + 0.85)]
+            fill(ctx, kick, shade("#f5c518", sh))
+            continue
         fill(ctx, pts, shade("#2a1a10", sh))
         inner = [proj(sx, -1, z + 0.04), proj(sx, 0.7, z + 0.04), proj(sx, 0.7, z + 0.46), proj(sx, -1, z + 0.46)]
         if o.get("timbers"):  # a mine tunnel: wooden pit props and a roof beam instead of doors
