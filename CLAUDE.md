@@ -27,7 +27,15 @@ CC only; credits go in the description automatically; `image: {search: ...}`). 5
 (40-60 s), hook first, true twist at the end, "Follow for another tale from the wizard." Check pictures
 with the "Check pictures" workflow (pictures.yml -> `pictures` branch; this sandbox can't reach
 Wikimedia). Batches live in content/drafts/wizard-tales*.yaml. Upload hashtags and category come from
-`stickman.style_upload.whiteboard` in config.yaml. `schedule.every_hours` sets the pace. The stickman
+`stickman.style_upload.whiteboard` in config.yaml. `schedule.every_hours` sets the pace.
+3D tales (`style: wizard3d`, drafts in content/drafts/wizard3d-tales*.yaml): the 3D wizard in his tower
+study (tools/blender/wizard3d.py, one reusable Blender set) tells the story while each shot's
+`picture: {search: ...}` (or `big: "WORD"`) appears in a golden frame; shots use `scene: footage` and a
+wizard `pose` (idle, point, cast, shrug); 115-130 words (about 42-50 s). They take ~1.5 h to render, so
+the "Make 3D" workflow (make-3d.yml, every 3 h) renders the next one ahead of time on 16 machines
+(tools/wizard3d_make.py pick/plan/compose) and stores it in the `wizard3d` release; Daily Short downloads
+ready ones and posts them in their turn (an unready 3D tale is skipped for the next 2D one), then
+deletes the release asset. A dispatch with an id from content/drafts/ makes a test that is never posted. The stickman
 stories below are paused (NIGHT ICE stopped after part 4; parts 5-6 and THE FLIGHT are in drafts).
 
 **Previous format, Oct 19 to Dec 8: stickman stories**

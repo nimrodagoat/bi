@@ -14,11 +14,11 @@
     - scene: footage
       big: "1901"
       pose: point
-      say: "In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure."
+      say: "In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure. Bronze statues, glass, coins and jewellery."
     - scene: footage
       picture: {search: "Antikythera mechanism fragment A"}
       pose: idle
-      say: "Among the statues was a small lump of corroded bronze. Nobody paid it much attention."
+      say: "Among the statues was a small lump of corroded bronze. Nobody paid it much attention. For years, nobody looked closely."
     - scene: footage
       big: "GEARS"
       pose: cast
@@ -26,7 +26,7 @@
     - scene: footage
       picture: {search: "Antikythera mechanism reconstruction"}
       pose: point
-      say: "Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses."
+      say: "Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses, and keep track of the Olympic Games."
     - scene: footage
       big: "2000 YEARS"
       pose: shrug
@@ -45,7 +45,7 @@
     - scene: footage
       picture: {search: "Voynich manuscript page plants"}
       pose: point
-      say: "There's a book in a library at Yale University that nobody in the world can read."
+      say: "There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years."
     - scene: footage
       big: "UNREADABLE"
       pose: idle
@@ -53,7 +53,7 @@
     - scene: footage
       big: "1912"
       pose: cast
-      say: "It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve."
+      say: "It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor."
     - scene: footage
       big: "1400s"
       pose: point
@@ -62,7 +62,7 @@
       picture: {search: "Voynich manuscript text"}
       pose: shrug
       hold: 0.5
-      say: "Code breakers, linguists and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard."
+      say: "Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard."
 
 - id: wizard3d-mansa-musa
   format: stickman
@@ -76,11 +76,11 @@
     - scene: footage
       picture: {search: "Catalan Atlas Mansa Musa"}
       pose: point
-      say: "In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca."
+      say: "In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months."
     - scene: footage
       big: "GOLD"
       pose: cast
-      say: "He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold."
+      say: "He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it."
     - scene: footage
       big: "CAIRO"
       pose: idle
@@ -88,7 +88,7 @@
     - scene: footage
       picture: {search: "Djinguereber Mosque Timbuktu"}
       pose: point
-      say: "Back home, he built mosques and helped turn Timbuktu into a great city of learning."
+      say: "Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there."
     - scene: footage
       big: "RICHEST?"
       pose: shrug
@@ -107,7 +107,7 @@
     - scene: footage
       picture: {search: "Great Wall of China Mutianyu"}
       pose: point
-      say: "You've probably heard it. The Great Wall of China is the only human-made thing you can see from space."
+      say: "You've probably heard it. The Great Wall of China is the only human-made thing you can see from space. It's in quizzes, books, and even old school lessons."
     - scene: footage
       big: "MYTH"
       pose: cast
@@ -115,11 +115,11 @@
     - scene: footage
       picture: {search: "Great Wall of China from the air"}
       pose: idle
-      say: "The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it."
+      say: "The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it. From far away, it simply blends in."
     - scene: footage
       picture: {search: "Earth from the Moon Apollo"}
       pose: point
-      say: "From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either."
+      say: "From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either, in two thousand and three."
     - scene: footage
       big: "CITY LIGHTS"
       pose: shrug
@@ -142,11 +142,11 @@
     - scene: footage
       picture: {search: "Moai Ahu Tongariki"}
       pose: idle
-      say: "They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them."
+      say: "They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles."
     - scene: footage
       big: "THEY WALKED"
       pose: cast
-      say: "So how? The islanders' legends had an answer. The statues walked."
+      say: "So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana."
     - scene: footage
       big: "ROCK, ROCK"
       pose: point
@@ -155,7 +155,7 @@
       picture: {search: "Moai Easter Island sunset"}
       pose: shrug
       hold: 0.5
-      say: "The legend was right all along. Follow for another tale from the wizard."
+      say: "The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard."
 
 - id: wizard3d-roanoke
   format: stickman
@@ -173,7 +173,7 @@
     - scene: footage
       picture: {search: "Virginia Dare baptism"}
       pose: idle
-      say: "Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter."
+      say: "Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter, Virginia Dare, the first English child born in America."
     - scene: footage
       big: "3 YEARS"
       pose: cast
@@ -186,4 +186,4 @@
       picture: {search: "Croatoan carved tree Roanoke"}
       pose: shrug
       hold: 0.5
-      say: "A storm stopped him from searching. Nobody knows for sure what happened to them. Follow for another tale from the wizard."
+      say: "A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard."
