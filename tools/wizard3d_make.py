@@ -4,6 +4,7 @@
     python tools/wizard3d_make.py pick               which 3D tale to make next ('' if enough are ready)
     python tools/wizard3d_make.py plan ID WORK       voice + timeline + pictures -> WORK/plan.json etc.
     python tools/wizard3d_make.py compose WORK OUT   Blender frames (WORK/frames) + voice + captions -> OUT
+    python tools/wizard3d_make.py queued ID          exit 0 if ID is in the queue (a test from drafts is not)
 
 A 3D tale in content/queue.yaml looks like a 2D one but with `style: wizard3d`;
 each shot has `scene: footage`, `say`, and either `picture: {search: ...}` or
@@ -143,6 +144,8 @@ if __name__ == "__main__":
         cmd_pick()
     elif cmd == "plan":
         cmd_plan(sys.argv[2], Path(sys.argv[3]))
+    elif cmd == "queued":
+        sys.exit(0 if any(q.get("id") == sys.argv[2] for q in store.load_queue()) else 1)
     elif cmd == "compose":
         cmd_compose(Path(sys.argv[2]), Path(sys.argv[3]))
     else:

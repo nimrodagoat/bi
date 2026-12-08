@@ -139,6 +139,9 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
+          if ! python tools/wizard3d_make.py queued "${{ needs.plan.outputs.id }}"; then
+            echo "A test from content/drafts: only the preview copy is kept, nothing will be posted."; exit 0
+          fi
           gh release view wizard3d >/dev/null 2>&1 || gh release create wizard3d --title "3D wizard tales (rendered, waiting to post)" \
             --notes "Made by the Make 3D workflow; each video is removed once it's posted."
           gh release upload wizard3d "output/${{ needs.plan.outputs.id }}.mp4" --clobber
