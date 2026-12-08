@@ -19,7 +19,18 @@ a twist or punchline at the end; mix suspense-with-a-twist, comedy and wholesome
 all original (never copy other channels' stories); no emoji inside messages (the
 font can't draw them; titles may have one).
 
-**Current format since Oct 19 (owner loved the test): stickman stories**
+**Current format since Dec 8 (owner): ONLY WIZARD VIDEOS**, 2-3 2D "wizard tales" plus 2 3D
+wizard videos a day (3D once its pipeline is live). 2D tales: `format: stickman`, `style: whiteboard`,
+`narrator: wizard` (en-GB-RyanNeural, -8%, -12Hz), series WIZARD'S TALES: a cartoon wizard on a white
+page tells a true story from history or legend with real Wikimedia Commons pictures (public domain /
+CC only; credits go in the description automatically; `image: {search: ...}`). 5 shots, 100-120 words
+(40-60 s), hook first, true twist at the end, "Follow for another tale from the wizard." Check pictures
+with the "Check pictures" workflow (pictures.yml -> `pictures` branch; this sandbox can't reach
+Wikimedia). Batches live in content/drafts/wizard-tales*.yaml. Upload hashtags and category come from
+`stickman.style_upload.whiteboard` in config.yaml. `schedule.every_hours` sets the pace. The stickman
+stories below are paused (NIGHT ICE stopped after part 4; parts 5-6 and THE FLIGHT are in drafts).
+
+**Previous format, Oct 19 to Dec 8: stickman stories**
 (`format: stickman`, `shots:`): original animated survival series in the style
 of an example reel the owner sent: day counter + clock + place + meter in the
 corner, numbered rules, inventory board, radio, blueprint map, CCTV feeds,
