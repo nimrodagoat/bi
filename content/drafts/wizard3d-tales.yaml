@@ -12,7 +12,7 @@
   tags: [history, ancient greece, antikythera mechanism, archaeology, wizard]
   shots:
     - scene: footage
-      picture: {search: "Antikythera wreck sponge divers 1901"}
+      big: "1901"
       pose: point
       say: "In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure."
     - scene: footage
@@ -47,7 +47,7 @@
       pose: point
       say: "There's a book in a library at Yale University that nobody in the world can read."
     - scene: footage
-      picture: {search: "Voynich manuscript botanical folio"}
+      big: "UNREADABLE"
       pose: idle
       say: "It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises."
     - scene: footage
@@ -82,7 +82,7 @@
       pose: cast
       say: "He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold."
     - scene: footage
-      picture: {search: "Cairo medieval painting"}
+      big: "CAIRO"
       pose: idle
       say: "When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards."
     - scene: footage
