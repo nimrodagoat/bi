@@ -25,7 +25,7 @@
       say: "She danced all day, and all night. Within a week, dozens had joined her. By the end of summer, some say hundreds."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MORE DANCING!", cue: idea, y: 0.36, size: 130}
+      big: {text: "MORE DANCING!", cue: 0.1, y: 0.36, size: 130}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
       say: "The town leaders had an idea. More dancing would cure them! So they built a stage, and hired musicians."
     - scene: whiteboard
@@ -36,7 +36,7 @@
       say: "It did not work. Dancers collapsed from exhaustion. At last, they were taken to a shrine of Saint Vitus in the hills, and slowly, it stopped."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "?", cue: nobody, y: 0.36, size: 260}
+      big: {text: "?", cue: 0.1, y: 0.36, size: 260}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       hold: 0.5
       say: "To this day, nobody knows for sure what started it. Follow for another tale from the wizard."
@@ -76,7 +76,7 @@
       say: "But emus are fast, and they scatter. The commander admitted they could face machine guns like tanks. Every time the soldiers got close, the flock split into small groups and ran in every direction."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "EMUS WIN", cue: won, y: 0.36, size: 170}
+      big: {text: "EMUS WIN", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       hold: 0.5
       say: "After a few weeks, the soldiers pulled out. Newspapers joked that the emus had won the war. Follow for another tale from the wizard."
@@ -104,7 +104,7 @@
       say: "The powder blew. An iron rod, over a metre long, shot up through his cheek, behind his eye, and out of the top of his head."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "HE LIVED", cue: survived, y: 0.36, size: 170}
+      big: {text: "HE LIVED", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
       say: "He survived. Minutes later, he was sitting up and talking. Later, he walked up the stairs to see the doctor, almost without help."
     - scene: whiteboard
@@ -115,7 +115,7 @@
       say: "But his friends said he had changed. Ruder. More stubborn. They said he was no longer Gage."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE BRAIN", cue: front, y: 0.36, size: 160}
+      big: {text: "THE BRAIN", cue: 0.1, y: 0.36, size: 160}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       hold: 0.5
       say: "His story helped doctors learn that the front of the brain is tied to who we are. Follow for another tale from the wizard."
@@ -137,22 +137,22 @@
       say: "On a mild January day in nineteen nineteen, in Boston, a giant steel tank burst open. It was full of molasses, used to make rum and explosives."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "8 MILLION LITRES", cue: litres, y: 0.36, size: 110}
+      big: {text: "8 MILLION LITRES", cue: 0.1, y: 0.36, size: 110}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
       say: "Over eight million litres of thick, sticky syrup rushed into the streets, in a wave taller than a house."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FAST!", cue: faster, y: 0.36, size: 220}
+      big: {text: "FAST!", cue: 0.1, y: 0.36, size: 220}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "It moved faster than a person could run, and knocked buildings right off their foundations."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WAIST DEEP", cue: waded, y: 0.36, size: 150}
+      big: {text: "WAIST DEEP", cue: 0.1, y: 0.36, size: 150}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       say: "Twenty one people died. Rescuers waded through syrup up to their waists. The clean-up took weeks."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SNIFF", cue: smell, y: 0.36, size: 170}
+      big: {text: "SNIFF", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       hold: 0.5
       say: "People in Boston say that for years afterwards, on hot summer days, the whole area still smelled of molasses. Follow for another tale from the wizard."
@@ -180,12 +180,12 @@
       say: "But the oldest record of it, a church window made around the year thirteen hundred, tells something stranger."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1284", cue: year, y: 0.36, size: 230}
+      big: {text: "1284", cue: 0.1, y: 0.36, size: 230}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
       say: "In twelve eighty four, a piper in bright clothes led one hundred and thirty children out of Hamelin. They were never seen again."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NO RATS", cue: rats, y: 0.36, size: 190}
+      big: {text: "NO RATS", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       say: "And the rats? There are no rats in the oldest story. They were added almost three hundred years later."
     - scene: whiteboard
@@ -213,7 +213,7 @@
       say: "In December eighteen seventy two, sailors spotted a ship drifting in the Atlantic. The Mary Celeste."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NOBODY", cue: nobody, y: 0.36, size: 190}
+      big: {text: "NOBODY", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
       say: "They climbed aboard. Nobody was there. Not the captain. Not his wife. Not their little daughter. Not one of the crew."
     - scene: whiteboard
@@ -224,7 +224,7 @@
       say: "Food and clothes were still on board. The cargo of barrels was almost untouched. But the lifeboat was gone."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "?", cue: rumours, y: 0.36, size: 260}
+      big: {text: "?", cue: 0.1, y: 0.36, size: 260}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       say: "Wild rumours spread. Pirates. Sea monsters. A young writer even turned it into a spooky tale, and people believed it."
     - scene: whiteboard
@@ -258,7 +258,7 @@
       say: "Old maps were covered in sea monsters. In seventeen fifty two, a Norwegian bishop wrote that the Kraken was as big as a floating island."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MYTH?", cue: myth, y: 0.36, size: 200}
+      big: {text: "MYTH?", cue: 0.1, y: 0.36, size: 200}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       say: "For centuries, scientists called it a myth. Sailors had just seen whales, they said, or drunk too much rum."
     - scene: whiteboard
@@ -269,7 +269,7 @@
       say: "Then, in two thousand and four, Japanese scientists photographed a living giant squid deep in the ocean, for the very first time."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "REAL", cue: real, y: 0.36, size: 220}
+      big: {text: "REAL", cue: 0.1, y: 0.36, size: 220}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       hold: 0.5
       say: "Its eyes are as big as dinner plates. So maybe the sailors weren't lying. Follow for another tale from the wizard."
@@ -297,7 +297,7 @@
       say: "Then Vesuvius exploded. Ash and burning gas poured down, and buried the whole town. It happened so fast that many people had no time to run."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "PLINY", cue: pliny, y: 0.36, size: 200}
+      big: {text: "PLINY", cue: 0.1, y: 0.36, size: 200}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "A young man called Pliny watched from across the bay, and wrote down everything he saw. His letters still survive."
     - scene: whiteboard
@@ -337,7 +337,7 @@
       say: "But in Tuscany, in Italy, there's a real sword, stuck in a real stone. It has been there for over eight hundred years."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1180", cue: year, y: 0.36, size: 230}
+      big: {text: "1180", cue: 0.1, y: 0.36, size: 230}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
       say: "In eleven eighty, a knight named Galgano gave up fighting. He drove his sword into a rock, to use as a cross."
     - scene: whiteboard
@@ -348,7 +348,7 @@
       say: "For years, people thought it was a fake. Then scientists tested the metal. It really is from his time. Today it sits under a clear cover, so nobody can try to pull it out."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ARTHUR?", cue: arthur, y: 0.36, size: 190}
+      big: {text: "ARTHUR?", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       hold: 0.5
       say: "Some even wonder if his story helped inspire the legend of King Arthur. Follow for another tale from the wizard."
@@ -376,12 +376,12 @@
       say: "Rare striped tulips became so fashionable that one single bulb was said to be worth as much as a fine house in Amsterdam."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ON PAPER", cue: paper, y: 0.36, size: 170}
+      big: {text: "ON PAPER", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
       say: "People traded bulbs they hadn't even dug up yet. Just promises, on paper. Prices went up, and up, and up."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CRASH", cue: crashed, y: 0.36, size: 210}
+      big: {text: "CRASH", cue: 0.1, y: 0.36, size: 210}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       say: "Then, in February sixteen thirty seven, buyers stopped buying. Prices crashed, almost overnight."
     - scene: whiteboard

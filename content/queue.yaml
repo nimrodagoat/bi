@@ -15,1025 +15,396 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: night-ice-5
+- id: wizard-great-emu-war
   format: stickman
-  series: NIGHT ICE
-  day: 5
-  day_label: NIGHT
-  meter_label: ICE
-  place: THE RINK
-  title: The skater on my empty ice rink at 3 AM wasn't a ghost ⛸️
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - ice rink
-  - mystery
-  shots:
-  - scene: hallway
-    recap: true
-    time: 3:07 AM
-    place: THE RINK
-    light: 98
-    lights: 'off'
-    dark: 0.45
-    boards: true
-    wall: '#7f98aa'
-    floor: '#e6f0f6'
-    carpet: '#d4e4ee'
-    ceiling: '#1e2a36'
-    exit_color: '#ffffff'
-    figures:
-    - who: person
-      z: 2.0
-      x: 0.05
-    say: Last time, the skater called you Leo, and when you caught her hand, it was warm.
-  - scene: title
-    say: Night Ice. Night five.
-  - scene: hallway
-    time: 3:08 AM
-    light: 97
-    lights: 'on'
-    dark: 0.2
-    boards: true
-    wall: '#7f98aa'
-    floor: '#e6f0f6'
-    carpet: '#d4e4ee'
-    ceiling: '#1e2a36'
-    exit_color: '#ffffff'
-    figures:
-    - who: person
-      z: 2.0
-      x: 0.05
-    say: 'Tonight''s goal: find out who she is. You ask her name. She smiles. Rosa. She pulls off her hat. Her hair is snow white. She''s old. Very old. Not a ghost at all.'
-  - scene: hallway
-    time: 3:10 AM
-    light: 96
-    lights: 'on'
-    dark: 0.2
-    boards: true
-    wall: '#7f98aa'
-    floor: '#e6f0f6'
-    carpet: '#d4e4ee'
-    ceiling: '#1e2a36'
-    exit_color: '#ffffff'
-    figures:
-    - who: person
-      z: 2.0
-      x: 0.05
-    - who: person
-      z: 6.0
-      x: -0.4
-      to_z: 3.0
-      cue: mum
-    say: Then the side door bangs open. Pete runs onto the ice in his pyjamas. Mum! It's Rosa Dane. Eighty eight years old. She lives in the flat above the rink.
-  - scene: radio
-    time: 3:20 AM
-    true: pete
-    chip:
-      text: Pete Dane · owner
-      cue: pete
-      y: 470
-    radio_label: PETE DANE
-    say:
-    - Pete sits on the ice with you, and tells you everything.
-    - radio: Her memory's going. Some nights she hears that waltz in her head and comes down to skate it. Their routine. Hers and Dad's. The rules were to keep her safe. And to keep it quiet.
-  - scene: choice
-    time: 3:21 AM
-    base:
-      scene: hallway
-      lights: 'on'
-      dark: 0.2
-      boards: true
-      wall: '#7f98aa'
-      floor: '#e6f0f6'
-      carpet: '#d4e4ee'
-      ceiling: '#1e2a36'
-      exit_color: '#ffffff'
-      figures:
-      - who: person
-        z: 2.0
-        x: 0.05
-      - who: person
-        z: 3.0
-        x: -0.4
-    question: Help her finish the routine or take her upstairs?
-    options:
-    - text: Finish it
-      cue: finish
-    - text: Upstairs
-      cue: upstairs
-    say: Do you help her finish the routine... or take her back upstairs?
-  - scene: endcard
-    time: 3:21 AM
-    hold: 1.6
-    say: Follow for the last night.
-- id: night-ice-6
-  format: stickman
-  series: NIGHT ICE
-  day: 6
-  day_label: NIGHT
-  meter_label: ICE
-  place: THE RINK
-  title: I helped an 88-year-old champion skate her last routine. Then I checked the ice ⛸️
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - ice rink
-  - mystery
-  shots:
-  - scene: hallway
-    recap: true
-    time: 3:21 AM
-    place: THE RINK
-    light: 95
-    lights: 'on'
-    dark: 0.2
-    boards: true
-    wall: '#7f98aa'
-    floor: '#e6f0f6'
-    carpet: '#d4e4ee'
-    ceiling: '#1e2a36'
-    exit_color: '#ffffff'
-    figures:
-    - who: person
-      z: 2.0
-      x: 0.05
-    - who: person
-      z: 3.0
-      x: -0.4
-    say: Last time, the skater turned out to be Rosa Dane, eighty eight, skating the routine she did with her late husband.
-  - scene: title
-    say: Night Ice. The last night.
-  - scene: room
-    time: 3:25 AM
-    place: THE BOOTH
-    light: 94
-    wall: '#5a6a78'
-    furniture: false
-    desk: true
-    clock: true
-    monitors: true
-    you:
-      x: 0.4
-      action: idle
-      facing: 1
-    sfx:
-    - name: click
-      at: needle
-      gain: 0.6
-    say: 'Tonight''s goal: let her finish. You run up to the booth, lift the needle back to the start, and turn the waltz up loud. Down on the ice, Pete is lacing up an old pair of skates.'
-  - scene: cctv
-    time: 3:30 AM
-    cam: CAM 01 · THE RINK
-    light: 93
-    view:
-      scene: hallway
-      lights: 'on'
-      dark: 0.2
-      boards: true
-      wall: '#7f98aa'
-      floor: '#e6f0f6'
-      carpet: '#d4e4ee'
-      ceiling: '#1e2a36'
-      exit_color: '#ffffff'
-      figures:
-      - who: person
-        z: 3.0
-        x: 0.1
-        to_z: 2.2
-      - who: person
-        z: 3.2
-        x: -0.2
-        to_z: 2.4
-    say: Pete takes his dad's part. Mother and son skate the nineteen fifty nine routine, slow and careful, all the way to the end. Rosa is laughing. Afterwards, she pats your cheek. Same time tomorrow, Leo.
-  - scene: radio
-    time: 3:00 AM
-    true: phone
-    chip:
-      text: Pete Dane · owner
-      cue: pete
-      y: 470
-    radio_label: PHONE · PETE DANE
-    say:
-    - The next night, at three, Pete phones.
-    - radio: Mum's fast asleep tonight. I'm sitting right next to her. Just wanted you to know.
-  - scene: hallway
-    time: 3:30 AM
-    light: 92
-    lights: 'off'
-    dark: 0.5
-    boards: true
-    wall: '#7f98aa'
-    floor: '#e6f0f6'
-    carpet: '#d4e4ee'
-    ceiling: '#1e2a36'
-    exit_color: '#ffffff'
-    heartbeat: two
-    say: But behind you, the record player is spinning. And on the fresh ice, there are skate marks. Two sets, side by side. A perfect pairs routine.
-  - scene: choice
-    time: 3:31 AM
-    base:
-      scene: hallway
-      lights: 'off'
-      dark: 0.5
-      boards: true
-      wall: '#7f98aa'
-      floor: '#e6f0f6'
-      carpet: '#d4e4ee'
-      ceiling: '#1e2a36'
-      exit_color: '#ffffff'
-    question: Watch the camera or stop the record?
-    options:
-    - text: Watch
-      cue: watch
-    - text: Stop it
-      cue: stop
-    say: So. Do you watch the camera... or stop the record?
-  - scene: endcard
-    time: 3:31 AM
-    final: true
-    hold: 1.8
-    say: Follow for a brand new story.
-- id: the-flight-1
-  format: stickman
-  series: THE FLIGHT
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
   day: 1
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: HOLLIN FLIGHT
-  title: I'm the night lock-keeper on an old canal. At 3 AM a black boat with no lights came down 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  title: "In 1932 Australia sent soldiers with machine guns to fight emus. The emus won 🧙"
+  tags: [history, australia, emu war, funny history, wizard]
   shots:
-  - scene: street
-    time: 10:00 PM
-    place: THE TOWPATH
-    light: 100
-    stop: 0
-    sea: true
-    dark: 0.55
-    you:
-      light: true
-      facing: 1
-    say: You take the night job at Hollin Flight. Seven canal locks, stepping down a hill. Each lock is a big box of water with gates at both ends.
-  - scene: radio
-    time: 10:05 PM
-    true: phone
-    chip:
-      text: Mr. Crale · trust chairman
-      cue: crale
-      y: 470
-    radio_label: PHONE · MR. CRALE
-    say:
-    - Mr. Crale, chairman of the canal trust, phones with the rules.
-    - radio: Three rules. Check the water every hour, and if it drops, call me. If a black boat comes, don't help it and don't go near it. And don't talk to old Mrs. Abbey in the end cottage. She gets confused.
-  - scene: title
-    say: The Flight. Night one.
-  - scene: map
-    time: 11:00 PM
-    place: HOLLIN FLIGHT
-    light: 99
-    rule:
-      n: 1
-      text: Check the water every hour
-    route:
-    - - 0.3
-      - 0.95
-    - - 0.3
-      - 0.15
-    route_cue: 0
-    route_end: seven
-    stops:
-    - x: 0.3
-      y: 0.85
-      label: Lock 1 · top of the hill
-      cue: one
-    - x: 0.3
-      y: 0.6
-      label: Lock 4 · the middle
-      cue: four
-    - x: 0.3
-      y: 0.35
-      label: Lock 7 · the bottom
-      cue: seven
-    say: 'Rule number one. Check the water every hour. If the canal keeps draining, it''s called unsafe, and closed for good. Tonight''s goal: keep it full until six.'
-  - scene: room
-    time: 1:00 AM
-    place: LOCK COTTAGE
-    light: 98
-    wall: '#5a5448'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.4
-      action: idle
-      facing: 1
-    rule:
-      n: 3
-      text: Don't talk to Mrs. Abbey
-    say: Rule number three. Don't talk to Mrs. Abbey. Across the lock, a light is on in the end cottage. An old woman sits up, watching the canal.
-  - scene: street
-    time: 3:00 AM
-    place: LOCK 1
-    light: 94
-    stop: 0
-    sea: true
-    dark: 0.7
-    fog:
-      top: 0.6
-      density: 0.5
-      color: '#7a8478'
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 1.1
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-      drift: -380
-      cue: boat
-    rule:
-      n: 2
-      text: Black boat? Don't go near it
-    sfx:
-    - name: whoosh
-      at: rushes
-      gain: 0.7
-    heartbeat: boat
-    say: Rule number two. At three AM, out of the fog, a long black narrowboat glides down to Lock 1. No lights. A tall figure in a hood at the back. The paddles open by themselves, and the water rushes out.
-  - scene: choice
-    time: 3:01 AM
-    base:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.7
-      you:
-        light: true
-        facing: 1
-      people:
-      - x: 0.72
-        action: idle
-        facing: -1
-        color: '#1e1e22'
-    question: Call Mr. Crale or follow the boat?
-    options:
-    - text: Call Crale
-      cue: call
-    - text: Follow it
-      cue: follow
-    say: Do you call Mr. Crale... or follow the boat?
-  - scene: endcard
-    time: 3:01 AM
-    hold: 1.6
-    say: Follow for night two.
-- id: the-flight-2
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Emu Dromaius novaehollandiae portrait"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: birds, label: "Australia, 1932"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {birds: point}, point: 0.9}
+      say: "In nineteen thirty two, Australia went to war. Against birds."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "emu flock walking"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "About twenty thousand emus had marched onto the wheat farms of Western Australia, eating the crops and trampling the fences. Farmers begged the government for help."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Lewis gun light machine gun"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.34, cue: 0.1, label: "Two machine guns"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "So the army sent soldiers, two machine guns, and thousands of bullets."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "emu running"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But emus are fast, and they scatter. The commander admitted they could face machine guns like tanks. Every time the soldiers got close, the flock split into small groups and ran in every direction."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EMUS WIN", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "After a few weeks, the soldiers pulled out. Newspapers joked that the emus had won the war. Follow for another tale from the wizard."
+
+- id: wizard-dancing-plague-1518
   format: stickman
-  series: THE FLIGHT
-  day: 2
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: HOLLIN FLIGHT
-  title: Every night a black boat drains my canal. My boss wants to close it 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1518 a woman started dancing in the street. Hundreds joined her. Nobody knows why 🧙"
+  tags: [history, strasbourg, dancing plague, mystery, wizard]
   shots:
-  - scene: street
-    recap: true
-    time: 3:01 AM
-    place: LOCK 1
-    light: 93
-    stop: 0
-    sea: true
-    dark: 0.7
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-    say: Last night, a black narrowboat with no lights came down the locks at three AM, and the water rushed out.
-  - scene: title
-    say: The Flight. Night two.
-  - scene: street
-    time: 3:10 AM
-    place: THE TOWPATH
-    light:
-    - 92
-    - 70
-    pace: walk
-    speed: 120
-    sea: true
-    dark: 0.75
-    fog:
-      top: 0.6
-      density: 0.5
-      color: '#7a8478'
-    you:
-      light: false
-    say: 'Tonight''s goal: see where it goes. You follow it along the towpath, torch off, in the dark. At Lock 4, it stops. The hooded figure climbs out, opens every paddle, and leaves them open. Water pours away down the hill.'
-  - scene: map
-    time: 6:00 AM
-    place: WATER LEVELS
-    light: 68
-    route:
-    - - 0.3
-      - 0.95
-    - - 0.3
-      - 0.15
-    route_cue: 0
-    route_end: low
-    stops:
-    - x: 0.3
-      y: 0.85
-      label: Lock 1 to 4 · half empty
-      ghost: true
-      cue: half
-    - x: 0.3
-      y: 0.6
-      label: Boats stuck in the mud
-      cue: mud
-    - x: 0.3
-      y: 0.35
-      label: Third night this month
-      ghost: true
-      cue: low
-    say: By six, the water is half gone. Two boats sit stuck in the mud. And in the logbook, it's the third night like this, this month. Every time, after the black boat.
-  - scene: radio
-    time: 6:10 AM
-    true: phone
-    chip:
-      text: Mr. Crale · trust chairman
-      cue: crale
-      y: 470
-    radio_label: PHONE · MR. CRALE
-    heartbeat: closed
-    say:
-    - Mr. Crale phones. He doesn't sound worried at all.
-    - radio: Another drained night? Well. That settles it. The canal isn't safe. I'll write to the council today. They'll close it.
-  - scene: choice
-    time: 6:11 AM
-    base:
-      scene: room
-      wall: '#5a5448'
-      furniture: false
-      desk: true
-      clock: true
-      window_view: forest
-      you:
-        x: 0.4
-        action: idle
-        facing: 1
-    question: Write your report or talk to Mrs. Abbey?
-    options:
-    - text: Write it
-      cue: write
-    - text: Mrs. Abbey
-      cue: abbey
-    say: Do you write your report... or break rule three and talk to Mrs. Abbey?
-  - scene: endcard
-    time: 6:11 AM
-    hold: 1.6
-    say: Follow for night three.
-- id: the-flight-3
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Nuremberg Chronicle Strasbourg woodcut"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: strasbourg, label: "Strasbourg, 1518"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {strasbourg: point}, point: 0.9}
+      say: "Gather round. In the summer of fifteen eighteen, in the city of Strasbourg, a woman stepped into the street, and began to dance."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "dancing mania Molenbeek Hondius engraving"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "She danced all day, and all night. Within a week, dozens had joined her. By the end of summer, some say hundreds."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MORE DANCING!", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The town leaders had an idea. More dancing would cure them! So they built a stage, and hired musicians."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Saint Vitus painting martyrdom"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Saint Vitus"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "It did not work. Dancers collapsed from exhaustion. At last, they were taken to a shrine of Saint Vitus in the hills, and slowly, it stopped."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "?", cue: 0.1, y: 0.36, size: 260}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "To this day, nobody knows for sure what started it. Follow for another tale from the wizard."
+
+- id: wizard-kraken
   format: stickman
-  series: THE FLIGHT
-  day: 3
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: THE END COTTAGE
-  title: The old lock-keeper my boss said was confused told me the truth about the black boat 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Sailors said the Kraken was as big as an island. Scientists laughed. Then 2004 happened 🧙"
+  tags: [legends, kraken, sea monster, giant squid, wizard]
   shots:
-  - scene: map
-    recap: true
-    time: 6:11 AM
-    place: WATER LEVELS
-    light: 98
-    route:
-    - - 0.3
-      - 0.95
-    - - 0.3
-      - 0.15
-    route_cue: 0
-    route_end: low
-    stops:
-    - x: 0.3
-      y: 0.85
-      label: Lock 1 to 4 · half empty
-      ghost: true
-      cue: low
-    - x: 0.3
-      y: 0.6
-      label: Boats stuck in the mud
-      cue: low
-    - x: 0.3
-      y: 0.35
-      label: Third night this month
-      ghost: true
-      cue: low
-    say: Last time, the black boat drained the canal again, and Mr. Crale said he'd have it closed.
-  - scene: title
-    say: The Flight. Night three.
-  - scene: room
-    time: 9:00 AM
-    place: THE END COTTAGE
-    light: 97
-    wall: '#6a5a48'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.35
-      action: idle
-      facing: 1
-    people:
-    - x: 0.65
-      action: idle
-      facing: -1
-      color: '#7a5a6a'
-    say: 'Tonight''s goal: find out who''s draining the canal. You knock on the end cottage. Mrs. Abbey opens the door, sharp as a tack. Fifty years I kept these locks, she says. There''s no ghost boat on this canal. There never was.'
-  - scene: room
-    time: 9:10 AM
-    light: 96
-    wall: '#6a5a48'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.35
-      action: idle
-      facing: 1
-    people:
-    - x: 0.65
-      action: idle
-      facing: -1
-      color: '#7a5a6a'
-    heartbeat: fields
-    say: But Mr. Crale owns all the fields beside it. A closed canal gets filled in. And then he can build on it. She taps the window. That boat is no ghost. It's a plan.
-  - scene: map
-    time: 9:20 AM
-    place: PLANNING NOTICE
-    light: 95
-    route:
-    - - 0.3
-      - 0.98
-    - - 0.3
-      - 0.2
-    route_cue: 0
-    route_end: crale
-    stops:
-    - x: 0.3
-      y: 0.85
-      label: Land beside Hollin Flight
-      cue: land
-    - x: 0.3
-      y: 0.65
-      label: 200 new houses
-      cue: houses
-    - x: 0.3
-      y: 0.45
-      label: 'If canal closed · applicant: Crale'
-      ghost: true
-      cue: crale
-    say: She shows you a notice from the council. Two hundred new houses, on the land beside Hollin Flight. Only if the canal is closed. Applicant, Mr. Crale.
-  - scene: choice
-    time: 9:21 AM
-    base:
-      scene: room
-      wall: '#6a5a48'
-      furniture: false
-      desk: true
-      clock: true
-      window_view: forest
-      you:
-        x: 0.35
-        action: idle
-        facing: 1
-      people:
-      - x: 0.65
-        action: idle
-        facing: -1
-        color: '#7a5a6a'
-    question: Hide a camera or wait at Lock 4?
-    options:
-    - text: A camera
-      cue: camera
-    - text: Wait at Lock 4
-      cue: wait
-    say: To prove it, do you hide a camera... or wait at Lock 4 yourself?
-  - scene: endcard
-    time: 9:21 AM
-    hold: 1.6
-    say: Follow for night four.
-- id: the-flight-4
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Kraken Pierre Denys de Montfort colossal octopus"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: kraken, label: "The Kraken"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {kraken: point}, point: 0.9}
+      say: "Norse sailors told of the Kraken. A sea monster so huge, it could be mistaken for an island."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Olaus Magnus Carta Marina sea monsters detail"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Old maps were covered in sea monsters. In seventeen fifty two, a Norwegian bishop wrote that the Kraken was as big as a floating island."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MYTH?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "For centuries, scientists called it a myth. Sailors had just seen whales, they said, or drunk too much rum."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Architeuthis giant squid specimen"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Giant squid"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then, in two thousand and four, Japanese scientists photographed a living giant squid deep in the ocean, for the very first time."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "REAL", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Its eyes are as big as dinner plates. So maybe the sailors weren't lying. Follow for another tale from the wizard."
+
+- id: wizard-phineas-gage
   format: stickman
-  series: THE FLIGHT
-  day: 4
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: LOCK 4
-  title: I hid a camera at Lock 4. The hooded figure on the black boat took his hood off 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1848 an iron rod went straight through a man's head. He got up and talked 🧙"
+  tags: [history, brain, phineas gage, science, wizard]
   shots:
-  - scene: room
-    recap: true
-    time: 9:21 AM
-    place: THE END COTTAGE
-    light: 98
-    wall: '#6a5a48'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.35
-      action: idle
-      facing: 1
-    people:
-    - x: 0.65
-      action: idle
-      facing: -1
-      color: '#7a5a6a'
-    say: Last time, Mrs. Abbey showed you Mr. Crale wants the canal closed, so he can build two hundred houses.
-  - scene: title
-    say: The Flight. Night four.
-  - scene: inventory
-    time: 10:00 PM
-    place: LOCK COTTAGE
-    light: 99
-    items:
-    - icon: battery
-      count: 2
-      label: spare batteries
-      cue: batteries
-    - icon: flashlight
-      count: 1
-      label: torch
-      cue: torch
-    - icon: key
-      count: 1
-      label: lock windlass
-      cue: windlass
-    total:
-      text: Trail cam at Lock 4
-      cue: camera
-    say: 'Tonight''s goal: catch them on camera. Mrs. Abbey lends you her old trail camera. You strap it to a tree beside Lock 4, with spare batteries, and your windlass, the iron handle that opens the paddles.'
-  - scene: cctv
-    time: 3:10 AM
-    cam: TRAIL CAM · LOCK 4
-    light: 95
-    view:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.6
-      you:
-        x: -0.5
-      people:
-      - x: 0.5
-        action: idle
-        facing: 1
-        color: '#1e1e22'
-        cue: hood
-    heartbeat: hood
-    say: At three ten, the black boat stops at Lock 4. The hooded figure climbs out, and under the lamp, pulls his hood down to wipe his face. It's a man in a hi-vis jacket. On the back, in white letters. Crale Building.
-  - scene: cctv
-    time: 3:12 AM
-    cam: TRAIL CAM · LOCK 4
-    light: 94
-    view:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.6
-      you:
-        x: -0.5
-      people:
-      - x: 0.5
-        action: idle
-        facing: 1
-        color: '#1e1e22'
-      - x: 0.9
-        action: walk
-        facing: -1
-        color: '#8a8a80'
-        cue: horse
-    say: And at the edge of the picture, something you can't explain. A big grey shape on the far towpath, walking slowly. Like a horse. With nobody leading it.
-  - scene: choice
-    time: 3:13 AM
-    base:
-      scene: cctv
-      cam: TRAIL CAM · LOCK 4
-      view:
-        scene: street
-        stop: 0
-        sea: true
-        dark: 0.6
-        you:
-          x: -0.5
-        people:
-        - x: 0.5
-          action: idle
-          facing: 1
-          color: '#1e1e22'
-    question: Confront them or call the police?
-    options:
-    - text: Confront them
-      cue: confront
-    - text: Police
-      cue: police
-    say: Do you go down and confront them... or call the police?
-  - scene: endcard
-    time: 3:13 AM
-    hold: 1.6
-    say: Follow for night five.
-- id: the-flight-5
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage daguerreotype tamping iron"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: gage, label: "Phineas Gage"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {gage: point}, point: 0.9}
+      say: "In eighteen forty eight, a railway worker called Phineas Gage was packing gunpowder into a rock in Vermont."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage skull Harlow drawing"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The powder blew. An iron rod, over a metre long, shot up through his cheek, behind his eye, and out of the top of his head."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE LIVED", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He survived. Minutes later, he was sitting up and talking. Later, he walked up the stairs to see the doctor, almost without help."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage skull Warren Anatomical Museum"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But his friends said he had changed. Ruder. More stubborn. They said he was no longer Gage."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE BRAIN", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "His story helped doctors learn that the front of the brain is tied to who we are. Follow for another tale from the wizard."
+
+- id: wizard-pied-piper
   format: stickman
-  series: THE FLIGHT
-  day: 5
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: LOCK 4
-  title: I trapped the black boat inside the canal lock. Then my boss turned up 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The Pied Piper was real. But the oldest version of the story has no rats 🧙"
+  tags: [legends, pied piper, hamelin, history, wizard]
   shots:
-  - scene: cctv
-    recap: true
-    time: 3:13 AM
-    cam: TRAIL CAM · LOCK 4
-    light: 98
-    view:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.6
-      you:
-        x: -0.5
-      people:
-      - x: 0.5
-        action: idle
-        facing: 1
-        color: '#1e1e22'
-    say: Last time, the camera showed the hooded figure works for Mr. Crale. And a horse walked the towpath with nobody leading it.
-  - scene: title
-    say: The Flight. Night five.
-  - scene: radio
-    time: 3:14 AM
-    true: phone
-    chip:
-      text: Police · control room
-      cue: police
-      y: 470
-    radio_label: PHONE · POLICE
-    say:
-    - You call the police. They're coming. Twenty minutes.
-    - radio: Don't let them leave. If you can, keep them right where they are.
-  - scene: street
-    time: 3:16 AM
-    place: LOCK 4
-    light: 93
-    stop: 0
-    sea: true
-    dark: 0.65
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-    sfx:
-    - name: hit
-      at: clunk
-      gain: 0.8
-    say: 'Tonight''s goal: keep them here. The boat is down inside Lock 4. You run to the top gate, fit your windlass, and wind the paddles shut. Clunk. Then the bottom ones. The water stops. The boat is stuck at the bottom of a deep stone box.'
-  - scene: street
-    time: 3:25 AM
-    light: 90
-    stop: 0
-    sea: true
-    dark: 0.6
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-    - x: 1.1
-      action: walk
-      facing: -1
-      color: '#2c2c34'
-      drift: -220
-      cue: crale
-    heartbeat: crale
-    say: Then headlights on the lane. A big car. Mr. Crale walks down the towpath in his good coat, smiling. Let my boat out, he says, very calmly, or you'll never work on a canal again.
-  - scene: choice
-    time: 3:26 AM
-    base:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.6
-      you:
-        light: true
-        facing: 1
-      people:
-      - x: 0.72
-        action: idle
-        facing: -1
-        color: '#1e1e22'
-      - x: 0.88
-        action: idle
-        facing: -1
-        color: '#2c2c34'
-    question: Let the boat out or keep it trapped?
-    options:
-    - text: Let it out
-      cue: out
-    - text: Keep it trapped
-      cue: trapped
-    say: Do you let the boat out... or keep it trapped?
-  - scene: endcard
-    time: 3:26 AM
-    hold: 1.6
-    say: Follow for the last night.
-- id: the-flight-6
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pied Piper Hamelin Kate Greenaway"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: piper, label: "The Pied Piper"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {piper: point}, point: 0.9}
+      say: "You know the story. A piper rids the town of Hamelin of its rats. The town won't pay him. So he leads the children away."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "oldest picture Pied Piper Hamelin 1592 Moersperg"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: 0.1, label: "Copy of the church window"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But the oldest record of it, a church window made around the year thirteen hundred, tells something stranger."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1284", cue: 0.1, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "In twelve eighty four, a piper in bright clothes led one hundred and thirty children out of Hamelin. They were never seen again."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO RATS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "And the rats? There are no rats in the oldest story. They were added almost three hundred years later."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Hameln Altstadt"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Old Hamelin"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      hold: 0.5
+      say: "Some think the children left to settle new lands in the east. Nobody knows. Follow for another tale from the wizard."
+
+- id: wizard-molasses-flood
   format: stickman
-  series: THE FLIGHT
-  day: 6
-  day_label: NIGHT
-  meter_label: LEVEL
-  place: LOCK 4
-  title: The canal ghost was my boss all along. But who walks the towpath at night? 🚤
-  tags:
-  - stickman
-  - animation
-  - horror
-  - story
-  - canal
-  - mystery
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1919 a wave of syrup taller than a house swept through Boston 🧙"
+  tags: [history, boston, molasses flood, disaster, wizard]
   shots:
-  - scene: street
-    recap: true
-    time: 3:26 AM
-    place: LOCK 4
-    light: 98
-    stop: 0
-    sea: true
-    dark: 0.6
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-    - x: 0.88
-      action: idle
-      facing: -1
-      color: '#2c2c34'
-    say: Last time, you trapped the black boat in Lock 4, and Mr. Crale came to make you let it out.
-  - scene: title
-    say: The Flight. The last night.
-  - scene: street
-    time: 3:30 AM
-    light: 97
-    stop: 0
-    sea: true
-    dark: 0.5
-    floodlights: blue
-    you:
-      light: true
-      facing: 1
-    people:
-    - x: 0.72
-      action: idle
-      facing: -1
-      color: '#1e1e22'
-    - x: 0.88
-      action: idle
-      facing: -1
-      color: '#2c2c34'
-    say: 'Tonight''s goal: hold on. You keep your hand on the windlass, and say nothing. Crale shouts. Then blue lights flash across the water. The police. And behind them, in her dressing gown, Mrs. Abbey, holding the trail camera.'
-  - scene: room
-    time: 6:00 AM
-    place: THE END COTTAGE
-    light: 96
-    wall: '#6a5a48'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.35
-      action: idle
-      facing: 1
-    people:
-    - x: 0.65
-      action: idle
-      facing: -1
-      color: '#7a5a6a'
-    say: By dawn, Crale and his men are gone in the back of a police van. The canal stays open. Mrs. Abbey makes you tea. Old Captain will be pleased, she says.
-  - scene: room
-    time: 6:05 AM
-    light: 95
-    wall: '#6a5a48'
-    furniture: false
-    desk: true
-    clock: true
-    window_view: forest
-    you:
-      x: 0.35
-      action: scared
-      facing: 1
-    people:
-    - x: 0.65
-      action: idle
-      facing: -1
-      color: '#7a5a6a'
-    heartbeat: captain
-    say: Who's Captain? The towing horse, she says. He pulled the boats up this flight till nineteen fifty two. He still walks the towpath at night, keeping an eye on things. He's the one who told me about Crale.
-  - scene: street
-    time: 10:00 PM
-    place: LOCK COTTAGE
-    light: 99
-    stop: 0
-    sea: true
-    dark: 0.6
-    you:
-      light: true
-      facing: -1
-    sfx:
-    - name: knock
-      at: knock
-      gain: 0.8
-    say: That night, walking back to your cottage, you see them in the mud. Big round hoofprints. They lead along the towpath, all the way to your front door. And then, a slow knock.
-  - scene: choice
-    time: 10:01 PM
-    base:
-      scene: street
-      stop: 0
-      sea: true
-      dark: 0.6
-      you:
-        light: true
-        facing: -1
-    question: Open the door or keep it shut?
-    options:
-    - text: Open it
-      cue: open
-    - text: Keep it shut
-      cue: shut
-    say: So. Do you open the door... or keep it shut?
-  - scene: endcard
-    time: 10:01 PM
-    final: true
-    hold: 1.8
-    say: Follow for a brand new story.
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Boston Molasses Disaster 1919"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: boston, label: "Boston, 1919"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {boston: point}, point: 0.9}
+      say: "On a mild January day in nineteen nineteen, in Boston, a giant steel tank burst open. It was full of molasses, used to make rum and explosives."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "8 MILLION LITRES", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Over eight million litres of thick, sticky syrup rushed into the streets, in a wave taller than a house."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FAST!", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It moved faster than a person could run, and knocked buildings right off their foundations."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WAIST DEEP", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Twenty one people died. Rescuers waded through syrup up to their waists. The clean-up took weeks."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SNIFF", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "People in Boston say that for years afterwards, on hot summer days, the whole area still smelled of molasses. Follow for another tale from the wizard."
+
+- id: wizard-mary-celeste
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1872 sailors found a ship drifting with nobody on board. The food was still there 🧙"
+  tags: [history, mary celeste, ghost ship, mystery, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mary Celeste painting Amazon 1861"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: drifting, label: "The Mary Celeste"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {drifting: point}, point: 0.9}
+      say: "In December eighteen seventy two, sailors spotted a ship drifting in the Atlantic. The Mary Celeste."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOBODY", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "They climbed aboard. Nobody was there. Not the captain. Not his wife. Not their little daughter. Not one of the crew."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Benjamin Briggs captain Mary Celeste"}, x: 0.5, y: 0.37, w: 0.62, max_h: 0.38, cue: 0.1, label: "Captain Briggs"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Food and clothes were still on board. The cargo of barrels was almost untouched. But the lifeboat was gone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "?", cue: 0.1, y: 0.36, size: 260}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Wild rumours spread. Pirates. Sea monsters. A young writer even turned it into a spooky tale, and people believed it."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "brigantine sailing ship painting 19th century"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      hold: 0.5
+      say: "The truth may be simpler. Perhaps they feared she would sink, took to the lifeboat, and the ship sailed on without them. Follow for another tale from the wizard."
+
+- id: wizard-pompeii-casts
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Pompeii was buried for 1,600 years. Then they poured plaster into the holes in the ash 🧙"
+  tags: [history, pompeii, vesuvius, rome, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "The Last Day of Pompeii Bryullov"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: pompeii, label: "Pompeii, 79 AD"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {pompeii: point}, point: 0.9}
+      say: "In the year seventy nine, the people of Pompeii didn't know their mountain was a volcano."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Vesuvius eruption painting 18th century"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Vesuvius"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then Vesuvius exploded. Ash and burning gas poured down, and buried the whole town. It happened so fast that many people had no time to run."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PLINY", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A young man called Pliny watched from across the bay, and wrote down everything he saw. His letters still survive."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pompeii forum ruins Vesuvius"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "For over sixteen hundred years, Pompeii lay hidden. Then diggers found it, almost frozen in time."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pompeii plaster casts victims"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Plaster casts"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "They poured plaster into hollows in the ash, and found the shapes of the people who were there that day. Follow for another tale from the wizard."
+
+- id: wizard-real-sword-in-stone
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "There's a real sword in a stone in Italy. Scientists say it's over 800 years old 🧙"
+  tags: [legends, sword in the stone, king arthur, italy, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "sword in the stone Arthur illustration"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: legend, label: "The legend"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {legend: point}, point: 0.9}
+      say: "Everyone knows the legend. Only the true king can pull the sword from the stone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Montesiepi sword in the stone San Galgano"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.38, cue: 0.1, label: "Montesiepi, Italy"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But in Tuscany, in Italy, there's a real sword, stuck in a real stone. It has been there for over eight hundred years."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1180", cue: 0.1, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "In eleven eighty, a knight named Galgano gave up fighting. He drove his sword into a rock, to use as a cross."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Montesiepi"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "For years, people thought it was a fake. Then scientists tested the metal. It really is from his time. Today it sits under a clear cover, so nobody can try to pull it out."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ARTHUR?", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Some even wonder if his story helped inspire the legend of King Arthur. Follow for another tale from the wizard."
+
+- id: wizard-tulip-mania
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1637 one tulip bulb was said to be worth a house. The stripes were caused by a virus 🧙"
+  tags: [history, tulip mania, netherlands, flowers, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Semper Augustus tulip 17th century"}, x: 0.5, y: 0.37, w: 0.62, max_h: 0.38, cue: tulips, label: "Holland, 1637"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {tulips: point}, point: 0.9}
+      say: "In the sixteen thirties, in Holland, people went wild for one thing. Tulips. Bright new flowers from far away."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Satire on Tulip Mania Brueghel"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Rare striped tulips became so fashionable that one single bulb was said to be worth as much as a fine house in Amsterdam."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ON PAPER", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "People traded bulbs they hadn't even dug up yet. Just promises, on paper. Prices went up, and up, and up."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CRASH", cue: 0.1, y: 0.36, size: 210}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Then, in February sixteen thirty seven, buyers stopped buying. Prices crashed, almost overnight."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "tulip breaking virus"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1, label: "A striped tulip"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "And those stripes everyone loved? They were caused by a virus, carried by tiny insects, that made the flowers weaker. Follow for another tale from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa

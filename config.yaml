@@ -14,9 +14,10 @@ schedule:
   # passed but isn't posted yet, so late or skipped GitHub runs catch up.
   # 08:37 UTC = 10:37 in Hungary in summer (09:37 in winter).
   slots_utc: ["08:37", "11:37", "14:37", "17:37", "20:37", "23:37"]
-  # Stickman series (owner, Oct 19): one part every 6 hours instead of the slots
-  # above. Remove this line to go back to the slots.
-  every_hours: 6
+  # Owner, Dec 8: only wizard videos from now on (2-3 2D tales + 2 3D a day).
+  # One video every N hours instead of the slots above (8 = 3 a day while only
+  # the 2D tales are ready). Remove this line to go back to the slots.
+  every_hours: 8
   # No uploads inside these windows (UTC). Owner, Oct 20: Night Shift part 1
   # tonight, the rest from tomorrow (06:00 UTC = 8:00 in Hungary).
   pauses_utc:
