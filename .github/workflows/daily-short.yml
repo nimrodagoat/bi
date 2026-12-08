@@ -71,6 +71,15 @@ jobs:
           gh release download gameplay --dir assets/gameplay --skip-existing \
             || echo "No 'gameplay' release: using the clips in assets/gameplay."
 
+      - name: Get 3D tales rendered ahead of time
+        if: steps.due.outputs.count != '0'
+        # Made by the "Make 3D" workflow and kept as assets of the "wizard3d" release.
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download wizard3d --dir output/ready3d --pattern "*.mp4" --skip-existing \
+            || echo "No 3D tales rendered yet."
+
       - name: Cache voice models
         if: steps.due.outputs.count != '0'
         uses: actions/cache@v4
@@ -86,6 +95,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then
             python -m shorts run --dry-run --count "${{ steps.due.outputs.count }}"

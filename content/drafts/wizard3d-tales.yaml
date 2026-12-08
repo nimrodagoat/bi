@@ -1,0 +1,189 @@
+# WIZARD'S TALES 3D, batch 1 (`style: wizard3d`): the 3D wizard in his tower study
+# (tools/blender/wizard3d.py) tells a true story; each shot shows one real picture
+# (Wikimedia Commons, public domain / CC) or a big word in the golden frame.
+# Rendered ahead of time by the "Make 3D" workflow; 40-60 s each.
+- id: wizard3d-antikythera
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Divers found a 2,000-year-old lump of bronze. Inside were gears. It was a computer 🧙"
+  tags: [history, ancient greece, antikythera mechanism, archaeology, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "Antikythera wreck sponge divers 1901"}
+      pose: point
+      say: "In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure."
+    - scene: footage
+      picture: {search: "Antikythera mechanism fragment A"}
+      pose: idle
+      say: "Among the statues was a small lump of corroded bronze. Nobody paid it much attention."
+    - scene: footage
+      big: "GEARS"
+      pose: cast
+      say: "Decades later, scientists looked inside it with X rays. It was full of tiny, precise gears. At least thirty of them."
+    - scene: footage
+      picture: {search: "Antikythera mechanism reconstruction"}
+      pose: point
+      say: "Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses."
+    - scene: footage
+      big: "2000 YEARS"
+      pose: shrug
+      hold: 0.5
+      say: "It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard."
+
+- id: wizard3d-voynich
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This 600-year-old book is written in a language nobody on Earth can read 🧙"
+  tags: [history, mystery, voynich manuscript, codes, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "Voynich manuscript page plants"}
+      pose: point
+      say: "There's a book in a library at Yale University that nobody in the world can read."
+    - scene: footage
+      picture: {search: "Voynich manuscript botanical folio"}
+      pose: idle
+      say: "It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises."
+    - scene: footage
+      big: "1912"
+      pose: cast
+      say: "It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve."
+    - scene: footage
+      big: "1400s"
+      pose: point
+      say: "Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake."
+    - scene: footage
+      picture: {search: "Voynich manuscript text"}
+      pose: shrug
+      hold: 0.5
+      say: "Code breakers, linguists and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard."
+
+- id: wizard3d-mansa-musa
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙"
+  tags: [history, africa, mali, mansa musa, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "Catalan Atlas Mansa Musa"}
+      pose: point
+      say: "In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca."
+    - scene: footage
+      big: "GOLD"
+      pose: cast
+      say: "He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold."
+    - scene: footage
+      picture: {search: "Cairo medieval painting"}
+      pose: idle
+      say: "When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards."
+    - scene: footage
+      picture: {search: "Djinguereber Mosque Timbuktu"}
+      pose: point
+      say: "Back home, he built mosques and helped turn Timbuktu into a great city of learning."
+    - scene: footage
+      big: "RICHEST?"
+      pose: shrug
+      hold: 0.5
+      say: "Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard."
+
+- id: wizard3d-great-wall-space
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "You've heard you can see the Great Wall of China from space. Astronauts say no 🧙"
+  tags: [history, china, great wall, myths, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "Great Wall of China Mutianyu"}
+      pose: point
+      say: "You've probably heard it. The Great Wall of China is the only human-made thing you can see from space."
+    - scene: footage
+      big: "MYTH"
+      pose: cast
+      say: "It's a myth. And it's older than space travel. People were saying it long before anyone had ever been up there."
+    - scene: footage
+      picture: {search: "Great Wall of China from the air"}
+      pose: idle
+      say: "The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it."
+    - scene: footage
+      picture: {search: "Earth from the Moon Apollo"}
+      pose: point
+      say: "From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either."
+    - scene: footage
+      big: "CITY LIGHTS"
+      pose: shrug
+      hold: 0.5
+      say: "What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard."
+
+- id: wizard3d-moai-walked
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙"
+  tags: [history, easter island, moai, rapa nui, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "Moai Rano Raraku Easter Island"}
+      pose: point
+      say: "On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry."
+    - scene: footage
+      picture: {search: "Moai Ahu Tongariki"}
+      pose: idle
+      say: "They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them."
+    - scene: footage
+      big: "THEY WALKED"
+      pose: cast
+      say: "So how? The islanders' legends had an answer. The statues walked."
+    - scene: footage
+      big: "ROCK, ROCK"
+      pose: point
+      say: "In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward."
+    - scene: footage
+      picture: {search: "Moai Easter Island sunset"}
+      pose: shrug
+      hold: 0.5
+      say: "The legend was right all along. Follow for another tale from the wizard."
+
+- id: wizard3d-roanoke
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1590 a man came home to his colony. Everyone was gone. One word was carved on a post 🧙"
+  tags: [history, roanoke, lost colony, mystery, wizard]
+  shots:
+    - scene: footage
+      picture: {search: "John White Roanoke map"}
+      pose: point
+      say: "In fifteen eighty seven, more than a hundred English settlers made a new home on Roanoke Island, in America."
+    - scene: footage
+      picture: {search: "Virginia Dare baptism"}
+      pose: idle
+      say: "Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter."
+    - scene: footage
+      big: "3 YEARS"
+      pose: cast
+      say: "A war with Spain kept him away for three years. When he finally got back, the whole colony was gone."
+    - scene: footage
+      big: "CROATOAN"
+      pose: point
+      say: "No bodies. No signs of a fight. Just one word carved into a wooden post. Croatoan. The name of a nearby island."
+    - scene: footage
+      picture: {search: "Croatoan carved tree Roanoke"}
+      pose: shrug
+      hold: 0.5
+      say: "A storm stopped him from searching. Nobody knows for sure what happened to them. Follow for another tale from the wizard."

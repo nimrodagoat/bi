@@ -276,3 +276,7 @@ stickman:
       hashtags: [wizard, history, legends, facts, didyouknow, storytime, mythology]
       title_hashtags: [history, shorts]
       category_id: "27"  # Education
+    wizard3d:  # the fact wizard in 3D (rendered ahead of time by the Make 3D workflow)
+      hashtags: [wizard, history, 3danimation, legends, facts, didyouknow, storytime]
+      title_hashtags: [history, shorts]
+      category_id: "27"

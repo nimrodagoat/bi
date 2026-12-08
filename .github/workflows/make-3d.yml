@@ -1,0 +1,156 @@
+name: Make 3D
+
+# Renders the next 3D wizard tale from the queue ahead of time (it takes a couple
+# of hours): voice + timeline, then Blender on 16 machines at once (each takes a
+# slice of the frames), then voice and captions on top. The finished video is kept
+# as an asset of the "wizard3d" release; the Daily Short job posts it in its turn.
+# Runs every 3 hours and does nothing when enough 3D tales are already waiting.
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+    inputs:
+      id:
+        description: "Queue id of the 3D tale to make (empty = the next one that's needed)"
+        type: string
+        default: ""
+      samples:
+        description: "Render quality (samples per pixel)"
+        type: string
+        default: "20"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-3d
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      id: ${{ steps.pick.outputs.id }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Which tale?
+        id: pick
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          pip install -q PyYAML
+          ID="${{ inputs.id }}"
+          if [ -z "$ID" ]; then ID=$(python tools/wizard3d_make.py pick); fi
+          echo "Making: ${ID:-nothing needed}"
+          echo "id=$ID" >> "$GITHUB_OUTPUT"
+      - name: Install ffmpeg and fonts
+        if: steps.pick.outputs.id != ''
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libcairo2-dev pkg-config
+      - name: Install Python packages
+        if: steps.pick.outputs.id != ''
+        run: pip install -r requirements.txt
+      - name: Voice, timeline and pictures
+        if: steps.pick.outputs.id != ''
+        run: python tools/wizard3d_make.py plan "${{ steps.pick.outputs.id }}" work
+      - uses: actions/upload-artifact@v4
+        if: steps.pick.outputs.id != ''
+        with:
+          name: plan
+          path: work/
+          retention-days: 2
+
+  render:
+    needs: plan
+    if: needs.plan.outputs.id != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: work
+      - name: Install Blender (as a Python module)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libxrender1 libxxf86vm1 libxfixes3 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
+          pip install -q bpy==4.2.0
+      - name: Render my slice of the frames
+        run: |
+          FRAMES=$(python -c "import json; print(json.load(open('work/plan.json'))['frames'])")
+          PER=$(( (FRAMES + 15) / 16 ))
+          START=$(( 1 + ${{ matrix.part }} * PER ))
+          END=$(( START + PER - 1 ))
+          if [ $END -gt $FRAMES ]; then END=$FRAMES; fi
+          echo "frames $START-$END of $FRAMES"
+          if [ $START -le $FRAMES ]; then
+            python tools/blender/wizard3d.py work/plan.json frames --samples "${{ inputs.samples || '20' }}" \
+              --start $START --end $END
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: frames-${{ matrix.part }}
+          path: frames/*.png
+          retention-days: 1
+          if-no-files-found: ignore
+
+  compose:
+    needs: [plan, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/download-artifact@v4
+        with:
+          name: plan
+          path: work
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: frames-*
+          path: work/frames
+          merge-multiple: true
+      - name: Install ffmpeg and fonts
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core libcairo2-dev pkg-config
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Add the voice and captions
+        run: python tools/wizard3d_make.py compose work "output/${{ needs.plan.outputs.id }}.mp4"
+      - name: Keep it in the wizard3d release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view wizard3d >/dev/null 2>&1 || gh release create wizard3d --title "3D wizard tales (rendered, waiting to post)" \
+            --notes "Made by the Make 3D workflow; each video is removed once it's posted."
+          gh release upload wizard3d "output/${{ needs.plan.outputs.id }}.mp4" --clobber
+      - name: Small copy on the previews branch
+        run: |
+          mkdir -p /tmp/pv
+          ffmpeg -loglevel error -y -i "output/${{ needs.plan.outputs.id }}.mp4" -vf scale=720:-2 -c:v libx264 \
+            -crf 24 -preset veryfast -c:a aac -b:a 128k "/tmp/pv/${{ needs.plan.outputs.id }}.mp4"
+          cd /tmp/pv
+          git init -q -b previews
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "3D preview ${{ needs.plan.outputs.id }} (run ${{ github.run_number }})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" previews

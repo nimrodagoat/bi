@@ -19,6 +19,7 @@ from .media import run_ffmpeg
 from .render import render
 
 OUTPUT = store.ROOT / "output"
+READY = OUTPUT / "ready3d"  # 3D tales rendered ahead of time (downloaded by the workflow)
 
 
 def _pick(queue: list[dict], wanted_id: str | None) -> dict | None:
@@ -119,8 +120,22 @@ def cmd_run(args) -> int:
         return 1
 
     per_run = args.count or cfg.get("schedule", {}).get("uploads_per_run", 1)
-    for item in queue[:per_run]:
-        video = _render_one(item, cfg)
+    done = 0
+    for item in queue:
+        if done >= per_run:
+            break
+        if item.get("style") == "wizard3d":  # 3D tales are rendered ahead of time by the "Make 3D" workflow
+            video = READY / f"{item['id']}.mp4"
+            if not video.exists():
+                print(f"  {item['id']}: 3D video not rendered yet, posting the next one instead")
+                continue
+            from .stick import images
+            for spec in images.specs_in(item):  # for the picture credits in the description
+                images.ensure(spec)
+            print(f"▶ {item['id']}: {item['title']} (rendered in 3D ahead of time)")
+        else:
+            video = _render_one(item, cfg)
+        done += 1
         if args.dry_run:
             continue
         try:
@@ -130,6 +145,9 @@ def cmd_run(args) -> int:
             break
         store.mark_posted(item, video_id)
         print(f"  ✔ posted: https://youtube.com/shorts/{video_id}")
+        if item.get("style") == "wizard3d":  # posted: free the space in the release
+            import subprocess
+            subprocess.run(["gh", "release", "delete-asset", "wizard3d", f"{item['id']}.mp4", "-y"], check=False)
 
     left = len(store.load_queue())
     warn_at = cfg.get("schedule", {}).get("low_queue_warning", 7)

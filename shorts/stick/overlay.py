@@ -76,7 +76,7 @@ def draw_caption_top(ctx, chunk, age: float, alpha: float = 1.0):
     draw_surface(ctx, s, W / 2, 250, sc, alpha * gfx.clamp(age / 0.06))
 
 
-def draw_caption(ctx, chunk, hl: int, age: float, alpha: float = 1.0):
+def draw_caption(ctx, chunk, hl: int, age: float, alpha: float = 1.0, y0: float = CAPTION_Y):
     radio = chunk[0].style == "radio"
     pieces = []
     for i, w in enumerate(chunk):
@@ -97,7 +97,7 @@ def draw_caption(ctx, chunk, hl: int, age: float, alpha: float = 1.0):
     scale = min(scale, 1.0 if total < W * 0.86 else W * 0.86 / total)
     a = alpha * gfx.clamp(age / 0.06)
     x = W / 2 - total * scale / 2
-    y = CAPTION_Y + 14 * (1 - ease_out(age / 0.22))
+    y = y0 + 14 * (1 - ease_out(age / 0.22))
     for p, w in zip(pieces, widths):
         draw_surface(ctx, p, x + w * scale / 2, y, scale, a)
         x += (w + space) * scale
@@ -293,7 +293,7 @@ def paint(cv, shot, t: float, now: float) -> None:
     ctx = cv.ctx
     sc = shot.scene
     style = cv.item.get("style")
-    explainer = style in ("explainer", "whiteboard")  # how-it-works / fact videos: no counter
+    explainer = style in ("explainer", "whiteboard", "wizard3d")  # how-it-works / fact videos: no counter
     if sc not in ("title", "endcard") and not shot.get("no_hud") and not explainer:
         draw_hud(cv, shot, t)
     if sc == "title":
@@ -328,5 +328,5 @@ def paint(cv, shot, t: float, now: float) -> None:
             if style == "whiteboard":
                 draw_caption_top(ctx, chunk, now - start, fade)
             else:
-                draw_caption(ctx, chunk, hl, now - start, fade)
+                draw_caption(ctx, chunk, hl, now - start, fade, y0=1500 if style == "wizard3d" else CAPTION_Y)
             break

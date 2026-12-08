@@ -360,7 +360,7 @@ def render_frames(cv: Canvas, out_video: Path) -> None:
         ctx.set_matrix(camera(shot, t))
         scenes.paint(cv, shot, t)
         ctx.identity_matrix()
-        if cv.item.get("style") != "whiteboard":  # no grain or vignette on the white page
+        if cv.item.get("style") not in ("whiteboard", "wizard3d"):  # no grain on the white page or 3D renders
             cv.film.apply(ctx, f)
         crossfade(cv, shot, t)
         cv.keep_picture()
@@ -444,7 +444,7 @@ def render(item: dict, out_path: Path, work: Path, cfg: dict) -> Path:
     from . import images
     for spec in images.specs_in(item):  # real pictures (fact videos), fetched once and cached
         images.ensure(spec)
-    if item.get("style") not in ("explainer", "whiteboard"):  # the low horror drone only under stories
+    if item.get("style") not in ("explainer", "whiteboard", "wizard3d"):  # the low horror drone only under stories
         bed = sound.drone(total)
         mix.add(0, bed, float(cfg.get("stickman", {}).get("drone_volume", 0.09)))
     audio = mix.finish(total)
@@ -538,7 +538,7 @@ def _draw(cv: Canvas, shot: Shot, t: float, now: float) -> None:
     ctx.set_matrix(camera(shot, t))
     scenes.paint(cv, shot, t)
     ctx.identity_matrix()
-    if cv.item.get("style") != "whiteboard":
+    if cv.item.get("style") not in ("whiteboard", "wizard3d"):
         cv.film.apply(ctx, cv.frame)
     cv.keep_picture()
     overlay.paint(cv, shot, t, now)

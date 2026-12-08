@@ -97,4 +97,6 @@ def specs_in(item: dict) -> list:
         for p in shot.get("pictures") or []:
             if p.get("image"):
                 out.append(p["image"])
+        if shot.get("picture"):  # 3D wizard tales: one picture per shot
+            out.append(shot["picture"])
     return out
