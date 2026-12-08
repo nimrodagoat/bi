@@ -484,6 +484,432 @@
     final: true
     hold: 1.8
     say: Follow for a brand new story.
+- id: the-flight-1
+  format: stickman
+  series: THE FLIGHT
+  day: 1
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: HOLLIN FLIGHT
+  title: "I'm the night lock-keeper on an old canal. At 3 AM a black boat with no lights came down 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: street
+      time: "10:00 PM"
+      place: THE TOWPATH
+      light: 100
+      stop: 0
+      sea: true
+      dark: 0.55
+      you: {light: true, facing: 1}
+      say: "You take the night job at Hollin Flight. Seven canal locks, stepping down a hill. Each lock is a big box of water with gates at both ends."
+    - scene: radio
+      time: "10:05 PM"
+      on: phone
+      chip: {text: "Mr. Crale · trust chairman", cue: crale, y: 470}
+      radio_label: "PHONE · MR. CRALE"
+      say:
+        - "Mr. Crale, chairman of the canal trust, phones with the rules."
+        - radio: "Three rules. Check the water every hour, and if it drops, call me. If a black boat comes, don't help it and don't go near it. And don't talk to old Mrs. Abbey in the end cottage. She gets confused."
+    - scene: title
+      say: "The Flight. Night one."
+    - scene: map
+      time: "11:00 PM"
+      place: HOLLIN FLIGHT
+      light: 99
+      rule: {n: 1, text: "Check the water every hour"}
+      route: [[0.3, 0.95], [0.3, 0.15]]
+      route_cue: 0
+      route_end: seven
+      stops:
+        - {x: 0.3, y: 0.85, label: "Lock 1 · top of the hill", cue: one}
+        - {x: 0.3, y: 0.6, label: "Lock 4 · the middle", cue: four}
+        - {x: 0.3, y: 0.35, label: "Lock 7 · the bottom", cue: seven}
+      say: "Rule number one. Check the water every hour. If the canal keeps draining, it's called unsafe, and closed for good. Tonight's goal: keep it full until six."
+    - scene: room
+      time: "1:00 AM"
+      place: LOCK COTTAGE
+      light: 98
+      wall: "#5a5448"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.4, action: idle, facing: 1}
+      rule: {n: 3, text: "Don't talk to Mrs. Abbey"}
+      say: "Rule number three. Don't talk to Mrs. Abbey. Across the lock, a light is on in the end cottage. An old woman sits up, watching the canal."
+    - scene: street
+      time: "3:00 AM"
+      place: LOCK 1
+      light: 94
+      stop: 0
+      sea: true
+      dark: 0.7
+      fog: {top: 0.6, density: 0.5, color: "#7a8478"}
+      you: {light: true, facing: 1}
+      people: [{x: 1.1, action: idle, facing: -1, color: "#1e1e22", drift: -380, cue: boat}]
+      rule: {n: 2, text: "Black boat? Don't go near it"}
+      sfx: [{name: whoosh, at: rushes, gain: 0.7}]
+      heartbeat: boat
+      say: "Rule number two. At three AM, out of the fog, a long black narrowboat glides down to Lock 1. No lights. A tall figure in a hood at the back. The paddles open by themselves, and the water rushes out."
+    - scene: choice
+      time: "3:01 AM"
+      base: {scene: street, stop: 0, sea: true, dark: 0.7, you: {light: true, facing: 1}, people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}]}
+      question: "Call Mr. Crale or follow the boat?"
+      options:
+        - {text: Call Crale, cue: call}
+        - {text: Follow it, cue: follow}
+      say: "Do you call Mr. Crale... or follow the boat?"
+    - scene: endcard
+      time: "3:01 AM"
+      hold: 1.6
+      say: "Follow for night two."
+
+- id: the-flight-2
+  format: stickman
+  series: THE FLIGHT
+  day: 2
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: HOLLIN FLIGHT
+  title: "Every night a black boat drains my canal. My boss wants to close it 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:01 AM"
+      place: LOCK 1
+      light: 93
+      stop: 0
+      sea: true
+      dark: 0.7
+      you: {light: true, facing: 1}
+      people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}]
+      say: "Last night, a black narrowboat with no lights came down the locks at three AM, and the water rushed out."
+    - scene: title
+      say: "The Flight. Night two."
+    - scene: street
+      time: "3:10 AM"
+      place: THE TOWPATH
+      light: [92, 70]
+      pace: walk
+      speed: 120
+      sea: true
+      dark: 0.75
+      fog: {top: 0.6, density: 0.5, color: "#7a8478"}
+      you: {light: false}
+      say: "Tonight's goal: see where it goes. You follow it along the towpath, torch off, in the dark. At Lock 4, it stops. The hooded figure climbs out, opens every paddle, and leaves them open. Water pours away down the hill."
+    - scene: map
+      time: "6:00 AM"
+      place: WATER LEVELS
+      light: 68
+      route: [[0.3, 0.95], [0.3, 0.15]]
+      route_cue: 0
+      route_end: low
+      stops:
+        - {x: 0.3, y: 0.85, label: "Lock 1 to 4 · half empty", ghost: true, cue: half}
+        - {x: 0.3, y: 0.6, label: "Boats stuck in the mud", cue: mud}
+        - {x: 0.3, y: 0.35, label: "Third night this month", ghost: true, cue: low}
+      say: "By six, the water is half gone. Two boats sit stuck in the mud. And in the logbook, it's the third night like this, this month. Every time, after the black boat."
+    - scene: radio
+      time: "6:10 AM"
+      on: phone
+      chip: {text: "Mr. Crale · trust chairman", cue: crale, y: 470}
+      radio_label: "PHONE · MR. CRALE"
+      heartbeat: closed
+      say:
+        - "Mr. Crale phones. He doesn't sound worried at all."
+        - radio: "Another drained night? Well. That settles it. The canal isn't safe. I'll write to the council today. They'll close it."
+    - scene: choice
+      time: "6:11 AM"
+      base: {scene: room, wall: "#5a5448", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.4, action: idle, facing: 1}}
+      question: "Write your report or talk to Mrs. Abbey?"
+      options:
+        - {text: Write it, cue: write}
+        - {text: Mrs. Abbey, cue: abbey}
+      say: "Do you write your report... or break rule three and talk to Mrs. Abbey?"
+    - scene: endcard
+      time: "6:11 AM"
+      hold: 1.6
+      say: "Follow for night three."
+
+- id: the-flight-3
+  format: stickman
+  series: THE FLIGHT
+  day: 3
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: THE END COTTAGE
+  title: "The old lock-keeper my boss said was confused told me the truth about the black boat 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: map
+      recap: true
+      time: "6:11 AM"
+      place: WATER LEVELS
+      light: 98
+      route: [[0.3, 0.95], [0.3, 0.15]]
+      route_cue: 0
+      route_end: low
+      stops:
+        - {x: 0.3, y: 0.85, label: "Lock 1 to 4 · half empty", ghost: true, cue: low}
+        - {x: 0.3, y: 0.6, label: "Boats stuck in the mud", cue: low}
+        - {x: 0.3, y: 0.35, label: "Third night this month", ghost: true, cue: low}
+      say: "Last time, the black boat drained the canal again, and Mr. Crale said he'd have it closed."
+    - scene: title
+      say: "The Flight. Night three."
+    - scene: room
+      time: "9:00 AM"
+      place: THE END COTTAGE
+      light: 97
+      wall: "#6a5a48"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]
+      say: "Tonight's goal: find out who's draining the canal. You knock on the end cottage. Mrs. Abbey opens the door, sharp as a tack. Fifty years I kept these locks, she says. There's no ghost boat on this canal. There never was."
+    - scene: room
+      time: "9:10 AM"
+      light: 96
+      wall: "#6a5a48"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]
+      heartbeat: fields
+      say: "But Mr. Crale owns all the fields beside it. A closed canal gets filled in. And then he can build on it. She taps the window. That boat is no ghost. It's a plan."
+    - scene: map
+      time: "9:20 AM"
+      place: PLANNING NOTICE
+      light: 95
+      route: [[0.3, 0.98], [0.3, 0.2]]
+      route_cue: 0
+      route_end: crale
+      stops:
+        - {x: 0.3, y: 0.85, label: "Land beside Hollin Flight", cue: land}
+        - {x: 0.3, y: 0.65, label: "200 new houses", cue: houses}
+        - {x: 0.3, y: 0.45, label: "If canal closed · applicant: Crale", ghost: true, cue: crale}
+      say: "She shows you a notice from the council. Two hundred new houses, on the land beside Hollin Flight. Only if the canal is closed. Applicant, Mr. Crale."
+    - scene: choice
+      time: "9:21 AM"
+      base: {scene: room, wall: "#6a5a48", furniture: false, desk: true, clock: true, window_view: forest, you: {x: 0.35, action: idle, facing: 1}, people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]}
+      question: "Hide a camera or wait at Lock 4?"
+      options:
+        - {text: A camera, cue: camera}
+        - {text: Wait at Lock 4, cue: wait}
+      say: "To prove it, do you hide a camera... or wait at Lock 4 yourself?"
+    - scene: endcard
+      time: "9:21 AM"
+      hold: 1.6
+      say: "Follow for night four."
+
+- id: the-flight-4
+  format: stickman
+  series: THE FLIGHT
+  day: 4
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: LOCK 4
+  title: "I hid a camera at Lock 4. The hooded figure on the black boat took his hood off 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: room
+      recap: true
+      time: "9:21 AM"
+      place: THE END COTTAGE
+      light: 98
+      wall: "#6a5a48"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]
+      say: "Last time, Mrs. Abbey showed you Mr. Crale wants the canal closed, so he can build two hundred houses."
+    - scene: title
+      say: "The Flight. Night four."
+    - scene: inventory
+      time: "10:00 PM"
+      place: LOCK COTTAGE
+      light: 99
+      items:
+        - {icon: battery, count: 2, label: spare batteries, cue: batteries}
+        - {icon: flashlight, count: 1, label: torch, cue: torch}
+        - {icon: key, count: 1, label: lock windlass, cue: windlass}
+      total: {text: "Trail cam at Lock 4", cue: camera}
+      say: "Tonight's goal: catch them on camera. Mrs. Abbey lends you her old trail camera. You strap it to a tree beside Lock 4, with spare batteries, and your windlass, the iron handle that opens the paddles."
+    - scene: cctv
+      time: "3:10 AM"
+      cam: "TRAIL CAM · LOCK 4"
+      light: 95
+      view: {scene: street, stop: 0, sea: true, dark: 0.6, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#1e1e22", cue: hood}]}
+      heartbeat: hood
+      say: "At three ten, the black boat stops at Lock 4. The hooded figure climbs out, and under the lamp, pulls his hood down to wipe his face. It's a man in a hi-vis jacket. On the back, in white letters. Crale Building."
+    - scene: cctv
+      time: "3:12 AM"
+      cam: "TRAIL CAM · LOCK 4"
+      light: 94
+      view: {scene: street, stop: 0, sea: true, dark: 0.6, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#1e1e22"}, {x: 0.9, action: walk, facing: -1, color: "#8a8a80", cue: horse}]}
+      say: "And at the edge of the picture, something you can't explain. A big grey shape on the far towpath, walking slowly. Like a horse. With nobody leading it."
+    - scene: choice
+      time: "3:13 AM"
+      base: {scene: cctv, cam: "TRAIL CAM · LOCK 4", view: {scene: street, stop: 0, sea: true, dark: 0.6, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#1e1e22"}]}}
+      question: "Confront them or call the police?"
+      options:
+        - {text: Confront them, cue: confront}
+        - {text: Police, cue: police}
+      say: "Do you go down and confront them... or call the police?"
+    - scene: endcard
+      time: "3:13 AM"
+      hold: 1.6
+      say: "Follow for night five."
+
+- id: the-flight-5
+  format: stickman
+  series: THE FLIGHT
+  day: 5
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: LOCK 4
+  title: "I trapped the black boat inside the canal lock. Then my boss turned up 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: cctv
+      recap: true
+      time: "3:13 AM"
+      cam: "TRAIL CAM · LOCK 4"
+      light: 98
+      view: {scene: street, stop: 0, sea: true, dark: 0.6, you: {x: -0.5}, people: [{x: 0.5, action: idle, facing: 1, color: "#1e1e22"}]}
+      say: "Last time, the camera showed the hooded figure works for Mr. Crale. And a horse walked the towpath with nobody leading it."
+    - scene: title
+      say: "The Flight. Night five."
+    - scene: radio
+      time: "3:14 AM"
+      on: phone
+      chip: {text: "Police · control room", cue: police, y: 470}
+      radio_label: "PHONE · POLICE"
+      say:
+        - "You call the police. They're coming. Twenty minutes."
+        - radio: "Don't let them leave. If you can, keep them right where they are."
+    - scene: street
+      time: "3:16 AM"
+      place: LOCK 4
+      light: 93
+      stop: 0
+      sea: true
+      dark: 0.65
+      you: {light: true, facing: 1}
+      people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}]
+      sfx: [{name: hit, at: clunk, gain: 0.8}]
+      say: "Tonight's goal: keep them here. The boat is down inside Lock 4. You run to the top gate, fit your windlass, and wind the paddles shut. Clunk. Then the bottom ones. The water stops. The boat is stuck at the bottom of a deep stone box."
+    - scene: street
+      time: "3:25 AM"
+      light: 90
+      stop: 0
+      sea: true
+      dark: 0.6
+      you: {light: true, facing: 1}
+      people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}, {x: 1.1, action: walk, facing: -1, color: "#2c2c34", drift: -220, cue: crale}]
+      heartbeat: crale
+      say: "Then headlights on the lane. A big car. Mr. Crale walks down the towpath in his good coat, smiling. Let my boat out, he says, very calmly, or you'll never work on a canal again."
+    - scene: choice
+      time: "3:26 AM"
+      base: {scene: street, stop: 0, sea: true, dark: 0.6, you: {light: true, facing: 1}, people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}, {x: 0.88, action: idle, facing: -1, color: "#2c2c34"}]}
+      question: "Let the boat out or keep it trapped?"
+      options:
+        - {text: Let it out, cue: out}
+        - {text: Keep it trapped, cue: trapped}
+      say: "Do you let the boat out... or keep it trapped?"
+    - scene: endcard
+      time: "3:26 AM"
+      hold: 1.6
+      say: "Follow for the last night."
+
+- id: the-flight-6
+  format: stickman
+  series: THE FLIGHT
+  day: 6
+  day_label: NIGHT
+  meter_label: LEVEL
+  place: LOCK 4
+  title: "The canal ghost was my boss all along. But who walks the towpath at night? 🚤"
+  tags: [stickman, animation, horror, story, canal, mystery]
+  shots:
+    - scene: street
+      recap: true
+      time: "3:26 AM"
+      place: LOCK 4
+      light: 98
+      stop: 0
+      sea: true
+      dark: 0.6
+      you: {light: true, facing: 1}
+      people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}, {x: 0.88, action: idle, facing: -1, color: "#2c2c34"}]
+      say: "Last time, you trapped the black boat in Lock 4, and Mr. Crale came to make you let it out."
+    - scene: title
+      say: "The Flight. The last night."
+    - scene: street
+      time: "3:30 AM"
+      light: 97
+      stop: 0
+      sea: true
+      dark: 0.5
+      floodlights: blue
+      you: {light: true, facing: 1}
+      people: [{x: 0.72, action: idle, facing: -1, color: "#1e1e22"}, {x: 0.88, action: idle, facing: -1, color: "#2c2c34"}]
+      say: "Tonight's goal: hold on. You keep your hand on the windlass, and say nothing. Crale shouts. Then blue lights flash across the water. The police. And behind them, in her dressing gown, Mrs. Abbey, holding the trail camera."
+    - scene: room
+      time: "6:00 AM"
+      place: THE END COTTAGE
+      light: 96
+      wall: "#6a5a48"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: idle, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]
+      say: "By dawn, Crale and his men are gone in the back of a police van. The canal stays open. Mrs. Abbey makes you tea. Old Captain will be pleased, she says."
+    - scene: room
+      time: "6:05 AM"
+      light: 95
+      wall: "#6a5a48"
+      furniture: false
+      desk: true
+      clock: true
+      window_view: forest
+      you: {x: 0.35, action: scared, facing: 1}
+      people: [{x: 0.65, action: idle, facing: -1, color: "#7a5a6a"}]
+      heartbeat: captain
+      say: "Who's Captain? The towing horse, she says. He pulled the boats up this flight till nineteen fifty two. He still walks the towpath at night, keeping an eye on things. He's the one who told me about Crale."
+    - scene: street
+      time: "10:00 PM"
+      place: LOCK COTTAGE
+      light: 99
+      stop: 0
+      sea: true
+      dark: 0.6
+      you: {light: true, facing: -1}
+      sfx: [{name: knock, at: knock, gain: 0.8}]
+      say: "That night, walking back to your cottage, you see them in the mud. Big round hoofprints. They lead along the towpath, all the way to your front door. And then, a slow knock."
+    - scene: choice
+      time: "10:01 PM"
+      base: {scene: street, stop: 0, sea: true, dark: 0.6, you: {light: true, facing: -1}}
+      question: "Open the door or keep it shut?"
+      options:
+        - {text: Open it, cue: open}
+        - {text: Keep it shut, cue: shut}
+      say: "So. Do you open the door... or keep it shut?"
+    - scene: endcard
+      time: "10:01 PM"
+      final: true
+      hold: 1.8
+      say: "Follow for a brand new story."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
