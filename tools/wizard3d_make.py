@@ -44,6 +44,10 @@ def ready_ids() -> set[str]:
 def cmd_pick() -> None:
     queue = [q for q in store.load_queue() if q.get("style") == "wizard3d"]
     ready = ready_ids()
+    for old in sorted(ready - {q["id"] for q in store.load_queue()}):  # tests and leftovers: not for posting
+        print(f"removing {old}.mp4 from the release (not in the queue)", file=sys.stderr)
+        subprocess.run(["gh", "release", "delete-asset", RELEASE, f"{old}.mp4", "-y"], check=False, stdout=sys.stderr)
+        ready.discard(old)
     waiting = [q for q in queue if q["id"] in ready]
     todo = [q for q in queue if q["id"] not in ready]
     print(f"3D tales queued: {len(queue)}, rendered and waiting: {len(waiting)}", file=sys.stderr)

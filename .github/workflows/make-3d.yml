@@ -45,7 +45,8 @@ jobs:
         run: |
           pip install -q PyYAML
           ID="${{ inputs.id }}"
-          if [ -z "$ID" ]; then ID=$(python tools/wizard3d_make.py pick); fi
+          NEXT=$(python tools/wizard3d_make.py pick)  # also clears out old test videos
+          if [ -z "$ID" ]; then ID="$NEXT"; fi
           echo "Making: ${ID:-nothing needed}"
           echo "id=$ID" >> "$GITHUB_OUTPUT"
       - name: Install ffmpeg and fonts
