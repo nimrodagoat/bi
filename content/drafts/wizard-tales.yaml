@@ -142,14 +142,12 @@
       say: "Over eight million litres of thick, sticky syrup rushed into the streets, in a wave taller than a house."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Great Molasses Flood aftermath North End"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      big: {text: "FAST!", cue: faster, y: 0.36, size: 220}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "It moved faster than a person could run, and knocked buildings right off their foundations."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "molasses disaster Boston rescue workers"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      big: {text: "WAIST DEEP", cue: waded, y: 0.36, size: 150}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       say: "Twenty one people died. Rescuers waded through syrup up to their waists. The clean-up took weeks."
     - scene: whiteboard
@@ -193,7 +191,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Hamelin Rattenfängerhaus"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Hamelin today"}
+        - {image: {search: "Hameln Altstadt"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Hamelin today"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       hold: 0.5
       say: "Some think the children left to settle new lands in the east. Nobody knows. Follow for another tale from the wizard."
@@ -328,7 +326,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Arthur draws the sword from the stone illustration"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: legend, label: "The legend"}
+        - {image: {search: "sword in the stone Arthur illustration"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: legend, label: "The legend"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {legend: point}, point: 0.9}
       say: "Everyone knows the legend. Only the true king can pull the sword from the stone."
     - scene: whiteboard
@@ -345,7 +343,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Rotonda di Montesiepi chapel"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+        - {image: {search: "Montesiepi"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       say: "For years, people thought it was a fake. Then scientists tested the metal. It really is from his time. Today it sits under a clear cover, so nobody can try to pull it out."
     - scene: whiteboard
@@ -389,7 +387,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "broken tulip striped painting"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1, label: "A striped tulip"}
+        - {image: {search: "tulip breaking virus"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1, label: "A striped tulip"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       hold: 0.5
       say: "And those stripes everyone loved? They were caused by a virus, carried by tiny insects, that made the flowers weaker. Follow for another tale from the wizard."
