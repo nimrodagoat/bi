@@ -1,0 +1,395 @@
+# WIZARD'S TALES, batch 1 (2D, `style: whiteboard`): a cartoon wizard on a white
+# page tells a true story from history or legend, with real pictures from
+# Wikimedia Commons (public domain / CC only, credited in the description).
+# Voice: the `wizard` narrator (deep, slower British). 40-60 s each.
+- id: wizard-dancing-plague-1518
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1518 a woman started dancing in the street. Hundreds joined her. Nobody knows why 🧙"
+  tags: [history, strasbourg, dancing plague, mystery, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Nuremberg Chronicle Strasbourg woodcut"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: strasbourg, label: "Strasbourg, 1518"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {strasbourg: point}, point: 0.9}
+      say: "Gather round. In the summer of fifteen eighteen, in the city of Strasbourg, a woman stepped into the street, and began to dance."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "dancing mania Molenbeek Hondius engraving"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "She danced all day, and all night. Within a week, dozens had joined her. By the end of summer, some say hundreds."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MORE DANCING!", cue: idea, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The town leaders had an idea. More dancing would cure them! So they built a stage, and hired musicians."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Saint Vitus painting martyrdom"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Saint Vitus"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "It did not work. Dancers collapsed from exhaustion. At last, they were taken to a shrine of Saint Vitus in the hills, and slowly, it stopped."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "?", cue: nobody, y: 0.36, size: 260}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "To this day, nobody knows for sure what started it. Follow for another tale from the wizard."
+
+- id: wizard-great-emu-war
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1932 Australia sent soldiers with machine guns to fight emus. The emus won 🧙"
+  tags: [history, australia, emu war, funny history, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Emu Dromaius novaehollandiae portrait"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: birds, label: "Australia, 1932"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {birds: point}, point: 0.9}
+      say: "In nineteen thirty two, Australia went to war. Against birds."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "emu flock walking"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "About twenty thousand emus had marched onto the wheat farms of Western Australia, eating the crops and trampling the fences. Farmers begged the government for help."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Lewis gun light machine gun"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.34, cue: 0.1, label: "Two machine guns"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "So the army sent soldiers, two machine guns, and thousands of bullets."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "emu running"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But emus are fast, and they scatter. The commander admitted they could face machine guns like tanks. Every time the soldiers got close, the flock split into small groups and ran in every direction."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EMUS WIN", cue: won, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "After a few weeks, the soldiers pulled out. Newspapers joked that the emus had won the war. Follow for another tale from the wizard."
+
+- id: wizard-phineas-gage
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1848 an iron rod went straight through a man's head. He got up and talked 🧙"
+  tags: [history, brain, phineas gage, science, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage daguerreotype tamping iron"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: gage, label: "Phineas Gage"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {gage: point}, point: 0.9}
+      say: "In eighteen forty eight, a railway worker called Phineas Gage was packing gunpowder into a rock in Vermont."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage skull Harlow drawing"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The powder blew. An iron rod, over a metre long, shot up through his cheek, behind his eye, and out of the top of his head."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE LIVED", cue: survived, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He survived. Minutes later, he was sitting up and talking. Later, he walked up the stairs to see the doctor, almost without help."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Phineas Gage skull Warren Anatomical Museum"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But his friends said he had changed. Ruder. More stubborn. They said he was no longer Gage."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE BRAIN", cue: front, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "His story helped doctors learn that the front of the brain is tied to who we are. Follow for another tale from the wizard."
+
+- id: wizard-molasses-flood
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1919 a wave of syrup taller than a house swept through Boston 🧙"
+  tags: [history, boston, molasses flood, disaster, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Boston Molasses Disaster 1919"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: boston, label: "Boston, 1919"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {boston: point}, point: 0.9}
+      say: "On a mild January day in nineteen nineteen, in Boston, a giant steel tank burst open. It was full of molasses, used to make rum and explosives."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "8 MILLION LITRES", cue: litres, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Over eight million litres of thick, sticky syrup rushed into the streets, in a wave taller than a house."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Great Molasses Flood aftermath North End"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It moved faster than a person could run, and knocked buildings right off their foundations."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "molasses disaster Boston rescue workers"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Twenty one people died. Rescuers waded through syrup up to their waists. The clean-up took weeks."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SNIFF", cue: smell, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "People in Boston say that for years afterwards, on hot summer days, the whole area still smelled of molasses. Follow for another tale from the wizard."
+
+- id: wizard-pied-piper
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The Pied Piper was real. But the oldest version of the story has no rats 🧙"
+  tags: [legends, pied piper, hamelin, history, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pied Piper Hamelin Kate Greenaway"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: piper, label: "The Pied Piper"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {piper: point}, point: 0.9}
+      say: "You know the story. A piper rids the town of Hamelin of its rats. The town won't pay him. So he leads the children away."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "oldest picture Pied Piper Hamelin 1592 Moersperg"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: 0.1, label: "Copy of the church window"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But the oldest record of it, a church window made around the year thirteen hundred, tells something stranger."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1284", cue: year, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "In twelve eighty four, a piper in bright clothes led one hundred and thirty children out of Hamelin. They were never seen again."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO RATS", cue: rats, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "And the rats? There are no rats in the oldest story. They were added almost three hundred years later."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Hamelin Rattenfängerhaus"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Hamelin today"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      hold: 0.5
+      say: "Some think the children left to settle new lands in the east. Nobody knows. Follow for another tale from the wizard."
+
+- id: wizard-mary-celeste
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1872 sailors found a ship drifting with nobody on board. The food was still there 🧙"
+  tags: [history, mary celeste, ghost ship, mystery, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mary Celeste painting Amazon 1861"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: drifting, label: "The Mary Celeste"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {drifting: point}, point: 0.9}
+      say: "In December eighteen seventy two, sailors spotted a ship drifting in the Atlantic. The Mary Celeste."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOBODY", cue: nobody, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "They climbed aboard. Nobody was there. Not the captain. Not his wife. Not their little daughter. Not one of the crew."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Benjamin Briggs captain Mary Celeste"}, x: 0.5, y: 0.37, w: 0.62, max_h: 0.38, cue: 0.1, label: "Captain Briggs"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Food and clothes were still on board. The cargo of barrels was almost untouched. But the lifeboat was gone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "?", cue: rumours, y: 0.36, size: 260}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Wild rumours spread. Pirates. Sea monsters. A young writer even turned it into a spooky tale, and people believed it."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "brigantine sailing ship painting 19th century"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      hold: 0.5
+      say: "The truth may be simpler. Perhaps they feared she would sink, took to the lifeboat, and the ship sailed on without them. Follow for another tale from the wizard."
+
+- id: wizard-kraken
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Sailors said the Kraken was as big as an island. Scientists laughed. Then 2004 happened 🧙"
+  tags: [legends, kraken, sea monster, giant squid, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Kraken Pierre Denys de Montfort colossal octopus"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: kraken, label: "The Kraken"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {kraken: point}, point: 0.9}
+      say: "Norse sailors told of the Kraken. A sea monster so huge, it could be mistaken for an island."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Olaus Magnus Carta Marina sea monsters detail"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Old maps were covered in sea monsters. In seventeen fifty two, a Norwegian bishop wrote that the Kraken was as big as a floating island."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MYTH?", cue: myth, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "For centuries, scientists called it a myth. Sailors had just seen whales, they said, or drunk too much rum."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Architeuthis giant squid specimen"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Giant squid"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then, in two thousand and four, Japanese scientists photographed a living giant squid deep in the ocean, for the very first time."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "REAL", cue: real, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Its eyes are as big as dinner plates. So maybe the sailors weren't lying. Follow for another tale from the wizard."
+
+- id: wizard-pompeii-casts
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Pompeii was buried for 1,600 years. Then they poured plaster into the holes in the ash 🧙"
+  tags: [history, pompeii, vesuvius, rome, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "The Last Day of Pompeii Bryullov"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: pompeii, label: "Pompeii, 79 AD"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {pompeii: point}, point: 0.9}
+      say: "In the year seventy nine, the people of Pompeii didn't know their mountain was a volcano."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Vesuvius eruption painting 18th century"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Vesuvius"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then Vesuvius exploded. Ash and burning gas poured down, and buried the whole town. It happened so fast that many people had no time to run."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PLINY", cue: pliny, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A young man called Pliny watched from across the bay, and wrote down everything he saw. His letters still survive."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pompeii forum ruins Vesuvius"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "For over sixteen hundred years, Pompeii lay hidden. Then diggers found it, almost frozen in time."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Pompeii plaster casts victims"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Plaster casts"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "They poured plaster into hollows in the ash, and found the shapes of the people who were there that day. Follow for another tale from the wizard."
+
+- id: wizard-real-sword-in-stone
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "There's a real sword in a stone in Italy. Scientists say it's over 800 years old 🧙"
+  tags: [legends, sword in the stone, king arthur, italy, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Arthur draws the sword from the stone illustration"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.38, cue: legend, label: "The legend"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {legend: point}, point: 0.9}
+      say: "Everyone knows the legend. Only the true king can pull the sword from the stone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Montesiepi sword in the stone San Galgano"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.38, cue: 0.1, label: "Montesiepi, Italy"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But in Tuscany, in Italy, there's a real sword, stuck in a real stone. It has been there for over eight hundred years."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1180", cue: year, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "In eleven eighty, a knight named Galgano gave up fighting. He drove his sword into a rock, to use as a cross."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Rotonda di Montesiepi chapel"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "For years, people thought it was a fake. Then scientists tested the metal. It really is from his time. Today it sits under a clear cover, so nobody can try to pull it out."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ARTHUR?", cue: arthur, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Some even wonder if his story helped inspire the legend of King Arthur. Follow for another tale from the wizard."
+
+- id: wizard-tulip-mania
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1637 one tulip bulb was said to be worth a house. The stripes were caused by a virus 🧙"
+  tags: [history, tulip mania, netherlands, flowers, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Semper Augustus tulip 17th century"}, x: 0.5, y: 0.37, w: 0.62, max_h: 0.38, cue: tulips, label: "Holland, 1637"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {tulips: point}, point: 0.9}
+      say: "In the sixteen thirties, in Holland, people went wild for one thing. Tulips. Bright new flowers from far away."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Satire on Tulip Mania Brueghel"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Rare striped tulips became so fashionable that one single bulb was said to be worth as much as a fine house in Amsterdam."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ON PAPER", cue: paper, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast}
+      say: "People traded bulbs they hadn't even dug up yet. Just promises, on paper. Prices went up, and up, and up."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CRASH", cue: crashed, y: 0.36, size: 210}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Then, in February sixteen thirty seven, buyers stopped buying. Prices crashed, almost overnight."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "broken tulip striped painting"}, x: 0.5, y: 0.37, w: 0.66, max_h: 0.38, cue: 0.1, label: "A striped tulip"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "And those stripes everyone loved? They were caused by a virus, carried by tiny insects, that made the flowers weaker. Follow for another tale from the wizard."
