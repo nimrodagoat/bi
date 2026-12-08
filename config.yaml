@@ -270,3 +270,8 @@ stickman:
   upload:
     hashtags: [stickman, animation, stickmananimation, horror, survival, story, scary]
     title_hashtags: [stickman, shorts]
+  style_upload:  # per-style overrides of the upload settings above
+    whiteboard:  # the fact wizard (2D): history and legends
+      hashtags: [wizard, history, legends, facts, didyouknow, storytime, mythology]
+      title_hashtags: [history, shorts]
+      category_id: "27"  # Education

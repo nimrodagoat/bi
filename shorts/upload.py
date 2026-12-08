@@ -52,6 +52,8 @@ def build_metadata(item: dict, cfg: dict) -> dict:
     up = cfg.get("upload", {})
     if item.get("shots"):  # stickman stories have their own hashtags
         up = {**up, **(cfg.get("stickman", {}).get("upload") or {})}
+        # ...and each style (e.g. the fact wizard) can override them again
+        up = {**up, **((cfg.get("stickman", {}).get("style_upload") or {}).get(item.get("style")) or {})}
     plain_title = title
     # A couple of hashtags in the title too, when they fit.
     for tag in up.get("title_hashtags", []):
