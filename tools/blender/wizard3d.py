@@ -381,7 +381,7 @@ for i, (holder, sh) in enumerate(zip(panels, SHOTS)):
 
 # ------------------------------------------------------------------ the wizard
 
-WIZ_X, WIZ_Y = 0.85, 0.15
+WIZ_X, WIZ_Y = 0.7, 0.15
 S = 1.25  # bigger than the toy wizards in the bunker test
 
 
@@ -562,12 +562,12 @@ def aim(at):
 
 # Each shot: a slow push in. Odd shots start a little left, even ones a little right,
 # so the picture is always big in the upper part and the wizard below it on the right.
-LOOK = Vector((FRAME_X + 0.55, FRAME_Y, FRAME_Z - 0.55))
+LOOK = Vector((FRAME_X + 0.5, FRAME_Y, FRAME_Z - 0.55))
 for i, sh in enumerate(SHOTS):
     a, b = fr(sh["start"]), fr(sh["end"])
     side = -1 if i % 2 else 1
     wide = 1.0 if i == 0 else 0.0  # the first shot starts wide to show the room
-    for frame, dist, dx in ((a, 5.3 + 1.6 * wide, 0.3 * side), (b, 4.8, 0.12 * side)):
+    for frame, dist, dx in ((a, 5.6 + 1.6 * wide, 0.15 * side), (b, 5.2, 0.05 * side)):
         cam.location = (LOOK.x + dx, LOOK.y - dist, LOOK.z + 0.2 + 0.3 * wide)
         aim(LOOK)
         cam.keyframe_insert("location", frame=frame)
