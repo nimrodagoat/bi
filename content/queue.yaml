@@ -15,123 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-kraken
-  format: stickman
-  style: whiteboard
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Sailors said the Kraken was as big as an island. Scientists laughed. Then 2004 happened 🧙
-  tags:
-  - legends
-  - kraken
-  - sea monster
-  - giant squid
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Kraken Pierre Denys de Montfort colossal octopus
-      x: 0.5
-      y: 0.37
-      w: 0.66
-      max_h: 0.38
-      cue: kraken
-      label: The Kraken
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        kraken: point
-      point: 0.9
-    say: Norse sailors told of the Kraken. A sea monster so huge, it could be mistaken for an island.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Olaus Magnus Carta Marina sea monsters detail
-      x: 0.5
-      y: 0.37
-      w: 0.82
-      max_h: 0.36
-      cue: 0.1
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Old maps were covered in sea monsters. In seventeen fifty two, a Norwegian bishop wrote that the Kraken was as big as a floating island.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: MYTH?
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    say: For centuries, scientists called it a myth. Sailors had just seen whales, they said, or drunk too much rum.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Architeuthis giant squid specimen
-      x: 0.5
-      y: 0.37
-      w: 0.82
-      max_h: 0.36
-      cue: 0.1
-      label: Giant squid
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Then, in two thousand and four, Japanese scientists photographed a living giant squid deep in the ocean, for the very first time.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: REAL
-      cue: 0.1
-      y: 0.36
-      size: 220
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    hold: 0.5
-    say: Its eyes are as big as dinner plates. So maybe the sailors weren't lying. Follow for another tale from the wizard.
 - id: wizard-phineas-gage
   format: stickman
   style: whiteboard
@@ -946,116 +829,348 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "He went looking for the legendary city of Troy and found gold. He'd dug 1,000 years too deep 🧙"
-  tags: [history, troy, archaeology, legends, wizard]
+  title: He went looking for the legendary city of Troy and found gold. He'd dug 1,000 years too deep 🧙
+  tags:
+  - history
+  - troy
+  - archaeology
+  - legends
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Mykonos vase Trojan horse"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: troy, label: "The wooden horse"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {troy: point}, point: 0.9}
-      say: "For thousands of years, people told the tale of Troy. A ten year war, and a wooden horse full of hidden soldiers."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Heinrich Schliemann portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Heinrich Schliemann"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Scholars called it a legend. But a German businessman, Heinrich Schliemann, believed every word."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Troy Hisarlik walls ruins"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Hisarlik, Turkey"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "In eighteen seventy one, he began digging into a hill in Turkey called Hisarlik. He found city after city, built on top of each other."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Sophia Schliemann wearing Priam treasure"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Sophia Schliemann"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Deep down, he found gold. He called it the treasure of King Priam, and his wife Sophia was photographed wearing it."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "TOO DEEP!", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "But he had dug too deep. The gold was about a thousand years older than Troy's war. In his rush, he wrecked parts of the very city he wanted. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Mykonos vase Trojan horse
+      x: 0.5
+      y: 0.37
+      w: 0.8
+      max_h: 0.36
+      cue: troy
+      label: The wooden horse
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        troy: point
+      point: 0.9
+    say: For thousands of years, people told the tale of Troy. A ten year war, and a wooden horse full of hidden soldiers.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Heinrich Schliemann portrait
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: 0.1
+      label: Heinrich Schliemann
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Scholars called it a legend. But a German businessman, Heinrich Schliemann, believed every word.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Troy Hisarlik walls ruins
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: 0.1
+      label: Hisarlik, Turkey
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: In eighteen seventy one, he began digging into a hill in Turkey called Hisarlik. He found city after city, built on top of each other.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Sophia Schliemann wearing Priam treasure
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: 0.1
+      label: Sophia Schliemann
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Deep down, he found gold. He called it the treasure of King Priam, and his wife Sophia was photographed wearing it.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TOO DEEP!
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: But he had dug too deep. The gold was about a thousand years older than Troy's war. In his rush, he wrecked parts of the very city he wanted. Follow for another tale from the wizard.
 - id: wizard-hachiko
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "His owner never came home. This dog waited at the station for almost 10 years 🧙"
-  tags: [history, japan, hachiko, dogs, wizard]
+  title: His owner never came home. This dog waited at the station for almost 10 years 🧙
+  tags:
+  - history
+  - japan
+  - hachiko
+  - dogs
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Hachiko Akita dog old photograph"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: dog, label: "Hachiko"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {dog: point}, point: 0.9}
-      say: "In Tokyo, in the nineteen twenties, a professor named Hidesaburo Ueno had a dog called Hachiko. Every evening, Hachiko met him at Shibuya station."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1925", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "One day in nineteen twenty five, the professor didn't come home. He had died suddenly, at work."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "10 YEARS", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Hachiko waited anyway. The next evening, and the next. For almost ten years, he came back to the station, at the same time."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Hachiko statue Shibuya"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "His statue at Shibuya"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "People noticed. Newspapers wrote about him, and a bronze statue was put up at the station, while he was still alive to see it."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "TOGETHER", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Hachiko died in nineteen thirty five. His ashes were laid beside the professor's grave. Together again, at last. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Hachiko Akita dog old photograph
+      x: 0.5
+      y: 0.37
+      w: 0.7
+      max_h: 0.36
+      cue: dog
+      label: Hachiko
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        dog: point
+      point: 0.9
+    say: In Tokyo, in the nineteen twenties, a professor named Hidesaburo Ueno had a dog called Hachiko. Every evening, Hachiko met him at Shibuya station.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '1925'
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: One day in nineteen twenty five, the professor didn't come home. He had died suddenly, at work.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 10 YEARS
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Hachiko waited anyway. The next evening, and the next. For almost ten years, he came back to the station, at the same time.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Hachiko statue Shibuya
+      x: 0.5
+      y: 0.37
+      w: 0.7
+      max_h: 0.36
+      cue: 0.1
+      label: His statue at Shibuya
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: People noticed. Newspapers wrote about him, and a bronze statue was put up at the station, while he was still alive to see it.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TOGETHER
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Hachiko died in nineteen thirty five. His ashes were laid beside the professor's grave. Together again, at last. Follow for another tale from the wizard.
 - id: wizard-otzi-iceman
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Hikers found a frozen man in the Alps. He was 5,300 years old, and he'd been murdered 🧙"
-  tags: [history, otzi, iceman, alps, wizard]
+  title: Hikers found a frozen man in the Alps. He was 5,300 years old, and he'd been murdered 🧙
+  tags:
+  - history
+  - otzi
+  - iceman
+  - alps
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Similaun Ötztal Alps mountain"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: ice, label: "The Ötztal Alps"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {ice: point}, point: 0.9}
-      say: "In nineteen ninety one, two hikers high in the Alps found a body in the melting ice. They thought it was an unlucky climber."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WHO?", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      say: "He was dug out with a jackhammer and ski poles. Nobody guessed how old he really was."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "5,300 YEARS", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Then the tests came back. He had lived over five thousand years ago. Older than the pyramids. Scientists named him Ötzi."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Ötzi copper axe replica"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.36, cue: 0.1, label: "His copper axe (copy)"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "He carried a copper axe, a bow and arrows, and wore shoes stuffed with grass. His last meal included wild goat meat."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MURDERED", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "For ten years, everyone thought he had simply frozen. Then an X ray found an arrowhead in his shoulder. Ötzi was murdered. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Similaun Ötztal Alps mountain
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: ice
+      label: The Ötztal Alps
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        ice: point
+      point: 0.9
+    say: In nineteen ninety one, two hikers high in the Alps found a body in the melting ice. They thought it was an unlucky climber.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: WHO?
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    say: He was dug out with a jackhammer and ski poles. Nobody guessed how old he really was.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 5,300 YEARS
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Then the tests came back. He had lived over five thousand years ago. Older than the pyramids. Scientists named him Ötzi.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Ötzi copper axe replica
+      x: 0.5
+      y: 0.37
+      w: 0.75
+      max_h: 0.36
+      cue: 0.1
+      label: His copper axe (copy)
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: He carried a copper axe, a bow and arrows, and wore shoes stuffed with grass. His last meal included wild goat meat.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: MURDERED
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: For ten years, everyone thought he had simply frozen. Then an X ray found an arrowhead in his shoulder. Ötzi was murdered. Follow for another tale from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
