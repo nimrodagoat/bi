@@ -1,0 +1,115 @@
+# WIZARD'S TALES, batch 3 (2D, `style: whiteboard`), written by the daily routine on Dec 10.
+- id: wizard-tunguska
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1908 something exploded over Siberia and flattened 80 million trees. There was no crater 🧙"
+  tags: [history, science, tunguska, space, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1908", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "On a summer morning in nineteen oh eight, over the forests of Siberia, a ball of fire streaked across the sky. Then, a blast."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Tunguska event fallen trees"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Tunguska, Siberia"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It flattened about eighty million trees. Sixty kilometres away, a man was knocked clean off his porch."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Leonid Kulik"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Leonid Kulik"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The place was so remote, nobody reached it for almost twenty years. In nineteen twenty seven, a scientist named Leonid Kulik finally arrived."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO CRATER", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "He expected a giant crater, and a huge space rock. He found trees knocked flat in a giant circle. But no crater at all."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "IN THE AIR", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Today most scientists think a space rock, or a piece of a comet, exploded in the air, before it ever hit the ground. Follow for another tale from the wizard."
+
+- id: wizard-halley-1910
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1910 people bought pills to survive a comet. One famous writer said it would take him 🧙"
+  tags: [history, science, halleys comet, mark twain, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Halley's Comet 1910 photograph"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.36, cue: comet, label: "Halley's comet, 1910"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {comet: point}, point: 0.9}
+      say: "In nineteen ten, Halley's comet was coming back. And people were terrified."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "POISON GAS?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Scientists had found a poison gas in comet tails, called cyanogen. And this time, the Earth would pass right through the tail."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "COMET PILLS", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Sellers made a fortune. Comet pills. Gas masks. Some people stuffed rags under their doors."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOTHING", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "The night came, and nothing happened. The tail was far too thin to hurt anyone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mark Twain portrait photograph"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Mark Twain"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "But there was one more twist. The writer Mark Twain was born in eighteen thirty five, the year the comet last came by. He said he'd go out with it. He died in nineteen ten, the day after it was closest to the sun. Follow for another tale from the wizard."
+
+- id: wizard-year-without-summer
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1816 summer never came. Snow fell in June, and a teenager wrote Frankenstein 🧙"
+  tags: [history, volcano, tambora, frankenstein, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mount Tambora caldera"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: volcano, label: "Mount Tambora, Indonesia"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {volcano: point}, point: 0.9}
+      say: "In eighteen fifteen, a volcano called Tambora erupted in Indonesia. It was the biggest eruption in recorded history."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1816", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Its ash and gas spread around the world, and blocked some of the sunlight. The next year, summer never really came."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SNOW IN JUNE", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "In New England, it snowed in June. In Europe, crops failed, and food prices soared. People called it the year without a summer."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Villa Diodati Cologny"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Villa Diodati, Lake Geneva"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "That summer, a group of young writers were stuck indoors by storms, at a villa by Lake Geneva. To pass the time, they had a contest. Who could write the scariest story?"
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Frankenstein 1831 frontispiece"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Frankenstein"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "An eighteen year old named Mary Shelley dreamed up a scientist who builds a living creature. Frankenstein. Follow for another tale from the wizard."
