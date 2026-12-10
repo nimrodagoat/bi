@@ -16,7 +16,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Tunguska event fallen trees"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Tunguska, Siberia"}
+        - {image: {search: "Tunguska 1927 Kulik expedition photograph trees"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Tunguska, Siberia"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "It flattened about eighty million trees. Sixty kilometres away, a man was knocked clean off his porch."
     - scene: whiteboard
