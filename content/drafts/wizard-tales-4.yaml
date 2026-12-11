@@ -1,0 +1,116 @@
+# WIZARD'S TALES, batch 4 (2D, `style: whiteboard`), written by the daily routine on Dec 11.
+- id: wizard-canute-tide
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Everyone thinks King Canute tried to stop the tide. The oldest story says the opposite 🧙"
+  tags: [history, legends, king canute, vikings, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Canute rebuking his courtiers"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: king, label: "King Canute"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {king: point}, point: 0.9}
+      say: "You may have heard of King Canute. The foolish king, who thought he could order the sea to stop."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Cnut Emma Liber Vitae"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Cnut, drawn in his lifetime"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He ruled England, Denmark and Norway, a thousand years ago. One of the most powerful kings in Europe."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STOP!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The story goes that he set his throne on the beach, as the tide came in, and commanded the waves to go back."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPLASH", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Of course, the sea kept coming, and soaked his royal feet."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE KNEW", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "But in the oldest telling, written about a century later, he did it on purpose. To show his flatterers that even a king can't command the sea. He wasn't the fool. They were. Follow for another tale from the wizard."
+
+- id: wizard-great-stink
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1858 London smelled so bad that Parliament finally acted. We still use what they built 🧙"
+  tags: [history, london, great stink, engineering, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Silent Highwayman Punch 1858"}, x: 0.5, y: 0.37, w: 0.65, max_h: 0.36, cue: stink, label: "Punch magazine, 1858"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {stink: point}, point: 0.9}
+      say: "In the summer of eighteen fifty eight, London smelled so bad, it got its own name. The Great Stink."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PHEW!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "For years, the city's sewage had poured straight into the River Thames. Then came a long, hot summer."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Palace of Westminster from the river Thames"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Parliament, by the Thames"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The river baked. Right next to it, in the Houses of Parliament, curtains were soaked in chemicals to hide the smell."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Joseph Bazalgette portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Joseph Bazalgette"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Now the politicians couldn't ignore it. Within weeks, they approved a giant new sewer system, designed by an engineer named Joseph Bazalgette."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Crossness Pumping Station interior"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Crossness pumping station"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "He made the pipes bigger than anyone thought they needed to be. Much of it still works under London today, over a hundred and sixty years later. Follow for another tale from the wizard."
+
+- id: wizard-tree-lobster
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This giant insect was thought extinct for 80 years. Then it turned up on a rock at sea 🧙"
+  tags: [nature, animals, lord howe island, extinct, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Dryococelus australis"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: insect, label: "The tree lobster"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {insect: point}, point: 0.9}
+      say: "On Lord Howe Island, off Australia, lived a giant stick insect, as long as your hand. People called it the tree lobster."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "RATS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "In nineteen eighteen, a ship ran aground there, and rats escaped onto the island. Within a few years, the tree lobsters were gone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EXTINCT", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Scientists believed they had died out forever. For eighty years, that was the end of the story."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Ball's Pyramid"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Ball's Pyramid"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But about twenty kilometres away stands Ball's Pyramid, a tall spike of rock in the ocean. Climbers had once spotted dead stick insects there."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ALIVE!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      hold: 0.5
+      say: "In two thousand and one, scientists climbed it at night. Under one single bush, they found twenty four tree lobsters. Alive. Thousands have since been bred in zoos. Follow for another tale from the wizard."
