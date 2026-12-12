@@ -87,14 +87,13 @@
   shots:
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Allgemeines Krankenhaus Wien 1784 engraving"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: vienna, label: "Vienna General Hospital"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {vienna: point}, point: 0.9}
+      big: {text: "VIENNA, 1840s", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "In the eighteen forties, in a hospital in Vienna, mothers were dying after giving birth. In one ward, far more than in the other."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Ignaz Semmelweis portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Ignaz Semmelweis"}
+        - {image: {search: "Ignaz Semmelweis 1860 photograph"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Ignaz Semmelweis"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "A young doctor, Ignaz Semmelweis, noticed something. The deadly ward was run by doctors who came straight from cutting up dead bodies."
     - scene: whiteboard
