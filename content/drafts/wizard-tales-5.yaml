@@ -1,0 +1,115 @@
+# WIZARD'S TALES, batch 5 (2D, `style: whiteboard`), written by the daily routine on Dec 12.
+- id: wizard-christmas-truce
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Christmas 1914. Enemy soldiers climbed out of their trenches and shook hands 🧙"
+  tags: [history, christmas, world war one, christmas truce, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Western Front trench 1914 photograph"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: trenches, label: "The Western Front"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {trenches: point}, point: 0.9}
+      say: "Christmas Eve, nineteen fourteen. The First World War had been raging for months. Soldiers huddled in freezing, muddy trenches."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SILENT NIGHT", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then, from the German trenches, British soldiers heard singing. Silent Night. And they saw little Christmas trees, lit with candles."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Christmas truce 1914 photograph soldiers"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Christmas, 1914"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Slowly, men climbed out into no man's land. Enemies shook hands, swapped chocolate, buttons and cigarettes, and buried their dead."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PEACE", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Some letters home say they even kicked a football about. Up and down parts of the front, the guns fell quiet."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEVER AGAIN", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The generals were furious. The next Christmas, orders forbade it, and it never happened on that scale again. Follow for another tale from the wizard."
+
+- id: wizard-saint-nicholas
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Santa Claus was a real man. And sailors stole his bones 🧙"
+  tags: [history, christmas, saint nicholas, legends, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Saint Nicholas icon"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: nicholas, label: "Saint Nicholas"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {nicholas: point}, point: 0.9}
+      say: "Long before Santa Claus, there was a real man named Nicholas. A bishop, in a town called Myra, in what is now Turkey."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Saint Nicholas dowry three daughters painting"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "The three bags of gold"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Legend says a poor man had three daughters, and no money for their weddings. So at night, Nicholas secretly threw bags of gold through their window."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STOCKINGS", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Some versions say the gold landed in stockings, drying by the fire."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SINTERKLAAS", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Over the centuries, the tale of a secret gift giver spread. In Dutch, he became Sinterklaas. And in America, Santa Claus."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Basilica di San Nicola Bari"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Bari, Italy"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And his bones? In ten eighty seven, sailors from Bari, in Italy, took them from Myra and carried them home. Most of them are still there today. Follow for another tale from the wizard."
+
+- id: wizard-semmelweis
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A doctor told others to wash their hands. They were offended. His fate was a cruel twist 🧙"
+  tags: [history, science, medicine, semmelweis, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Allgemeines Krankenhaus Wien 1784 engraving"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: vienna, label: "Vienna General Hospital"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {vienna: point}, point: 0.9}
+      say: "In the eighteen forties, in a hospital in Vienna, mothers were dying after giving birth. In one ward, far more than in the other."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Ignaz Semmelweis portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Ignaz Semmelweis"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A young doctor, Ignaz Semmelweis, noticed something. The deadly ward was run by doctors who came straight from cutting up dead bodies."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WASH!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He ordered them to wash their hands in a chlorine solution. Deaths fell dramatically."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GERMS?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "But many doctors were offended at being called unclean. Nobody knew about germs yet. His idea was ignored."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE WAS RIGHT", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Semmelweis died in an asylum in eighteen sixty five, probably from an infected wound. The very thing he had tried to stop. Germ theory soon proved him right. Follow for another tale from the wizard."
