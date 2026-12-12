@@ -1,0 +1,56 @@
+[
+ {
+  "id": "wizard-christmas-truce",
+  "n": 0,
+  "spec": {
+   "search": "Western Front trench 1914 photograph"
+  },
+  "file": "wizard-christmas-truce-0.jpg",
+  "credit": "The Official Visits To the Western Front, 1914-1918 Q963.jpg by Ernest Brooks (Public domain, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-christmas-truce",
+  "n": 1,
+  "spec": {
+   "search": "Christmas truce 1914 photograph soldiers"
+  },
+  "file": "wizard-christmas-truce-1.jpg",
+  "credit": "1914-es karácsonyi fegyverszünet.jpg by A.C. Michael (1881-1965) [4] (Public domain, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-saint-nicholas",
+  "n": 0,
+  "spec": {
+   "search": "Saint Nicholas icon"
+  },
+  "file": "wizard-saint-nicholas-0.jpg",
+  "credit": "Icon of Saint Nicholas, Saint Nicholas' church in Brașov.jpg by Yair-haklai (CC BY-SA 4.0, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-saint-nicholas",
+  "n": 1,
+  "spec": {
+   "search": "Saint Nicholas dowry three daughters painting"
+  },
+  "file": "wizard-saint-nicholas-1.jpg",
+  "credit": "Bicci di Lorenzo - Scene from the Legend of St. Nicholas - 2010.41 - Indianapolis Museum of Art.jpg by Bicci di Lorenzo (Public domain, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-saint-nicholas",
+  "n": 2,
+  "spec": {
+   "search": "Basilica di San Nicola Bari"
+  },
+  "file": "wizard-saint-nicholas-2.jpg",
+  "credit": "Basilica di San Nicola 03.jpg by Bernard Gagnon (CC0, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-semmelweis",
+  "n": 0,
+  "spec": {
+   "search": "Ignaz Semmelweis 1860 photograph"
+  },
+  "file": "wizard-semmelweis-0.jpg",
+  "credit": "Borsos & Doctor Semmelweis Ignác.jpg by József Borsos / Albert Doctor (Public domain, Wikimedia Commons)"
+ }
+]
