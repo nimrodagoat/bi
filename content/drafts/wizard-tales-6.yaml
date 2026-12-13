@@ -27,7 +27,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Eden Killer Whale Museum Old Tom"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Old Tom, Eden"}
+        - {image: {search: "Eden Killer Whale Museum Old Tom"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Eden Killer Whale Museum"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       say: "The leader was a big male called Old Tom. It's said he would even grab the boat's rope in his teeth, and tow it along."
     - scene: whiteboard

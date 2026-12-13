@@ -934,6 +934,120 @@
       point: 0.9
     hold: 0.5
     say: Semmelweis died in an asylum in eighteen sixty five, probably from an infected wound. The very thing he had tried to stop. Germ theory soon proved him right. Follow for another tale from the wizard.
+- id: wizard-old-tom-orca
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In Australia, killer whales once helped humans hunt. Their leader's teeth prove it 🧙"
+  tags: [nature, history, killer whales, australia, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Orcinus orca pod surfacing"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: whales, label: "Killer whales"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {whales: point}, point: 0.9}
+      say: "In the eighteen hundreds, in Eden, Australia, whalers had unusual partners. A pack of killer whales."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SLAP!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "When big whales came into the bay, the killer whales herded them in, and slapped their tails near the station to call the men out."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LAW OF THE TONGUE", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Together they made the catch. The killer whales' reward was the tongue and lips. Locals called it the law of the tongue."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Eden Killer Whale Museum Old Tom"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Eden Killer Whale Museum"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The leader was a big male called Old Tom. It's said he would even grab the boat's rope in his teeth, and tow it along."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WORN TEETH", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Old Tom died in nineteen thirty. His skeleton is still in Eden today, and his teeth are worn down, just where a rope would rub. Follow for another tale from the wizard."
+
+- id: wizard-loch-ness-photo
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "For 60 years this was the best proof of the Loch Ness Monster. Then came a confession 🧙"
+  tags: [legends, loch ness, scotland, hoax, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Loch Ness Urquhart Castle"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: loch, label: "Loch Ness, Scotland"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {loch: point}, point: 0.9}
+      say: "In nineteen thirty four, a photo shocked the world. A long neck, rising out of Loch Ness, in Scotland."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Plesiosaurus Hawkins illustration"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "What people imagined"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It was said to come from a respected London surgeon. So people called it the surgeon's photo. For sixty years, it was the best proof the monster was real."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CONFESSION", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then, in the nineteen nineties, an old man named Christian Spurling made a confession, shortly before he died."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A TOY!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "The monster was a toy submarine, with a head and neck made of wood putty. About thirty centimetres tall."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HOAX", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "It was revenge on a newspaper that had mocked his stepfather. The surgeon just lent his name. Follow for another tale from the wizard."
+
+- id: wizard-archimedes-eureka
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Archimedes ran naked through the streets shouting Eureka. Or did he? 🧙"
+  tags: [history, science, archimedes, ancient greece, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Archimedes Domenico Fetti"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: king, label: "Archimedes"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {king: point}, point: 0.9}
+      say: "Over two thousand years ago, a king in Sicily ordered a new gold crown. But he suspected the goldsmith had mixed in cheaper silver."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GOLD?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "He asked a brilliant thinker, Archimedes, to find out, without damaging the crown."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Archimedes bath woodcut eureka"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Eureka!"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The story goes that he stepped into a bath, and saw the water rise. He leapt out and ran through the streets, naked, shouting, Eureka! I've found it!"
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EUREKA!", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "By measuring how much water the crown pushed aside, he could tell if it was pure gold. And the goldsmith was caught."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TRUE?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "But the story was first written down about two hundred years after he died. Even Galileo doubted the water trick would work. Follow for another tale from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
