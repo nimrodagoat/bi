@@ -87,9 +87,8 @@
   shots:
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Charles Darwin young portrait 1830s"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: darwin, label: "Young Charles Darwin"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {darwin: point}, point: 0.9}
+      big: {text: "DARWIN", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "Charles Darwin, the great scientist of evolution, had an unusual habit as a young man. He ate the animals he studied."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
