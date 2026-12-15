@@ -11,7 +11,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Krakatoa eruption lithograph 1888"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: volcano, label: "Krakatoa, 1883"}
+        - {image: {search: "Krakatoa eruption lithograph"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: volcano, label: "Krakatoa, 1883"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {volcano: point}, point: 0.9}
       say: "In August eighteen eighty three, a volcanic island called Krakatoa, in Indonesia, exploded."
     - scene: whiteboard
@@ -26,8 +26,7 @@
       say: "The pressure wave travelled around the whole Earth, several times. Weather stations recorded it passing by, again and again."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Anak Krakatau eruption"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Child of Krakatoa"}
+      big: {text: "NEW VOLCANO", cue: 0.1, y: 0.36, size: 140}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
       say: "Giant waves swept the coasts, and tens of thousands of people died. Decades later, a new volcano rose where it stood. Child of Krakatoa."
     - scene: whiteboard
@@ -49,7 +48,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Glastonbury Abbey ruins"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: abbey, label: "Glastonbury Abbey"}
+        - {image: {search: "King Arthur tomb site Glastonbury Abbey"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: abbey, label: "Glastonbury Abbey"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {abbey: point}, point: 0.9}
       say: "In eleven ninety one, the monks of Glastonbury Abbey, in England, announced an amazing discovery. The grave of King Arthur."
     - scene: whiteboard
@@ -59,8 +58,7 @@
       say: "Deep in the ground, they said, was a hollowed log with two skeletons. A tall man, and a woman with a lock of golden hair."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Glastonbury lead cross Arthur Camden Britannia"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "The cross, drawn in 1607"}
+      big: {text: "HERE LIES ARTHUR", cue: 0.1, y: 0.36, size: 110}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "Above it was a lead cross. Its words said, here lies the famous King Arthur, in the isle of Avalon."
     - scene: whiteboard
@@ -70,8 +68,7 @@
       say: "Pilgrims flocked to see it. Which was handy. A few years before, a fire had wrecked the abbey, and the monks needed money to rebuild."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "King Arthur tomb site Glastonbury Abbey"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "The site of the tomb"}
+      big: {text: "A STUNT?", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       hold: 0.5
       say: "Most historians today think it was a clever publicity stunt. And the cross? It vanished in the seventeen hundreds. Follow for another tale from the wizard."
