@@ -15,123 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-saint-nicholas
-  format: stickman
-  style: whiteboard
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Santa Claus was a real man. And sailors stole his bones 🧙
-  tags:
-  - history
-  - christmas
-  - saint nicholas
-  - legends
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Saint Nicholas icon
-      x: 0.5
-      y: 0.37
-      w: 0.6
-      max_h: 0.36
-      cue: nicholas
-      label: Saint Nicholas
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        nicholas: point
-      point: 0.9
-    say: Long before Santa Claus, there was a real man named Nicholas. A bishop, in a town called Myra, in what is now Turkey.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Saint Nicholas dowry three daughters painting
-      x: 0.5
-      y: 0.37
-      w: 0.8
-      max_h: 0.36
-      cue: 0.1
-      label: The three bags of gold
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Legend says a poor man had three daughters, and no money for their weddings. So at night, Nicholas secretly threw bags of gold through their window.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: STOCKINGS
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Some versions say the gold landed in stockings, drying by the fire.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: SINTERKLAAS
-      cue: 0.1
-      y: 0.36
-      size: 130
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: Over the centuries, the tale of a secret gift giver spread. In Dutch, he became Sinterklaas. And in America, Santa Claus.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Basilica di San Nicola Bari
-      x: 0.5
-      y: 0.37
-      w: 0.8
-      max_h: 0.36
-      cue: 0.1
-      label: Bari, Italy
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: And his bones? In ten eighty seven, sailors from Bari, in Italy, took them from Myra and carried them home. Most of them are still there today. Follow for another tale from the wizard.
 - id: wizard-semmelweis
   format: stickman
   style: whiteboard
@@ -930,112 +813,333 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "In 1883 a volcano made the loudest sound in history. In New York, they called the firemen 🧙"
-  tags: [history, nature, krakatoa, volcano, wizard]
+  title: In 1883 a volcano made the loudest sound in history. In New York, they called the firemen 🧙
+  tags:
+  - history
+  - nature
+  - krakatoa
+  - volcano
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Krakatoa eruption lithograph"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: volcano, label: "Krakatoa, 1883"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {volcano: point}, point: 0.9}
-      say: "In August eighteen eighty three, a volcanic island called Krakatoa, in Indonesia, exploded."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BOOM!", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The bang was heard almost five thousand kilometres away. People thought it was distant gunfire. It may be the loudest sound in recorded history."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "AROUND THE WORLD", cue: 0.1, y: 0.36, size: 110}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The pressure wave travelled around the whole Earth, several times. Weather stations recorded it passing by, again and again."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NEW VOLCANO", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Giant waves swept the coasts, and tens of thousands of people died. Decades later, a new volcano rose where it stood. Child of Krakatoa."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FIRE?", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "And for months, ash made sunsets blaze red around the world. In New York, people saw the glowing sky and called the fire brigade. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Krakatoa eruption lithograph
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: volcano
+      label: Krakatoa, 1883
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        volcano: point
+      point: 0.9
+    say: In August eighteen eighty three, a volcanic island called Krakatoa, in Indonesia, exploded.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BOOM!
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The bang was heard almost five thousand kilometres away. People thought it was distant gunfire. It may be the loudest sound in recorded history.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: AROUND THE WORLD
+      cue: 0.1
+      y: 0.36
+      size: 110
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The pressure wave travelled around the whole Earth, several times. Weather stations recorded it passing by, again and again.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NEW VOLCANO
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Giant waves swept the coasts, and tens of thousands of people died. Decades later, a new volcano rose where it stood. Child of Krakatoa.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FIRE?
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And for months, ash made sunsets blaze red around the world. In New York, people saw the glowing sky and called the fire brigade. Follow for another tale from the wizard.
 - id: wizard-arthur-grave
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "In 1191 monks dug up the grave of King Arthur. Their timing was very convenient 🧙"
-  tags: [legends, king arthur, glastonbury, history, wizard]
+  title: In 1191 monks dug up the grave of King Arthur. Their timing was very convenient 🧙
+  tags:
+  - legends
+  - king arthur
+  - glastonbury
+  - history
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "King Arthur tomb site Glastonbury Abbey"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: abbey, label: "Glastonbury Abbey"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {abbey: point}, point: 0.9}
-      say: "In eleven ninety one, the monks of Glastonbury Abbey, in England, announced an amazing discovery. The grave of King Arthur."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ARTHUR?", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Deep in the ground, they said, was a hollowed log with two skeletons. A tall man, and a woman with a lock of golden hair."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "HERE LIES ARTHUR", cue: 0.1, y: 0.36, size: 110}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Above it was a lead cross. Its words said, here lies the famous King Arthur, in the isle of Avalon."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MONEY", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      say: "Pilgrims flocked to see it. Which was handy. A few years before, a fire had wrecked the abbey, and the monks needed money to rebuild."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "A STUNT?", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      hold: 0.5
-      say: "Most historians today think it was a clever publicity stunt. And the cross? It vanished in the seventeen hundreds. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: King Arthur tomb site Glastonbury Abbey
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: abbey
+      label: Glastonbury Abbey
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        abbey: point
+      point: 0.9
+    say: In eleven ninety one, the monks of Glastonbury Abbey, in England, announced an amazing discovery. The grave of King Arthur.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ARTHUR?
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Deep in the ground, they said, was a hollowed log with two skeletons. A tall man, and a woman with a lock of golden hair.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: HERE LIES ARTHUR
+      cue: 0.1
+      y: 0.36
+      size: 110
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Above it was a lead cross. Its words said, here lies the famous King Arthur, in the isle of Avalon.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: MONEY
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    say: Pilgrims flocked to see it. Which was handy. A few years before, a fire had wrecked the abbey, and the monks needed money to rebuild.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: A STUNT?
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    hold: 0.5
+    say: Most historians today think it was a clever publicity stunt. And the cross? It vanished in the seventeen hundreds. Follow for another tale from the wizard.
 - id: wizard-napoleon-height
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Everyone knows Napoleon was short. He wasn't. Blame French inches and British cartoons 🧙"
-  tags: [history, napoleon, myths, france, wizard]
+  title: Everyone knows Napoleon was short. He wasn't. Blame French inches and British cartoons 🧙
+  tags:
+  - history
+  - napoleon
+  - myths
+  - france
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Napoleon Crossing the Alps David"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: napoleon, label: "Napoleon"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {napoleon: point}, point: 0.9}
-      say: "Everyone knows Napoleon was tiny. There's even a name for it. The Napoleon complex."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1.70 m", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "But he wasn't small at all. He was about one metre seventy. Average, or a little above, for a Frenchman of his time."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FRENCH INCHES", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Part of the mix up was measurement. French inches were longer than English ones. So five foot two, in French, was about five foot seven in English."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Gillray Little Boney cartoon"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "A British cartoon"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      say: "And British cartoonists loved drawing him as a tiny, angry little man. Little Boney, they called him."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NOT SHORT", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      hold: 0.5
-      say: "His guards were chosen for being tall, so he looked small beside them. The legend stuck for two hundred years. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Napoleon Crossing the Alps David
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: napoleon
+      label: Napoleon
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        napoleon: point
+      point: 0.9
+    say: Everyone knows Napoleon was tiny. There's even a name for it. The Napoleon complex.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 1.70 m
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: But he wasn't small at all. He was about one metre seventy. Average, or a little above, for a Frenchman of his time.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FRENCH INCHES
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Part of the mix up was measurement. French inches were longer than English ones. So five foot two, in French, was about five foot seven in English.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Gillray Little Boney cartoon
+      x: 0.5
+      y: 0.37
+      w: 0.8
+      max_h: 0.36
+      cue: 0.1
+      label: A British cartoon
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    say: And British cartoonists loved drawing him as a tiny, angry little man. Little Boney, they called him.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NOT SHORT
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    hold: 0.5
+    say: His guards were chosen for being tall, so he looked small beside them. The legend stuck for two hundred years. Follow for another tale from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
