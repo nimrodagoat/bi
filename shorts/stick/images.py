@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import time
 import re
 from pathlib import Path
 
@@ -57,10 +58,19 @@ def _fetch(spec) -> Path | None:
     spec = spec if isinstance(spec, dict) else {"search": str(spec)}
     titles = [spec["file"]] if spec.get("file") else []
     if not titles:
-        r = requests.get(API, params={"action": "query", "list": "search", "srsearch": spec["search"],
-                                      "srnamespace": 6, "srlimit": 12, "format": "json"},
-                         headers=HEADERS, timeout=30)
-        titles = [h["title"] for h in r.json().get("query", {}).get("search", [])]
+        for attempt in range(4):  # Commons search sometimes answers with an error or nothing: try again
+            r = requests.get(API, params={"action": "query", "list": "search", "srsearch": spec["search"],
+                                          "srnamespace": 6, "srlimit": 12, "format": "json"},
+                             headers=HEADERS, timeout=30)
+            try:
+                data = r.json()
+            except ValueError:
+                data = {}
+            if "query" in data:
+                break
+            print(f"  picture search hiccup (HTTP {r.status_code}: {str(data.get('error', r.text))[:120]}), retrying")
+            time.sleep(5 * (attempt + 1))
+        titles = [h["title"] for h in data.get("query", {}).get("search", [])]
     if not titles:
         print(f"  no picture found for {spec}")
         return None
