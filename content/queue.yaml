@@ -919,6 +919,121 @@
       point: 0.9
     hold: 0.5
     say: His guards were chosen for being tall, so he looked small beside them. The legend stuck for two hundred years. Follow for another tale from the wizard.
+- id: wizard-1904-marathon
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The 1904 Olympic marathon: one runner took a car, the winner was fed rat poison 🧙"
+  tags: [history, olympics, marathon, funny history, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "1904 Olympic marathon start St. Louis"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: race, label: "St Louis, 1904"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {race: point}, point: 0.9}
+      say: "The marathon at the nineteen oh four Olympics, in St Louis, may be the strangest race ever run."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DUST", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "It was over thirty degrees, on dusty roads, with only one water stop. Cars drove ahead, kicking dust into the runners' faces."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BY CAR!", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The first man across the line was cheered as the winner. Then people found out he'd ridden much of the way in a car."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Thomas Hicks 1904 marathon"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Thomas Hicks and his helpers"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The real winner, Thomas Hicks, was kept going by his helpers with egg whites, brandy, and small doses of rat poison. Strychnine."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "4TH!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And one Cuban runner stopped to eat some rotten apples, took a nap by the road, and still came fourth. Follow for another tale from the wizard."
+
+- id: wizard-flying-dutchman
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The Flying Dutchman is a sailors' ghost story. In 1881 a future king said he saw it 🧙"
+  tags: [legends, ghost ship, flying dutchman, sea, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Flying Dutchman painting"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: ghost, label: "The Flying Dutchman"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {ghost: point}, point: 0.9}
+      say: "Sailors have told of the Flying Dutchman for centuries. A ghost ship, doomed to sail forever, and never reach port."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Cape of Good Hope cliffs"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Cape of Good Hope, 1795 map"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Legend says its captain swore he'd sail round the stormy Cape of Good Hope, even if it took until Judgement Day. So it did."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAD LUCK", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Seeing it was said to bring terrible luck. Most people laughed it off, as an old sailor's tale."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "4 AM", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "But in eighteen eighty one, aboard a navy ship near Australia, a teenage officer wrote in his diary that he saw it. Glowing red, at four in the morning."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KING GEORGE V", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Thirteen people said they saw it. And that teenager? He grew up to become King George the Fifth. Follow for another tale from the wizard."
+
+- id: wizard-neptune-maths
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A planet was found with pen and paper before anyone saw it. But Galileo had seen it first 🧙"
+  tags: [science, space, neptune, astronomy, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Uranus Voyager 2"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: uranus, label: "Uranus"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {uranus: point}, point: 0.9}
+      say: "In the eighteen forties, astronomers had a puzzle. The planet Uranus wasn't moving the way it should."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "?", cue: 0.1, y: 0.36, size: 260}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "Something seemed to be tugging on it. Something unseen, even further out."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Urbain Le Verrier portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Urbain Le Verrier"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A French mathematician, Urbain Le Verrier, worked out where a hidden planet would have to be. Using only pen, paper and maths."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Neptune Voyager 2 full disk"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Neptune"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He sent his numbers to an observatory in Berlin. That very night, in eighteen forty six, they pointed their telescope, and there it was. Neptune."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GALILEO", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "But here's the twist. Over two hundred years earlier, Galileo had already seen it, and drawn it in his notes. He thought it was a star. Follow for another tale from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
