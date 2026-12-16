@@ -27,7 +27,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Thomas Hicks 1904 marathon"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Thomas Hicks"}
+        - {image: {search: "Thomas Hicks 1904 marathon"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Thomas Hicks and his helpers"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
       say: "The real winner, Thomas Hicks, was kept going by his helpers with egg whites, brandy, and small doses of rat poison. Strychnine."
     - scene: whiteboard
@@ -55,7 +55,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "Cape of Good Hope cliffs"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Cape of Good Hope"}
+        - {image: {search: "Cape of Good Hope cliffs"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Cape of Good Hope, 1795 map"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       say: "Legend says its captain swore he'd sail round the stormy Cape of Good Hope, even if it took until Judgement Day. So it did."
     - scene: whiteboard
@@ -71,7 +71,7 @@
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       pictures:
-        - {image: {search: "King George V portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "King George V"}
+        - {image: {search: "George V coronation portrait 1911"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "King George V"}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
       hold: 0.5
       say: "Thirteen people said they saw it. And that teenager? He grew up to become King George the Fifth. Follow for another tale from the wizard."
