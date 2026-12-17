@@ -1,0 +1,114 @@
+# WIZARD'S TALES, batch 10 (2D, `style: whiteboard`), written by the daily routine on Dec 17.
+- id: wizard-serum-run-togo
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Sled dogs raced medicine 1,000 km through a blizzard. The famous one wasn't the hero 🧙"
+  tags: [history, dogs, alaska, balto, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOME, 1925", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In January nineteen twenty five, a deadly disease, diphtheria, broke out in Nome, a small town in Alaska. Children were dying."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "1925 serum run to Nome sled dogs"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "The serum run"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The medicine they needed was over a thousand kilometres away. Planes couldn't fly in the deep winter. The only way was by dog sled."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "-40°", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Twenty mushers and over a hundred dogs carried it in a relay, through blizzards, at forty below. It took five and a half days."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Balto statue Central Park"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Balto, Central Park"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The last team, led by a dog named Balto, arrived in Nome. Balto became famous. He even got a statue in New York."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Togo sled dog Leonhard Seppala"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.36, cue: 0.1, label: "Togo"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "But the longest and most dangerous stretch was run by another dog. Togo. He led his team across a frozen sea. Follow for another tale from the wizard."
+
+- id: wizard-william-tell
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "William Tell shot an apple off his son's head. A Danish archer did it first 🧙"
+  tags: [legends, switzerland, william tell, history, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "William Tell monument Altdorf"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: hero, label: "William Tell, Altdorf"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {hero: point}, point: 0.9}
+      say: "Switzerland's greatest hero is William Tell. Seven hundred years ago, the story goes, he refused to bow to a hated governor's hat, stuck on a pole."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "William Tell apple shot painting"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "The apple shot"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "As punishment, he was ordered to shoot an apple off his own son's head, with his crossbow."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BULLSEYE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He split the apple with one shot. Later he killed the governor, and helped spark Switzerland's fight for freedom."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PALNATOKI", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But almost the same story was written down earlier, in Denmark, about an archer named Palnatoki. A cruel king. An apple. His own son."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "REAL?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Today most historians think William Tell probably never existed. But the Swiss still love him. Follow for another tale from the wizard."
+
+- id: wizard-clever-hans
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This horse could do maths, experts agreed. Then one scientist found his real secret 🧙"
+  tags: [history, science, animals, clever hans, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Clever Hans horse"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: horse, label: "Clever Hans"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {horse: point}, point: 0.9}
+      say: "In Berlin, around nineteen hundred, a horse called Clever Hans became a star. People said he could do maths."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "3 + 2 = 5", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Ask him what three plus two was, and he would tap his hoof five times. He could even tell the time, and spell words."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO TRICK?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      say: "His owner, a maths teacher, wasn't cheating. Even a panel of experts couldn't find a trick."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WRONG!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Then a young scientist, Oskar Pfungst, made sure the person asking didn't know the answer. Suddenly, Hans got everything wrong."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE READ US", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      hold: 0.5
+      say: "Hans was reading people. At the right number, the questioner relaxed without realising it, and Hans stopped. Scientists still call it the Clever Hans effect. Follow for another tale from the wizard."
