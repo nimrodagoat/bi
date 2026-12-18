@@ -1,0 +1,115 @@
+# WIZARD'S TALES, batch 11 (2D, `style: whiteboard`), written by the daily routine on Dec 18.
+- id: wizard-moon-hoax-1835
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1835 a newspaper said bat people lived on the Moon. Readers believed it 🧙"
+  tags: [history, space, hoax, moon, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Great Moon Hoax lithograph"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: moon, label: "The Sun, 1835"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {moon: point}, point: 0.9}
+      say: "In August eighteen thirty five, a New York newspaper, The Sun, printed astonishing news. Life had been found on the Moon."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "John Herschel portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Sir John Herschel"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It claimed a famous astronomer, John Herschel, had seen it through a giant new telescope, in South Africa."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAT PEOPLE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "There were blue unicorns, beavers that walked on two legs, and furry people with bat wings, flying over the lakes."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SOLD OUT", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Readers were amazed. The Sun's sales shot up, and for a while it may have been the best selling paper in the world."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MADE UP", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "It was all made up. And Herschel? He was far away, and only heard about it later. He reportedly laughed at first, then got tired of the questions. Follow for another tale from the wizard."
+
+- id: wizard-potemkin-villages
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A prince built fake villages to fool an empress. Or did he? The legend may be fake too 🧙"
+  tags: [history, russia, catherine the great, legends, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Catherine the Great portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: empress, label: "Catherine the Great"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {empress: point}, point: 0.9}
+      say: "In seventeen eighty seven, Empress Catherine the Great of Russia sailed down the river Dnieper, to see her new lands in the south."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Grigory Potemkin portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Prince Potemkin"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Her favourite, Prince Grigory Potemkin, governed them. And the story goes that he fooled her."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FAKE VILLAGES", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He built fake village fronts along the riverbank, painted to look rich and happy. When her boat passed, they were taken down and rebuilt further downstream."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "POTEMKIN VILLAGE", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Today, a Potemkin village means any fake show put on to fool people."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FAKE?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "But most historians think it never happened, at least not like that. The rumour was likely spread by his rivals. The fake villages may themselves be fake. Follow for another tale from the wizard."
+
+- id: wizard-first-photo-person
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This 1838 photo of a busy street looks empty. But one man stood still long enough 🧙"
+  tags: [history, photography, paris, daguerre, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Louis Daguerre portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: camera, label: "Louis Daguerre"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {camera: point}, point: 0.9}
+      say: "In eighteen thirty eight, Louis Daguerre pointed his camera at a busy street in Paris, the Boulevard du Temple."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Boulevard du Temple Daguerre 1838"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Boulevard du Temple, 1838"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The street was full of carriages and people. But his picture showed it completely empty. Like a ghost town."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MINUTES", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Early photos needed several minutes to capture. Carriages and walkers moved too fast, so they simply vanished."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Boulevard du Temple Daguerre 1838"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Bottom left: the man"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But look closely, near the bottom left. One man stood still long enough to appear. He was having his boots polished."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FIRST PERSON?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard."
