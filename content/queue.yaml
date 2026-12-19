@@ -803,6 +803,117 @@
       pose: shrug
     hold: 0.5
     say: Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard.
+- id: wizard-mozart-miserere
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The Vatican kept this music secret. A 14-year-old Mozart heard it once and wrote it down 🧙"
+  tags: [history, music, mozart, vatican, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Sistine Chapel ceiling"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: chapel, label: "The Sistine Chapel"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {chapel: point}, point: 0.9}
+      say: "For over a century, one piece of music could only be heard in one place. The Sistine Chapel in Rome."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SECRET MUSIC", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It was Allegri's Miserere, sung only in Holy Week. The story goes that copying it was forbidden, on pain of being thrown out of the Church."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mozart 1770 Verona portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Mozart, aged 14"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In seventeen seventy, a fourteen year old boy heard it. Wolfgang Amadeus Mozart. Back home, he wrote the whole thing down from memory."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE POPE?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "His father reported he went back once more to check a few details. Was he punished? No. That summer, the Pope made him a knight."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOT SO SECRET", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And the twist? The secret wasn't so secret. A few copies already existed. Mozart's became the famous one. Follow for another tale from the wizard."
+
+- id: wizard-sandy-island
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This island was on maps for over 100 years. In 2012 a ship went to it. It wasn't there 🧙"
+  tags: [geography, maps, ocean, mystery, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SANDY ISLAND", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In the Coral Sea, between Australia and New Caledonia, maps showed an island. Sandy Island. About twenty kilometres long."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1876", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "It seems to go back to a whaling ship called Velocity, which reported sandy islets there in eighteen seventy six. For over a century it stayed on charts, and later even on Google Earth."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "RV Southern Surveyor ship"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Southern Surveyor"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In twenty twelve, Australian scientists on the ship Southern Surveyor noticed their own charts disagreed. So they sailed there to look."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1,400 M DEEP", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "There was no island. Just open ocean, about fourteen hundred metres deep."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "UN-DISCOVERED", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Maybe it was a mistake in the old position. Maybe floating rock from a volcano. Either way, the scientists became famous for un-discovering an island. Follow for another tale from the wizard."
+
+- id: wizard-mike-headless-chicken
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1945 a farmer cut off a chicken's head. It lived for 18 more months 🧙"
+  tags: [history, animals, science, colorado, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FRUITA, 1945", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In September nineteen forty five, on a farm in Fruita, Colorado, a farmer named Lloyd Olsen went to prepare a chicken for dinner."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL WALKING", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He swung the axe. Off came the head. But the chicken, Mike, got up, and kept walking around. He even tried to peck and to crow."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BRAIN STEM", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The axe had missed the main vein, and left most of the brain stem, which runs breathing and the heartbeat. A blood clot stopped him bleeding."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "18 MONTHS", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The Olsens fed him with an eyedropper. Mike toured the country as Mike the Headless Chicken, and lived for about eighteen months."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A FESTIVAL", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
