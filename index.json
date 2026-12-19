@@ -1,0 +1,29 @@
+[
+ {
+  "id": "wizard-mozart-miserere",
+  "n": 0,
+  "spec": {
+   "search": "Sistine Chapel ceiling"
+  },
+  "file": "wizard-mozart-miserere-0.jpg",
+  "credit": "'Sistine Chapel ceiling' by Michelangelo JBU21.JPG by Jörg Bittner Unna (CC BY 3.0, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-mozart-miserere",
+  "n": 1,
+  "spec": {
+   "search": "Mozart 1770 Verona portrait"
+  },
+  "file": "wizard-mozart-miserere-1.jpg",
+  "credit": "Mozart Verona 1770.jpg by Anonymous, attributed to Saverio Dalla Rosa or Giambettino Cignaroli (Public domain, Wikimedia Commons)"
+ },
+ {
+  "id": "wizard-sandy-island",
+  "n": 0,
+  "spec": {
+   "search": "RV Southern Surveyor ship"
+  },
+  "file": "wizard-sandy-island-0.jpg",
+  "credit": "RV Southern Surveyor at Hobart Nov 2010.JPG by Nick-D (CC BY-SA 3.0, Wikimedia Commons)"
+ }
+]
