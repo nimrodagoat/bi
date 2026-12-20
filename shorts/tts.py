@@ -62,6 +62,8 @@ def synthesize(
             continue
         try:
             audio, words = fn(text, work_dir, vcfg)
+            if vcfg.get("effect"):
+                audio = _effect(audio, vcfg["effect"])
             engines_used.append(engine)
             if name == "voice" or name.endswith("00"):
                 print(f"  voice: {engine}")
@@ -70,6 +72,22 @@ def synthesize(
             errors.append(f"{engine}: {e}")
             print(f"  voice engine '{engine}' failed: {e}", file=sys.stderr)
     raise RuntimeError("every voice engine failed:\n  " + "\n  ".join(errors))
+
+
+# Voice effects (owner, Dec 20: a more medieval wizard). `effect:` in a voice setting.
+EFFECTS = {
+    "hall": "aecho=0.8:0.75:55|110:0.22|0.12,bass=g=3:f=120",          # a storyteller in a stone hall
+    "deep_hall": "asetrate=44100*0.94,aresample=44100,atempo=1.0638,"   # a shade deeper, same speed
+                 "aecho=0.8:0.75:55|110:0.22|0.12,bass=g=4:f=110",
+}
+
+
+def _effect(audio: Path, name: str) -> Path:
+    import subprocess
+    out = audio.with_name(audio.stem + f"-{name}.wav")
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", str(audio), "-af", EFFECTS[name],
+                    "-ar", "44100", str(out)], check=True)
+    return out
 
 
 _edge_down = False  # set once Edge has failed even after waiting

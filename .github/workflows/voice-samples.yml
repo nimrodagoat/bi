@@ -1,0 +1,41 @@
+name: Voice samples
+
+# Makes short samples of possible wizard voices (tools/voice_samples.py) and puts
+# them on the "previews" branch to listen to. Nothing is posted.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preview
+  cancel-in-progress: false
+
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install ffmpeg
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
+      - name: Install Python packages
+        run: pip install -r requirements.txt
+      - name: Make samples
+        run: python tools/voice_samples.py /tmp/pv
+      - name: Publish to the previews branch
+        run: |
+          cd /tmp/pv
+          git init -q -b previews
+          git config user.name "shorts-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Voice samples (run ${{ github.run_number }})"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" previews
