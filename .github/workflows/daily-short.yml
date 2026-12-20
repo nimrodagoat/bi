@@ -28,7 +28,7 @@ concurrency:
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
 
@@ -61,6 +61,23 @@ jobs:
       - name: Install Python packages
         if: steps.due.outputs.count != '0'
         run: pip install -r requirements.txt
+
+      - uses: actions/cache@v4
+        if: steps.due.outputs.count != '0'
+        with:
+          path: |
+            .venv-chatterbox
+            ~/.cache/huggingface
+          key: chatterbox-0.1.7-py312-v1
+      - name: Wizard voice (Chatterbox, its own Python environment)
+        if: steps.due.outputs.count != '0'
+        run: |
+          if ! .venv-chatterbox/bin/python -c "import chatterbox" 2>/dev/null; then
+            rm -rf .venv-chatterbox
+            python -m venv .venv-chatterbox
+            .venv-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            .venv-chatterbox/bin/pip install -q chatterbox-tts==0.1.7
+          fi
 
       - name: Get gameplay footage
         if: steps.due.outputs.count != '0'

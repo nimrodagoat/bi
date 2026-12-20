@@ -28,15 +28,20 @@ jobs:
           sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config
       - name: Install Python packages
         run: pip install -r requirements.txt
-      - name: Chatterbox voice (its own Python environment)
-        run: |
-          python -m venv .venv-chatterbox
-          .venv-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
-          .venv-chatterbox/bin/pip install -q chatterbox-tts==0.1.7
       - uses: actions/cache@v4
         with:
-          path: ~/.cache/huggingface
-          key: chatterbox-models-v1
+          path: |
+            .venv-chatterbox
+            ~/.cache/huggingface
+          key: chatterbox-0.1.7-py312-v1
+      - name: Wizard voice (Chatterbox, its own Python environment)
+        run: |
+          if ! .venv-chatterbox/bin/python -c "import chatterbox" 2>/dev/null; then
+            rm -rf .venv-chatterbox
+            python -m venv .venv-chatterbox
+            .venv-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            .venv-chatterbox/bin/pip install -q chatterbox-tts==0.1.7
+          fi
       - name: Make samples
         run: python tools/voice_samples.py /tmp/pv
       - name: Publish to the previews branch

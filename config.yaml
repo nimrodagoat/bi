@@ -22,7 +22,6 @@ schedule:
   # tonight, the rest from tomorrow (06:00 UTC = 8:00 in Hungary).
   pauses_utc:
     - ["2026-10-20 21:00", "2026-10-21 06:00"]
-    - ["2026-12-20 12:00", "2026-12-21 12:00"]  # owner, Dec 20: hold until the new medieval voice is picked
   # At most this many uploads per YouTube quota day (the free quota allows ~6;
   # it resets at midnight California time).
   max_per_day: 6
@@ -267,8 +266,13 @@ stickman:
       chatterbox_model: standard
       chatterbox_exaggeration: 0.5
       chatterbox_cfg: 0.5
-    wizard:  # the fact wizard: an older, deeper British voice, a little slower
-      engines: [edge, kokoro]
+    wizard:  # the wizard (owner, Dec 20): their designed voice, copied by Chatterbox, "wizard nr 2" (dramatic);
+             # Edge Ryan only as a backup if Chatterbox fails (a whole video is then re-read with the backup)
+      engines: [chatterbox, edge, kokoro]
+      chatterbox_ref: assets/voices/wizard-designed.mp3
+      chatterbox_model: standard
+      chatterbox_exaggeration: 0.7
+      chatterbox_cfg: 0.3
       edge_voice: en-GB-RyanNeural
       edge_rate: "-8%"
       edge_pitch: "-12Hz"

@@ -29,7 +29,7 @@ concurrency:
 jobs:
   plan:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     outputs:
       id: ${{ steps.pick.outputs.id }}
     steps:
@@ -57,6 +57,22 @@ jobs:
       - name: Install Python packages
         if: steps.pick.outputs.id != ''
         run: pip install -r requirements.txt
+      - uses: actions/cache@v4
+        if: steps.pick.outputs.id != ''
+        with:
+          path: |
+            .venv-chatterbox
+            ~/.cache/huggingface
+          key: chatterbox-0.1.7-py312-v1
+      - name: Wizard voice (Chatterbox, its own Python environment)
+        if: steps.pick.outputs.id != ''
+        run: |
+          if ! .venv-chatterbox/bin/python -c "import chatterbox" 2>/dev/null; then
+            rm -rf .venv-chatterbox
+            python -m venv .venv-chatterbox
+            .venv-chatterbox/bin/pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+            .venv-chatterbox/bin/pip install -q chatterbox-tts==0.1.7
+          fi
       - name: Voice, timeline and pictures
         if: steps.pick.outputs.id != ''
         run: python tools/wizard3d_make.py plan "${{ steps.pick.outputs.id }}" work

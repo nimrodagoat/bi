@@ -26,7 +26,9 @@ tent (`backdrop: tent`), 2D tales over the owner's Minecraft parkour clip (`back
 automatically), both with medieval Kevin MacLeod music (`stickman.wizard_look`), and the 3D tales; the 2D ones
 alternate tent / gameplay. Story direction (owner, Dec 20): mainly con artists, impostors, heists, forgers and
 hoaxers (content/drafts/wizard-tales-14.yaml), an outrageous first line, often a question to the viewer at the end; channel picture: assets/branding/wizard-profile.png (tools/wizard_profile_picture.py). 2D tales: `format: stickman`, `style: whiteboard`,
-`narrator: wizard` (en-GB-RyanNeural, -8%, -12Hz), series WIZARD'S TALES: a cartoon wizard on a white
+`narrator: wizard` (since Dec 20: the owner's designed voice from Speechma Voice Design,
+assets/voices/wizard-designed.mp3, read by Chatterbox (open source, MIT; tools/chatterbox_worker.py in its own
+.venv-chatterbox; exaggeration 0.7, cfg 0.3 = "wizard nr 2"); Edge Ryan is only the backup. Never copy a real person's voice), series WIZARD'S TALES: a cartoon wizard on a white
 page tells a true story from history or legend with real Wikimedia Commons pictures (public domain /
 CC only; credits go in the description automatically; `image: {search: ...}`). 5 shots, 100-120 words
 (40-60 s), hook first, true twist at the end, "Follow for another tale from the wizard." Check pictures
