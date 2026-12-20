@@ -22,6 +22,7 @@ schedule:
   # tonight, the rest from tomorrow (06:00 UTC = 8:00 in Hungary).
   pauses_utc:
     - ["2026-10-20 21:00", "2026-10-21 06:00"]
+    - ["2026-12-20 12:00", "2026-12-21 12:00"]  # owner, Dec 20: hold until the new medieval voice is picked
   # At most this many uploads per YouTube quota day (the free quota allows ~6;
   # it resets at midnight California time).
   max_per_day: 6
