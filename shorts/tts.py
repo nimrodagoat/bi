@@ -76,8 +76,8 @@ def synthesize(
 
 # Voice effects (owner, Dec 20: a more medieval wizard). `effect:` in a voice setting.
 EFFECTS = {
-    "hall": "aecho=0.8:0.75:55|110:0.22|0.12,bass=g=3:f=120",          # a storyteller in a stone hall
-    "deep_hall": "asetrate=44100*0.94,aresample=44100,atempo=1.0638,"   # a shade deeper, same speed
+    "hall": "aresample=44100,aecho=0.8:0.75:55|110:0.22|0.12,bass=g=3:f=120",          # a storyteller in a stone hall
+    "deep_hall": "aresample=44100,asetrate=44100*0.94,aresample=44100,atempo=1.0638,"   # a shade deeper, same speed
                  "aecho=0.8:0.75:55|110:0.22|0.12,bass=g=4:f=110",
 }
 
