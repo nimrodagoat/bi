@@ -15,126 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-con-mona-lisa
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: In 1911 the Mona Lisa vanished. Police questioned Picasso. The thief was hiding it in his room 🧙
-  tags:
-  - history
-  - art
-  - heist
-  - mona lisa
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Mona Lisa Louvre empty wall 1911
-      x: 0.5
-      y: 0.37
-      w: 0.75
-      max_h: 0.36
-      cue: empty
-      label: The empty wall, 1911
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        empty: point
-      point: 0.9
-    say: One morning in August nineteen eleven, visitors to the Louvre in Paris found four iron hooks on an empty wall. The Mona Lisa was gone.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: PICASSO?!
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: The museum closed for a week. Police even questioned a young painter called Pablo Picasso.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Vincenzo Peruggia
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: Vincenzo Peruggia
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: The real thief was a handyman who had worked at the Louvre, Vincenzo Peruggia. He hid inside, then walked out with it under his smock.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 2 YEARS
-      cue: 0.1
-      y: 0.36
-      size: 190
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: For two years it sat in his room in Paris. He was caught trying to sell it in Florence.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Mona Lisa Leonardo da Vinci
-      x: 0.5
-      y: 0.37
-      w: 0.5
-      max_h: 0.36
-      cue: 0.1
-      label: Mona Lisa
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: The twist? Before the theft, few people outside the art world knew her. The theft made her the most famous painting on Earth. Follow for another tale from the wizard.
-
 - id: wizard3d-antikythera
   format: stickman
   style: wizard3d
@@ -172,7 +52,6 @@
     pose: shrug
     hold: 0.5
     say: It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard.
-
 - id: wizard-con-princess-caraboo
   format: stickman
   style: whiteboard
@@ -281,7 +160,6 @@
       pose: shrug
     hold: 0.5
     say: She later settled in Bristol, selling leeches to the hospital. Would you have believed her? Follow for another tale from the wizard.
-
 - id: wizard-con-vermeer-goering
   format: stickman
   style: whiteboard
@@ -390,7 +268,6 @@
       pose: shrug
     hold: 0.5
     say: The traitor became a folk hero. The man who fooled Göring. He got one year for forgery, but died before serving it. Follow for another tale from the wizard.
-
 - id: wizard3d-voynich
   format: stickman
   style: wizard3d
@@ -428,7 +305,6 @@
     pose: shrug
     hold: 0.5
     say: Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard.
-
 - id: wizard-con-poyais
   format: stickman
   style: whiteboard
@@ -537,7 +413,6 @@
       pose: shrug
     hold: 0.5
     say: And MacGregor? He tried the same trick again in France. He was never really punished. Follow for another tale from the wizard.
-
 - id: wizard-con-fake-surgeon
   format: stickman
   style: whiteboard
@@ -642,7 +517,6 @@
       pose: shrug
     hold: 0.5
     say: He had also posed as a monk, a teacher and a prison guard. Hollywood made a film of his life. Follow for another tale from the wizard.
-
 - id: wizard3d-mansa-musa
   format: stickman
   style: wizard3d
@@ -680,7 +554,6 @@
     pose: shrug
     hold: 0.5
     say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
-
 - id: wizard-moon-hoax-1835
   format: stickman
   style: whiteboard
@@ -796,7 +669,6 @@
       pose: shrug
     hold: 0.5
     say: It was all made up. And Herschel? He was far away, and only heard about it later. He reportedly laughed at first, then got tired of the questions. Follow for another tale from the wizard.
-
 - id: wizard-potemkin-villages
   format: stickman
   style: whiteboard
@@ -911,7 +783,6 @@
       pose: shrug
     hold: 0.5
     say: But most historians think it never happened, at least not like that. The rumour was likely spread by his rivals. The fake villages may themselves be fake. Follow for another tale from the wizard.
-
 - id: wizard3d-great-wall-space
   format: stickman
   style: wizard3d
@@ -950,7 +821,6 @@
     pose: shrug
     hold: 0.5
     say: What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard.
-
 - id: wizard-first-photo-person
   format: stickman
   style: whiteboard
@@ -1070,7 +940,6 @@
       pose: shrug
     hold: 0.5
     say: Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard.
-
 - id: wizard-mozart-miserere
   format: stickman
   style: whiteboard
@@ -1186,7 +1055,6 @@
       pose: shrug
     hold: 0.5
     say: And the twist? The secret wasn't so secret. A few copies already existed. Mozart's became the famous one. Follow for another tale from the wizard.
-
 - id: wizard3d-moai-walked
   format: stickman
   style: wizard3d
@@ -1225,7 +1093,6 @@
     pose: shrug
     hold: 0.5
     say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
-
 - id: wizard-sandy-island
   format: stickman
   style: whiteboard
@@ -1334,7 +1201,6 @@
       pose: shrug
     hold: 0.5
     say: Maybe it was a mistake in the old position. Maybe floating rock from a volcano. Either way, the scientists became famous for un-discovering an island. Follow for another tale from the wizard.
-
 - id: wizard-mike-headless-chicken
   format: stickman
   style: whiteboard
@@ -1439,7 +1305,6 @@
       pose: shrug
     hold: 0.5
     say: And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard.
-
 - id: wizard3d-roanoke
   format: stickman
   style: wizard3d
@@ -1478,7 +1343,6 @@
     pose: shrug
     hold: 0.5
     say: A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard.
-
 - id: wizard-xray-hand
   format: stickman
   style: whiteboard
@@ -1594,7 +1458,6 @@
       pose: shrug
     hold: 0.5
     say: He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard.
-
 - id: wizard-cottingley-fairies
   format: stickman
   style: whiteboard
@@ -1703,7 +1566,6 @@
       pose: shrug
     hold: 0.5
     say: But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard.
-
 - id: wizard-violet-jessop
   format: stickman
   style: whiteboard
@@ -1823,7 +1685,6 @@
       pose: shrug
     hold: 0.5
     say: Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard.
-
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
