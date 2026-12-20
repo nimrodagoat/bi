@@ -272,8 +272,8 @@ stickman:
   # behind the wizard and medieval music (testing first; a tale can also set
   # `backdrop:` and `music:` itself). backdrop: page (white page) or tent.
   wizard_look:
-    backdrop: page
-    music: false
+    backdrop: tent
+    music: true
     music_volume: 0.10    # how loud the music is under the wizard (0-1)
     # Kevin MacLeod (incompetech.com), CC BY 4.0: free for monetized videos when
     # credited; the credit goes in the description automatically.
