@@ -15,142 +15,43 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-clever-hans
-  format: stickman
-  style: whiteboard
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: This horse could do maths, experts agreed. Then one scientist found his real secret 🧙
-  tags:
-  - history
-  - science
-  - animals
-  - clever hans
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: CLEVER HANS
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In Berlin, around nineteen hundred, a horse called Clever Hans became a star. People said he could do maths.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 3 + 2 = 5
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Ask him what three plus two was, and he would tap his hoof five times. He could even tell the time, and spell words.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NO TRICK?
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    say: His owner, a maths teacher, wasn't cheating. Even a panel of experts couldn't find a trick.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: WRONG!
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Then a young scientist, Oskar Pfungst, made sure the person asking didn't know the answer. Suddenly, Hans got everything wrong.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: HE READ US
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    hold: 0.5
-    say: Hans was reading people. At the right number, the questioner relaxed without realising it, and Hans stopped. Scientists still call it the Clever Hans effect. Follow for another tale from the wizard.
-
 - id: wizard3d-antikythera
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Divers found a 2,000-year-old lump of bronze. Inside were gears. It was a computer 🧙"
-  tags: [history, ancient greece, antikythera mechanism, archaeology, wizard]
+  title: Divers found a 2,000-year-old lump of bronze. Inside were gears. It was a computer 🧙
+  tags:
+  - history
+  - ancient greece
+  - antikythera mechanism
+  - archaeology
+  - wizard
   shots:
-    - scene: footage
-      big: "1901"
-      pose: point
-      say: "In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure. Bronze statues, glass, coins and jewellery."
-    - scene: footage
-      picture: {search: "Antikythera mechanism fragment A"}
-      pose: idle
-      say: "Among the statues was a small lump of corroded bronze. Nobody paid it much attention. For years, nobody looked closely."
-    - scene: footage
-      big: "GEARS"
-      pose: cast
-      say: "Decades later, scientists looked inside it with X rays. It was full of tiny, precise gears. At least thirty of them."
-    - scene: footage
-      picture: {search: "Antikythera mechanism reconstruction"}
-      pose: point
-      say: "Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses, and keep track of the Olympic Games."
-    - scene: footage
-      big: "2000 YEARS"
-      pose: shrug
-      hold: 0.5
-      say: "It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard."
-
+  - scene: footage
+    big: '1901'
+    pose: point
+    say: In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure. Bronze statues, glass, coins and jewellery.
+  - scene: footage
+    picture:
+      search: Antikythera mechanism fragment A
+    pose: idle
+    say: Among the statues was a small lump of corroded bronze. Nobody paid it much attention. For years, nobody looked closely.
+  - scene: footage
+    big: GEARS
+    pose: cast
+    say: Decades later, scientists looked inside it with X rays. It was full of tiny, precise gears. At least thirty of them.
+  - scene: footage
+    picture:
+      search: Antikythera mechanism reconstruction
+    pose: point
+    say: Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses, and keep track of the Olympic Games.
+  - scene: footage
+    big: 2000 YEARS
+    pose: shrug
+    hold: 0.5
+    say: It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard.
 - id: wizard-moon-hoax-1835
   format: stickman
   style: whiteboard
@@ -265,38 +166,43 @@
       pose: shrug
     hold: 0.5
     say: It was all made up. And Herschel? He was far away, and only heard about it later. He reportedly laughed at first, then got tired of the questions. Follow for another tale from the wizard.
-
 - id: wizard3d-voynich
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "This 600-year-old book is written in a language nobody on Earth can read 🧙"
-  tags: [history, mystery, voynich manuscript, codes, wizard]
+  title: This 600-year-old book is written in a language nobody on Earth can read 🧙
+  tags:
+  - history
+  - mystery
+  - voynich manuscript
+  - codes
+  - wizard
   shots:
-    - scene: footage
-      picture: {search: "Voynich manuscript page plants"}
-      pose: point
-      say: "There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years."
-    - scene: footage
-      big: "UNREADABLE"
-      pose: idle
-      say: "It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises."
-    - scene: footage
-      big: "1912"
-      pose: cast
-      say: "It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor."
-    - scene: footage
-      big: "1400s"
-      pose: point
-      say: "Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake."
-    - scene: footage
-      picture: {search: "Voynich manuscript text"}
-      pose: shrug
-      hold: 0.5
-      say: "Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard."
-
+  - scene: footage
+    picture:
+      search: Voynich manuscript page plants
+    pose: point
+    say: There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years.
+  - scene: footage
+    big: UNREADABLE
+    pose: idle
+    say: It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises.
+  - scene: footage
+    big: '1912'
+    pose: cast
+    say: It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor.
+  - scene: footage
+    big: 1400s
+    pose: point
+    say: Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake.
+  - scene: footage
+    picture:
+      search: Voynich manuscript text
+    pose: shrug
+    hold: 0.5
+    say: Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard.
 - id: wizard-potemkin-villages
   format: stickman
   style: whiteboard
@@ -410,7 +316,6 @@
       pose: shrug
     hold: 0.5
     say: But most historians think it never happened, at least not like that. The rumour was likely spread by his rivals. The fake villages may themselves be fake. Follow for another tale from the wizard.
-
 - id: wizard-first-photo-person
   format: stickman
   style: whiteboard
@@ -529,38 +434,43 @@
       pose: shrug
     hold: 0.5
     say: Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard.
-
 - id: wizard3d-mansa-musa
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙"
-  tags: [history, africa, mali, mansa musa, wizard]
+  title: In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙
+  tags:
+  - history
+  - africa
+  - mali
+  - mansa musa
+  - wizard
   shots:
-    - scene: footage
-      picture: {search: "Catalan Atlas Mansa Musa"}
-      pose: point
-      say: "In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months."
-    - scene: footage
-      big: "GOLD"
-      pose: cast
-      say: "He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it."
-    - scene: footage
-      big: "CAIRO"
-      pose: idle
-      say: "When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards."
-    - scene: footage
-      picture: {search: "Djinguereber Mosque Timbuktu"}
-      pose: point
-      say: "Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there."
-    - scene: footage
-      big: "RICHEST?"
-      pose: shrug
-      hold: 0.5
-      say: "Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard."
-
+  - scene: footage
+    picture:
+      search: Catalan Atlas Mansa Musa
+    pose: point
+    say: In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months.
+  - scene: footage
+    big: GOLD
+    pose: cast
+    say: He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it.
+  - scene: footage
+    big: CAIRO
+    pose: idle
+    say: When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards.
+  - scene: footage
+    picture:
+      search: Djinguereber Mosque Timbuktu
+    pose: point
+    say: Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there.
+  - scene: footage
+    big: RICHEST?
+    pose: shrug
+    hold: 0.5
+    say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
 - id: wizard-mozart-miserere
   format: stickman
   style: whiteboard
@@ -675,38 +585,44 @@
       pose: shrug
     hold: 0.5
     say: And the twist? The secret wasn't so secret. A few copies already existed. Mozart's became the famous one. Follow for another tale from the wizard.
-
 - id: wizard3d-great-wall-space
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "You've heard you can see the Great Wall of China from space. Astronauts say no 🧙"
-  tags: [history, china, great wall, myths, wizard]
+  title: You've heard you can see the Great Wall of China from space. Astronauts say no 🧙
+  tags:
+  - history
+  - china
+  - great wall
+  - myths
+  - wizard
   shots:
-    - scene: footage
-      picture: {search: "Great Wall of China Mutianyu"}
-      pose: point
-      say: "You've probably heard it. The Great Wall of China is the only human-made thing you can see from space. It's in quizzes, books, and even old school lessons."
-    - scene: footage
-      big: "MYTH"
-      pose: cast
-      say: "It's a myth. And it's older than space travel. People were saying it long before anyone had ever been up there."
-    - scene: footage
-      picture: {search: "Great Wall of China from the air"}
-      pose: idle
-      say: "The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it. From far away, it simply blends in."
-    - scene: footage
-      picture: {search: "Earth from the Moon Apollo"}
-      pose: point
-      say: "From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either, in two thousand and three."
-    - scene: footage
-      big: "CITY LIGHTS"
-      pose: shrug
-      hold: 0.5
-      say: "What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard."
-
+  - scene: footage
+    picture:
+      search: Great Wall of China Mutianyu
+    pose: point
+    say: You've probably heard it. The Great Wall of China is the only human-made thing you can see from space. It's in quizzes, books, and even old school lessons.
+  - scene: footage
+    big: MYTH
+    pose: cast
+    say: It's a myth. And it's older than space travel. People were saying it long before anyone had ever been up there.
+  - scene: footage
+    picture:
+      search: Great Wall of China from the air
+    pose: idle
+    say: The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it. From far away, it simply blends in.
+  - scene: footage
+    picture:
+      search: Earth from the Moon Apollo
+    pose: point
+    say: From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either, in two thousand and three.
+  - scene: footage
+    big: CITY LIGHTS
+    pose: shrug
+    hold: 0.5
+    say: What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard.
 - id: wizard-sandy-island
   format: stickman
   style: whiteboard
@@ -814,7 +730,6 @@
       pose: shrug
     hold: 0.5
     say: Maybe it was a mistake in the old position. Maybe floating rock from a volcano. Either way, the scientists became famous for un-discovering an island. Follow for another tale from the wizard.
-
 - id: wizard-mike-headless-chicken
   format: stickman
   style: whiteboard
@@ -918,183 +833,421 @@
       pose: shrug
     hold: 0.5
     say: And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard.
-
 - id: wizard3d-moai-walked
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙"
-  tags: [history, easter island, moai, rapa nui, wizard]
+  title: Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙
+  tags:
+  - history
+  - easter island
+  - moai
+  - rapa nui
+  - wizard
   shots:
-    - scene: footage
-      picture: {search: "Moai Rano Raraku Easter Island"}
-      pose: point
-      say: "On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry."
-    - scene: footage
-      picture: {search: "Moai Ahu Tongariki"}
-      pose: idle
-      say: "They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles."
-    - scene: footage
-      big: "THEY WALKED"
-      pose: cast
-      say: "So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana."
-    - scene: footage
-      big: "ROCK, ROCK"
-      pose: point
-      say: "In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward."
-    - scene: footage
-      picture: {search: "Moai Easter Island sunset"}
-      pose: shrug
-      hold: 0.5
-      say: "The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard."
-
+  - scene: footage
+    picture:
+      search: Moai Rano Raraku Easter Island
+    pose: point
+    say: On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry.
+  - scene: footage
+    picture:
+      search: Moai Ahu Tongariki
+    pose: idle
+    say: They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles.
+  - scene: footage
+    big: THEY WALKED
+    pose: cast
+    say: So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana.
+  - scene: footage
+    big: ROCK, ROCK
+    pose: point
+    say: In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward.
+  - scene: footage
+    picture:
+      search: Moai Easter Island sunset
+    pose: shrug
+    hold: 0.5
+    say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
 - id: wizard-xray-hand
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "The first X-ray of a person showed his wife's hand. She said: I have seen my death 🧙"
-  tags: [science, history, x-ray, inventions, wizard]
+  title: 'The first X-ray of a person showed his wife''s hand. She said: I have seen my death 🧙'
+  tags:
+  - science
+  - history
+  - x-ray
+  - inventions
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Wilhelm Conrad Röntgen portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: physicist, label: "Wilhelm Röntgen"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {physicist: point}, point: 0.9}
-      say: "In November eighteen ninety five, a German physicist, Wilhelm Röntgen, was testing a glass tube in a dark lab, covered in black card."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "IT GLOWED", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Across the room, a coated screen began to glow. Some invisible ray was passing right through the card."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "X RAYS", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "He didn't know what it was. So he called it X, for unknown. The rays went through paper, wood, even flesh. But not bone."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Röntgen X-ray hand Anna Bertha ring 1895"}, x: 0.5, y: 0.37, w: 0.5, max_h: 0.36, cue: 0.1, label: "Anna Bertha's hand, 1895"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "He photographed his wife Anna Bertha's hand. Her bones, and her wedding ring. She reportedly said: I have seen my death."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NO PATENT", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Wilhelm Conrad Röntgen portrait
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: physicist
+      label: Wilhelm Röntgen
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        physicist: point
+      point: 0.9
+    say: In November eighteen ninety five, a German physicist, Wilhelm Röntgen, was testing a glass tube in a dark lab, covered in black card.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: IT GLOWED
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Across the room, a coated screen began to glow. Some invisible ray was passing right through the card.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: X RAYS
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: He didn't know what it was. So he called it X, for unknown. The rays went through paper, wood, even flesh. But not bone.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Röntgen X-ray hand Anna Bertha ring 1895
+      x: 0.5
+      y: 0.37
+      w: 0.5
+      max_h: 0.36
+      cue: 0.1
+      label: Anna Bertha's hand, 1895
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: 'He photographed his wife Anna Bertha''s hand. Her bones, and her wedding ring. She reportedly said: I have seen my death.'
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NO PATENT
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard.
 - id: wizard3d-roanoke
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "In 1590 a man came home to his colony. Everyone was gone. One word was carved on a post 🧙"
-  tags: [history, roanoke, lost colony, mystery, wizard]
+  title: In 1590 a man came home to his colony. Everyone was gone. One word was carved on a post 🧙
+  tags:
+  - history
+  - roanoke
+  - lost colony
+  - mystery
+  - wizard
   shots:
-    - scene: footage
-      picture: {search: "John White Roanoke map"}
-      pose: point
-      say: "In fifteen eighty seven, more than a hundred English settlers made a new home on Roanoke Island, in America."
-    - scene: footage
-      picture: {search: "Virginia Dare baptism"}
-      pose: idle
-      say: "Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter, Virginia Dare, the first English child born in America."
-    - scene: footage
-      big: "3 YEARS"
-      pose: cast
-      say: "A war with Spain kept him away for three years. When he finally got back, the whole colony was gone."
-    - scene: footage
-      big: "CROATOAN"
-      pose: point
-      say: "No bodies. No signs of a fight. Just one word carved into a wooden post. Croatoan. The name of a nearby island."
-    - scene: footage
-      picture: {search: "Croatoan carved tree Roanoke"}
-      pose: shrug
-      hold: 0.5
-      say: "A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard."
-
+  - scene: footage
+    picture:
+      search: John White Roanoke map
+    pose: point
+    say: In fifteen eighty seven, more than a hundred English settlers made a new home on Roanoke Island, in America.
+  - scene: footage
+    picture:
+      search: Virginia Dare baptism
+    pose: idle
+    say: Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter, Virginia Dare, the first English child born in America.
+  - scene: footage
+    big: 3 YEARS
+    pose: cast
+    say: A war with Spain kept him away for three years. When he finally got back, the whole colony was gone.
+  - scene: footage
+    big: CROATOAN
+    pose: point
+    say: No bodies. No signs of a fight. Just one word carved into a wooden post. Croatoan. The name of a nearby island.
+  - scene: footage
+    picture:
+      search: Croatoan carved tree Roanoke
+    pose: shrug
+    hold: 0.5
+    say: A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard.
 - id: wizard-cottingley-fairies
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Two girls photographed fairies. Sherlock Holmes's creator believed them. 66 years later... 🧙"
-  tags: [history, legends, hoax, fairies, wizard]
+  title: Two girls photographed fairies. Sherlock Holmes's creator believed them. 66 years later... 🧙
+  tags:
+  - history
+  - legends
+  - hoax
+  - fairies
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "COTTINGLEY, 1917", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In nineteen seventeen, in the English village of Cottingley, two cousins, Elsie and Frances, said they played with fairies by the stream."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FAIRIES?", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Nobody believed them. So they borrowed a camera. The photos showed Frances with tiny dancing fairies, and Elsie with a little winged gnome."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Arthur Conan Doyle portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Arthur Conan Doyle"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Then a famous writer saw them. Arthur Conan Doyle, the creator of Sherlock Holmes. In nineteen twenty, he told the world they were proof that fairies were real."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "PAPER + HATPINS", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "In nineteen eighty three, as old women, the cousins confessed. The fairies were paper cut-outs from a book, held up with hatpins."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE FIFTH PHOTO", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: COTTINGLEY, 1917
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen seventeen, in the English village of Cottingley, two cousins, Elsie and Frances, said they played with fairies by the stream.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FAIRIES?
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Nobody believed them. So they borrowed a camera. The photos showed Frances with tiny dancing fairies, and Elsie with a little winged gnome.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Arthur Conan Doyle portrait
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: 0.1
+      label: Arthur Conan Doyle
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Then a famous writer saw them. Arthur Conan Doyle, the creator of Sherlock Holmes. In nineteen twenty, he told the world they were proof that fairies were real.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: PAPER + HATPINS
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: In nineteen eighty three, as old women, the cousins confessed. The fairies were paper cut-outs from a book, held up with hatpins.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE FIFTH PHOTO
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard.
 - id: wizard-violet-jessop
   format: stickman
   style: whiteboard
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "She was on the Titanic when it sank. And on its two sister ships when they hit trouble 🧙"
-  tags: [history, titanic, ships, survivors, wizard]
+  title: She was on the Titanic when it sank. And on its two sister ships when they hit trouble 🧙
+  tags:
+  - history
+  - titanic
+  - ships
+  - survivors
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Violet Jessop"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: violet, label: "Violet Jessop"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {violet: point}, point: 0.9}
-      say: "The White Star Line built three giant sister ships. A stewardess, Violet Jessop, was aboard all three when disaster struck."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "RMS Olympic HMS Hawke collision 1911"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Olympic after the crash, 1911"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In nineteen eleven, she was on the Olympic when it crashed into a warship. Nobody died."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "TITANIC, 1912", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "In nineteen twelve, she was on the Titanic. As it sank, she was sent to a lifeboat, and someone handed her a baby."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "HMHS Britannic hospital ship"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Britannic, 1916"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In nineteen sixteen, working for the Red Cross, she was on the Britannic when it hit a mine. She jumped, was pulled under, and hit her head. She survived again."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE BABY?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Violet Jessop
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: violet
+      label: Violet Jessop
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        violet: point
+      point: 0.9
+    say: The White Star Line built three giant sister ships. A stewardess, Violet Jessop, was aboard all three when disaster struck.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: RMS Olympic HMS Hawke collision 1911
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: 0.1
+      label: Olympic after the crash, 1911
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen eleven, she was on the Olympic when it crashed into a warship. Nobody died.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TITANIC, 1912
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: In nineteen twelve, she was on the Titanic. As it sank, she was sent to a lifeboat, and someone handed her a baby.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: HMHS Britannic hospital ship
+      x: 0.5
+      y: 0.37
+      w: 0.82
+      max_h: 0.36
+      cue: 0.1
+      label: Britannic, 1916
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen sixteen, working for the Red Cross, she was on the Britannic when it hit a mine. She jumped, was pulled under, and hit her head. She survived again.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE BABY?
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
