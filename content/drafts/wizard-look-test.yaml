@@ -1,0 +1,40 @@
+# Test of the new look (owner, Dec 20): circus tent + medieval music. Never posted.
+- id: wizard-look-test-tent
+  backdrop: tent
+  music: true
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The first X-ray of a person showed his wife's hand. She said: I have seen my death 🧙"
+  tags: [science, history, x-ray, inventions, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Wilhelm Conrad Röntgen portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: physicist, label: "Wilhelm Röntgen"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {physicist: point}, point: 0.9}
+      say: "In November eighteen ninety five, a German physicist, Wilhelm Röntgen, was testing a glass tube in a dark lab, covered in black card."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "IT GLOWED", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Across the room, a coated screen began to glow. Some invisible ray was passing right through the card."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "X RAYS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He didn't know what it was. So he called it X, for unknown. The rays went through paper, wood, even flesh. But not bone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Röntgen X-ray hand Anna Bertha ring 1895"}, x: 0.5, y: 0.37, w: 0.5, max_h: 0.36, cue: 0.1, label: "Anna Bertha's hand, 1895"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He photographed his wife Anna Bertha's hand. Her bones, and her wedding ring. She reportedly said: I have seen my death."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO PATENT", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard."

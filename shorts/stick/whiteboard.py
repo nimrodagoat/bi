@@ -184,7 +184,7 @@ def _star(ctx, x, y, r, col):
     ctx.fill()
 
 
-def _picture(ctx, spec, t, shot, k):
+def _picture(ctx, spec, t, shot, k, tent=False):
     """A real picture popping in with a white border and a soft shadow, drifting
     slowly in (Ken Burns)."""
     at = shot.cue(spec.get("cue"), 0.0)
@@ -241,8 +241,208 @@ def _picture(ctx, spec, t, shot, k):
         draw_surface(ctx, text("PICTURE", "title", 60, "#8a8270"), 0, 0, alpha=a)
     ctx.restore()
     if spec.get("label") and a > 0.5:
-        draw_surface(ctx, text(str(spec["label"]).upper(), "comic", 40, "#1d4fa0"), cx, cy + bh / 2 * sc + 50,
+        draw_surface(ctx, ink(str(spec["label"]).upper(), 40, tent), cx, cy + bh / 2 * sc + 50,
                      alpha=clamp((a - 0.5) * 2))
+
+
+
+# ------------------------------------------------------------ the circus tent
+# Owner, Dec 20: "a medieval circus tent, a colourful one, with some details" behind
+# the wizard instead of the white page. `backdrop: tent` (or stickman.wizard_look.backdrop).
+_TENT: dict = {}
+CRIMSON, CREAM, ROYAL, GOLD = "#b3262d", "#f2dfb4", "#23407a", "#e8b53a"
+GROUND = 0.80  # where the tent cloth meets the floor (share of the height)
+
+
+def _tent_static() -> cairo.ImageSurface:
+    """Everything that doesn't move, drawn once."""
+    if "bg" in _TENT:
+        return _TENT["bg"]
+    surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, W, H)
+    c = cairo.Context(surf)
+    floor = GROUND * H
+    # striped cloth fanning down from the tent's peak, high above the frame
+    ax, ay = W / 2, -1100.0
+    n = 16
+    xs = [-700 + (W + 1400) * k / n for k in range(n + 1)]
+    for k in range(n):
+        c.move_to(ax, ay)
+        c.line_to(xs[k], floor + 40)
+        c.line_to(xs[k + 1], floor + 40)
+        c.close_path()
+        set_color(c, CRIMSON if k % 2 == 0 else CREAM)
+        c.fill()
+    for k in range(1, n):  # seams
+        c.move_to(ax, ay)
+        c.line_to(xs[k], floor + 40)
+        c.set_source_rgba(0.25, 0.08, 0.05, 0.18)
+        c.set_line_width(3)
+        c.stroke()
+    # soft folds: the cloth bellies out between the ropes
+    for k in range(n):
+        mx = (xs[k] + xs[k + 1]) / 2
+        g = cairo.LinearGradient(xs[k] * 0.55 + W * 0.225, 0, mx * 0.55 + W * 0.225, 0)
+        g.add_color_stop_rgba(0, 0, 0, 0, 0.10)
+        g.add_color_stop_rgba(1, 0, 0, 0, 0.0)
+        c.move_to(ax, ay)
+        c.line_to(xs[k], floor + 40)
+        c.line_to(mx, floor + 40)
+        c.close_path()
+        c.set_source(g)
+        c.fill()
+    # shade under the roof and at the sides
+    g = cairo.LinearGradient(0, 0, 0, H * 0.45)
+    g.add_color_stop_rgba(0, 0.18, 0.04, 0.04, 0.45)
+    g.add_color_stop_rgba(1, 0.18, 0.04, 0.04, 0.0)
+    c.rectangle(0, 0, W, H)
+    c.set_source(g)
+    c.fill()
+    # the floor behind the ring: dark boards
+    c.rectangle(0, floor, W, H - floor)
+    set_color(c, "#5a3520")
+    c.fill()
+    for k in range(9):
+        y = floor + 18 + k * 34
+        c.move_to(0, y)
+        c.line_to(W, y)
+        c.set_source_rgba(0, 0, 0, 0.18)
+        c.set_line_width(2)
+        c.stroke()
+    # the circus ring: sawdust inside a red-and-gold kerb
+    cx, cy, rx, ry = W / 2, H * 0.985, W * 0.78, H * 0.15
+    c.save()
+    c.translate(cx, cy)
+    c.scale(rx, ry)
+    c.arc(0, 0, 1.0, 0, 2 * math.pi)
+    c.restore()
+    set_color(c, "#e6c27c")
+    c.fill()
+    for k in range(18):  # kerb segments, alternating red and gold
+        a0, a1 = math.pi + k * math.pi / 18, math.pi + (k + 1) * math.pi / 18
+        c.save()
+        c.translate(cx, cy)
+        c.scale(rx, ry)
+        c.arc(0, 0, 1.0, a0, a1)
+        c.restore()
+        c.set_line_width(30)
+        set_color(c, CRIMSON if k % 2 == 0 else GOLD)
+        c.stroke()
+    # the scalloped valance along the top
+    c.rectangle(0, 0, W, 78)
+    set_color(c, ROYAL)
+    c.fill()
+    r = 45
+    for k in range(-1, W // (2 * r) + 2):
+        x = k * 2 * r + r
+        c.arc(x, 78, r, 0, math.pi)
+        c.close_path()
+        set_color(c, ROYAL)
+        c.fill_preserve()
+        set_color(c, GOLD)
+        c.set_line_width(6)
+        c.stroke()
+        _star(c, x, 78 + r * 0.45, 11, GOLD)
+    c.move_to(0, 78)
+    c.line_to(W, 78)
+    set_color(c, GOLD)
+    c.set_line_width(8)
+    c.stroke()
+    # two wooden tent poles with rope bindings
+    for px in (58, W - 58):
+        g = cairo.LinearGradient(px - 22, 0, px + 22, 0)
+        g.add_color_stop_rgb(0, 0.36, 0.2, 0.1)
+        g.add_color_stop_rgb(0.5, 0.6, 0.38, 0.2)
+        g.add_color_stop_rgb(1, 0.3, 0.17, 0.08)
+        c.rectangle(px - 22, 70, 44, floor + 60 - 70)
+        c.set_source(g)
+        c.fill()
+        for y in (H * 0.3, H * 0.62):
+            for j in range(4):
+                c.move_to(px - 24, y + j * 11)
+                c.line_to(px + 24, y + j * 11 + 6)
+                set_color(c, "#d9c08a")
+                c.set_line_width(6)
+                c.stroke()
+    # gentle vignette
+    g = cairo.RadialGradient(W / 2, H * 0.45, H * 0.3, W / 2, H * 0.45, H * 0.75)
+    g.add_color_stop_rgba(0, 0, 0, 0, 0)
+    g.add_color_stop_rgba(1, 0, 0, 0, 0.35)
+    c.rectangle(0, 0, W, H)
+    c.set_source(g)
+    c.fill()
+    _TENT["bg"] = surf
+    return surf
+
+
+def _tent(ctx, now: float) -> None:
+    ctx.set_source_surface(_tent_static(), 0, 0)
+    ctx.paint()
+    # bunting strung between the poles, swaying a little
+    x0, x1, y0, sag = 58, W - 58, H * 0.615, 70
+    cols = (ROYAL, GOLD, CRIMSON, "#2e7d4f", CREAM)
+    ctx.move_to(x0, y0)
+    ctx.curve_to(x0 + (x1 - x0) * 0.3, y0 + sag * 1.3, x0 + (x1 - x0) * 0.7, y0 + sag * 1.3, x1, y0)
+    set_color(ctx, "#6b4a2a")
+    ctx.set_line_width(4)
+    ctx.stroke()
+    flags = 13
+    for k in range(flags):
+        u = (k + 0.5) / flags
+        x = x0 + (x1 - x0) * u
+        y = y0 + sag * 4 * u * (1 - u) * 0.98
+        sway = 0.12 * math.sin(now * 1.6 + k * 0.9)
+        ctx.save()
+        ctx.translate(x, y)
+        ctx.rotate(sway)
+        ctx.move_to(-26, 0)
+        ctx.line_to(26, 0)
+        ctx.line_to(0, 62)
+        ctx.close_path()
+        set_color(ctx, cols[k % len(cols)])
+        ctx.fill_preserve()
+        ctx.set_source_rgba(0, 0, 0, 0.25)
+        ctx.set_line_width(2)
+        ctx.stroke()
+        ctx.restore()
+    # lanterns on the poles, flickering
+    for k, px in enumerate((58, W - 58)):
+        ly = H * 0.40
+        fl = 0.85 + 0.15 * math.sin(now * 9 + k * 2) * math.sin(now * 5.3 + k)
+        glow(ctx, px + 46 * (1 if k == 0 else -1), ly + 40, 170, "#ffc35a", 0.45 * fl)
+        lx = px + 46 * (1 if k == 0 else -1)
+        ctx.move_to(px, ly - 30)
+        ctx.line_to(lx, ly - 30)
+        ctx.line_to(lx, ly)
+        set_color(ctx, "#2a1a10")
+        ctx.set_line_width(5)
+        ctx.stroke()
+        rounded_rect(ctx, lx - 24, ly, 48, 70, 10)
+        set_color(ctx, "#ffd27a", 0.9 * fl)
+        ctx.fill_preserve()
+        set_color(ctx, "#2a1a10")
+        ctx.set_line_width(5)
+        ctx.stroke()
+        ctx.move_to(lx - 28, ly)
+        ctx.line_to(lx, ly - 18)
+        ctx.line_to(lx + 28, ly)
+        ctx.close_path()
+        set_color(ctx, "#2a1a10")
+        ctx.fill()
+    # golden dust drifting up through the light
+    for k in range(26):
+        sx = (k * 337.1) % W
+        sy = H - ((now * (14 + k % 5 * 5) + k * 211.7) % (H * 1.1))
+        a = 0.35 + 0.35 * math.sin(now * 2 + k)
+        ctx.arc(sx + 18 * math.sin(now * 0.7 + k), sy, 2.5, 0, 2 * math.pi)
+        ctx.set_source_rgba(1, 0.86, 0.5, a * 0.8)
+        ctx.fill()
+
+
+def ink(s: str, size: int, tent: bool, color: str = "#1d4fa0"):
+    """Blue hand lettering; on the tent it gets a white outline so it reads on the stripes."""
+    if tent:
+        return text(s, "comic", size, color, stroke=max(6, size // 9), stroke_color="#fffaf0", shadow=5)
+    return text(s, "comic", size, color)
 
 
 @scene("whiteboard")
@@ -252,16 +452,20 @@ def whiteboard(cv, shot, t):
     `big: {text, cue, y, color}`: a big hand-lettered word (e.g. a year)."""
     ctx = cv.ctx
     o = shot.spec
-    ctx.rectangle(-400, -400, W + 800, H + 800)
-    set_color(ctx, "#fbfbf8")
-    ctx.fill()
+    tent = cv.item.get("backdrop") == "tent"
+    if tent:
+        _tent(ctx, shot.start + t)
+    else:
+        ctx.rectangle(-400, -400, W + 800, H + 800)
+        set_color(ctx, "#fbfbf8")
+        ctx.fill()
     for k, p in enumerate(o.get("pictures") or []):
-        _picture(ctx, p, t, shot, k)
+        _picture(ctx, p, t, shot, k, tent)
     big = o.get("big")
     if big and t >= shot.cue(big.get("cue"), 0.0):
         a = clamp((t - shot.cue(big.get("cue"), 0.0)) / 0.3)
-        draw_surface(ctx, text(str(big.get("text", "")).upper(), "comic", int(big.get("size", 150)),
-                               big.get("color", "#1d4fa0")), W / 2, float(big.get("y", 0.35)) * H,
+        draw_surface(ctx, ink(str(big.get("text", "")).upper(), int(big.get("size", 150)), tent,
+                              big.get("color", "#1d4fa0")), W / 2, float(big.get("y", 0.35)) * H,
                      back_out(a) * 0.2 + 0.8, a)
     wz = o.get("wizard", {})
     if wz.get("hide"):

@@ -421,6 +421,32 @@ def add_effects(shots: list[Shot], mix: sound.Mixer, total: float) -> None:
                 mix.add(s + shot.cue(e.get("at")), fn(), float(e.get("gain", 0.6)))
 
 
+def _add_music(item: dict, look: dict, mix, total: float) -> None:
+    """Medieval music under a wizard tale (Kevin MacLeod, CC BY: the credit goes in the
+    description). Looped to the length of the video, faded in and out."""
+    import subprocess
+    from .. import music
+    found = music.pick(item.get("id", ""), look.get("tracks") or [])
+    if not found:
+        print("  music: none available, voice only")
+        return
+    path, credit = found
+    raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-ac", "1", "-ar", str(sound.SR),
+                          "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    x = np.frombuffer(raw, dtype="<f4").astype(np.float32)
+    n = int(total * sound.SR)
+    if len(x) == 0:
+        return
+    x = np.tile(x, n // len(x) + 1)[:n]
+    fi, fo = int(0.6 * sound.SR), int(2.0 * sound.SR)
+    x[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)
+    x[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)
+    x = x / max(float(np.abs(x).max()), 1e-6)
+    mix.add(0, x, float(look.get("music_volume", 0.10)))
+    item["music_credit"] = credit
+    print(f"  music: {path.stem}")
+
+
 def render(item: dict, out_path: Path, work: Path, cfg: dict) -> Path:
     work.mkdir(parents=True, exist_ok=True)
     out_path.parent.mkdir(parents=True, exist_ok=True)
@@ -441,6 +467,11 @@ def render(item: dict, out_path: Path, work: Path, cfg: dict) -> Path:
             else:
                 os.environ["SHORTS_VOICES"] = old_env
     add_effects(shots, mix, total)
+    if item.get("style") == "whiteboard":
+        look = cfg.get("stickman", {}).get("wizard_look", {}) or {}
+        item.setdefault("backdrop", look.get("backdrop", "page"))
+        if item.get("music", look.get("music", False)):
+            _add_music(item, look, mix, total)
     from . import images
     for spec in images.specs_in(item):  # real pictures (fact videos), fetched once and cached
         images.ensure(spec)

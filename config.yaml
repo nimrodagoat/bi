@@ -268,6 +268,24 @@ stickman:
       kokoro_voice: bm_george
       kokoro_speed: 0.92
   drone_volume: 0.09
+  # The look of the 2D wizard tales. Owner, Dec 20: a colourful medieval circus tent
+  # behind the wizard and medieval music (testing first; a tale can also set
+  # `backdrop:` and `music:` itself). backdrop: page (white page) or tent.
+  wizard_look:
+    backdrop: page
+    music: false
+    music_volume: 0.10    # how loud the music is under the wizard (0-1)
+    # Kevin MacLeod (incompetech.com), CC BY 4.0: free for monetized videos when
+    # credited; the credit goes in the description automatically.
+    tracks:
+      - Teller of the Tales
+      - Minstrel Guild
+      - Pippin the Hunchback
+      - Village Consort
+      - Achaidh Cheide
+      - Master of the Feast
+      - Thatched Villagers
+      - Suonatore di Liuto
   upload:
     hashtags: [stickman, animation, stickmananimation, horror, survival, story, scary]
     title_hashtags: [stickman, shorts]

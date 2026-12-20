@@ -66,12 +66,14 @@ def caption_plan(shots, max_words: int = 3):
     return plan
 
 
-def draw_caption_top(ctx, chunk, age: float, alpha: float = 1.0):
-    """Fact-wizard captions: blue hand lettering along the top of the white page."""
+def draw_caption_top(ctx, chunk, age: float, alpha: float = 1.0, tent: bool = False):
+    """Fact-wizard captions: blue hand lettering along the top of the white page
+    (with a white outline on the circus tent)."""
     words = " ".join(_clean(w.text) for w in chunk if _clean(w.text))
     if not words:
         return
-    s = text(words, "comic", 78, "#1d4fa0")
+    from .whiteboard import ink
+    s = ink(words, 78, tent)
     sc = min(1.0, W * 0.88 / max(s.get_width(), 1)) * (back_out(age / 0.16, 2.0) * 0.12 + 0.88 if age < 0.16 else 1.0)
     draw_surface(ctx, s, W / 2, 250, sc, alpha * gfx.clamp(age / 0.06))
 
@@ -326,7 +328,7 @@ def paint(cv, shot, t: float, now: float) -> None:
         if start <= now < end:
             fade = gfx.clamp((end - now) / 0.12)
             if style == "whiteboard":
-                draw_caption_top(ctx, chunk, now - start, fade)
+                draw_caption_top(ctx, chunk, now - start, fade, cv.item.get("backdrop") == "tent")
             else:
                 draw_caption(ctx, chunk, hl, now - start, fade, y0=1500 if style == "wizard3d" else CAPTION_Y)
             break
