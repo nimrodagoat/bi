@@ -1,0 +1,34 @@
+name: Site check
+
+# One-off look at a public website from GitHub (this sandbox can't reach it):
+# prints page titles, links and lines that mention an API, terms or given words.
+on:
+  workflow_dispatch:
+    inputs:
+      urls:
+        description: "Space-separated URLs"
+        type: string
+        required: true
+      words:
+        description: "Words to look for (regex)"
+        type: string
+        default: "api|terms|commercial|automat|desmond|santa|callum|elevenlabs|azure|voice"
+
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Fetch and grep
+        env:
+          URLS: ${{ inputs.urls }}
+          WORDS: ${{ inputs.words }}
+        run: |
+          for u in $URLS; do
+            echo "=================== $u"
+            curl -sL -A "Mozilla/5.0 (site-check)" --max-time 30 "$u" -o page.html -w "HTTP %{http_code}, %{size_download} bytes\n" || true
+            grep -oiE "<title>[^<]*" page.html | head -2
+            sed -e 's/<[^>]*>/\n/g' page.html | sed 's/^[ \t]*//' | grep -v '^$' | grep -iE "$WORDS" | awk 'length < 400' | sort -u | head -80
+            echo "--- links"
+            grep -oE 'href="[^"]+"' page.html | sort -u | grep -iE "api|term|doc|developer|pricing|faq|legal" | head -30
+          done
