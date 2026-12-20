@@ -22,6 +22,24 @@ SAMPLES = {
     "7-lewis-hall": {"engines": ["kokoro"], "kokoro_voice": "bm_lewis", "kokoro_speed": 0.88, "effect": "deep_hall"},
 }
 
+# Round 2 (owner didn't like round 1): ten Microsoft voices also found on Speechma, no echo.
+def _edge(v):
+    return {"engines": ["edge"], "edge_voice": v, "edge_rate": "-6%"}
+
+
+SAMPLES = {
+    "01-christopher": _edge("en-US-ChristopherNeural"),
+    "02-guy": _edge("en-US-GuyNeural"),
+    "03-roger": _edge("en-US-RogerNeural"),
+    "04-steffan": _edge("en-US-SteffanNeural"),
+    "05-brian": _edge("en-US-BrianMultilingualNeural"),
+    "06-andrew": _edge("en-US-AndrewMultilingualNeural"),
+    "07-william-australia": _edge("en-AU-WilliamMultilingualNeural"),
+    "08-florian-german-accent": _edge("de-DE-FlorianMultilingualNeural"),
+    "09-remy-french-accent": _edge("fr-FR-RemyMultilingualNeural"),
+    "10-connor-irish": _edge("en-IE-ConnorNeural"),
+}
+
 out = Path(sys.argv[1] if len(sys.argv) > 1 else "output/voice-samples")
 work = Path("output/work/voice-samples")
 out.mkdir(parents=True, exist_ok=True)
