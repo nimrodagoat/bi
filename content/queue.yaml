@@ -788,6 +788,120 @@
       pose: shrug
     hold: 0.5
     say: And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard.
+- id: wizard-xray-hand
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "The first X-ray of a person showed his wife's hand. She said: I have seen my death 🧙"
+  tags: [science, history, x-ray, inventions, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Wilhelm Conrad Röntgen portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: physicist, label: "Wilhelm Röntgen"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {physicist: point}, point: 0.9}
+      say: "In November eighteen ninety five, a German physicist, Wilhelm Röntgen, was testing a glass tube in a dark lab, covered in black card."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "IT GLOWED", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Across the room, a coated screen began to glow. Some invisible ray was passing right through the card."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "X RAYS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He didn't know what it was. So he called it X, for unknown. The rays went through paper, wood, even flesh. But not bone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Röntgen X-ray hand Anna Bertha ring 1895"}, x: 0.5, y: 0.37, w: 0.5, max_h: 0.36, cue: 0.1, label: "Anna Bertha's hand, 1895"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He photographed his wife Anna Bertha's hand. Her bones, and her wedding ring. She reportedly said: I have seen my death."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO PATENT", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard."
+
+- id: wizard-cottingley-fairies
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Two girls photographed fairies. Sherlock Holmes's creator believed them. 66 years later... 🧙"
+  tags: [history, legends, hoax, fairies, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "COTTINGLEY, 1917", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen seventeen, in the English village of Cottingley, two cousins, Elsie and Frances, said they played with fairies by the stream."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FAIRIES?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Nobody believed them. So they borrowed a camera. The photos showed Frances with tiny dancing fairies, and Elsie with a little winged gnome."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Arthur Conan Doyle portrait"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: 0.1, label: "Arthur Conan Doyle"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Then a famous writer saw them. Arthur Conan Doyle, the creator of Sherlock Holmes. In nineteen twenty, he told the world they were proof that fairies were real."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PAPER + HATPINS", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In nineteen eighty three, as old women, the cousins confessed. The fairies were paper cut-outs from a book, held up with hatpins."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE FIFTH PHOTO", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard."
+
+- id: wizard-violet-jessop
+  format: stickman
+  style: whiteboard
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "She was on the Titanic when it sank. And on its two sister ships when they hit trouble 🧙"
+  tags: [history, titanic, ships, survivors, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Violet Jessop"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: violet, label: "Violet Jessop"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {violet: point}, point: 0.9}
+      say: "The White Star Line built three giant sister ships. A stewardess, Violet Jessop, was aboard all three when disaster struck."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "RMS Olympic HMS Hawke collision 1911"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Olympic after the crash, 1911"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen eleven, she was on the Olympic when it crashed into a warship. Nobody died."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TITANIC, 1912", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In nineteen twelve, she was on the Titanic. As it sank, she was sent to a lifeboat, and someone handed her a baby."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "HMHS Britannic hospital ship"}, x: 0.5, y: 0.37, w: 0.82, max_h: 0.36, cue: 0.1, label: "Britannic, 1916"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen sixteen, working for the Red Cross, she was on the Britannic when it hit a mine. She jumped, was pulled under, and hit her head. She survived again."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE BABY?", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
