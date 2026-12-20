@@ -261,6 +261,12 @@ stickman:
       edge_rate: "-3%"
       kokoro_voice: am_michael
       kokoro_speed: 1.0
+    wizard_designed:  # owner's designed wizard voice (Speechma Voice Design), copied by Chatterbox; testing Dec 20
+      engines: [chatterbox]
+      chatterbox_ref: assets/voices/wizard-designed.mp3
+      chatterbox_model: standard
+      chatterbox_exaggeration: 0.5
+      chatterbox_cfg: 0.5
     wizard:  # the fact wizard: an older, deeper British voice, a little slower
       engines: [edge, kokoro]
       edge_voice: en-GB-RyanNeural

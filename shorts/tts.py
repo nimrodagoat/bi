@@ -56,7 +56,8 @@ def synthesize(
         engines = os.environ["SHORTS_VOICES"].split(",")
     for engine in engines:
         try:
-            fn = {"edge": _edge, "kokoro": _kokoro, "piper": _piper, "espeak": _espeak}[engine]
+            fn = {"edge": _edge, "kokoro": _kokoro, "piper": _piper, "espeak": _espeak,
+                  "chatterbox": _chatterbox}[engine]
         except KeyError:
             errors.append(f"{engine}: unknown engine")
             continue
@@ -179,6 +180,41 @@ def _kokoro(text: str, work_dir: Path, vcfg: dict) -> tuple[Path, list[Word]]:
         f.setframerate(rate)
         f.writeframes(pcm)
     return out, estimate_word_times(text, len(samples) / rate)
+
+
+ROOT = Path(__file__).resolve().parent.parent
+_chatterbox_proc: dict = {}
+
+
+def _chatterbox(text: str, work_dir: Path, vcfg: dict) -> tuple[Path, list[Word]]:
+    """Chatterbox (open source, MIT): reads in the voice of a reference recording
+    (`chatterbox_ref`, e.g. the owner's designed wizard voice). Runs as a separate
+    worker in its own Python environment (tools/chatterbox_worker.py)."""
+    import json
+    kind = vcfg.get("chatterbox_model", "standard")
+    proc = _chatterbox_proc.get(kind)
+    if proc is None or proc.poll() is not None:
+        py = Path(os.environ.get("CHATTERBOX_PYTHON", ROOT / ".venv-chatterbox" / "bin" / "python"))
+        if not py.exists():
+            raise RuntimeError(f"chatterbox isn't installed ({py} missing)")
+        proc = subprocess.Popen([str(py), str(ROOT / "tools" / "chatterbox_worker.py"), kind],
+                                stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True)
+        hello = proc.stdout.readline()
+        if not hello:
+            raise RuntimeError("chatterbox worker didn't start")
+        _chatterbox_proc[kind] = proc
+    out = work_dir / f"{vcfg['_name']}.wav"
+    req = {"text": text, "out": str(out.resolve()),
+           "ref": str((ROOT / vcfg.get("chatterbox_ref", "assets/voices/wizard-designed.mp3")).resolve()),
+           "exaggeration": vcfg.get("chatterbox_exaggeration", 0.5), "cfg": vcfg.get("chatterbox_cfg", 0.5),
+           "temperature": vcfg.get("chatterbox_temperature", 0.8), "seed": vcfg.get("chatterbox_seed", 1)}
+    proc.stdin.write(json.dumps(req) + "\n")
+    proc.stdin.flush()
+    answer = json.loads(proc.stdout.readline() or '{"ok": false, "error": "worker stopped"}')
+    if not answer.get("ok"):
+        raise RuntimeError(answer.get("error"))
+    print(f"    chatterbox: {answer['dur']:.1f} s of speech in {answer['secs']:.0f} s", file=sys.stderr)
+    return out, estimate_word_times(text, answer["dur"])
 
 
 def _piper(text: str, work_dir: Path, vcfg: dict) -> tuple[Path, list[Word]]:

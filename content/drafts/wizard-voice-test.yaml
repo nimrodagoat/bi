@@ -1,0 +1,40 @@
+# Test of the owner's designed wizard voice (Chatterbox). Never posted.
+- id: wizard-voice-test-eiffel
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard_designed
+  music: true
+  series: WIZARD'S TALES
+  day: 1
+  title: "A con man sold the Eiffel Tower for scrap. Then he came back to sell it again 🧙"
+  tags: [history, con artists, scams, paris, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Eiffel Tower Paris 1900 view"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: tower, label: "The Eiffel Tower"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {tower: point}, point: 0.9}
+      say: "In nineteen twenty five, a man sold the Eiffel Tower. He didn't own it. Nobody could."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Victor Lustig mugshot"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Victor Lustig"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "His name was Victor Lustig. Posing as a government official, he told scrap dealers, in secret, that the tower was too costly to repair and would be sold for scrap."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SOLD!", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "One dealer paid. Even a bribe on top. Lustig fled with the cash. The dealer was too embarrassed to tell the police."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AGAIN?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "So, the story goes, Lustig came back and tried it again. This time, the buyer went to the police. He escaped."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AL CAPONE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Later he even conned Al Capone. Would you have bought the tower? Follow for another tale from the wizard."

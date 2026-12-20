@@ -41,15 +41,23 @@ SAMPLES = {
 }
 
 # Round 3: the owner asked for "Desmond", "Santa" and "Callum": sample them if Microsoft has them.
-import asyncio  # noqa: E402
+# (round 3 found none of them at Microsoft)
 
-import edge_tts  # noqa: E402
+# Round 4: the owner's designed wizard voice (assets/voices/wizard-designed.mp3), copied by Chatterbox.
+TEXT = ("In nineteen twenty five, a man sold the Eiffel Tower. He didn't own it. Nobody could. "
+        "Would you have bought the tower? Follow for another tale from the wizard.")
 
-WANTED = ("desmond", "santa", "callum")
-found = [v["ShortName"] for v in asyncio.run(edge_tts.list_voices())
-         if any(w in v["ShortName"].lower() or w in v.get("FriendlyName", "").lower() for w in WANTED)]
-print(f"Microsoft voices matching {WANTED}: {found or 'none'}")
-SAMPLES = {v.split("-")[-1].lower(): _edge(v) for v in found}
+
+def _cb(model="standard", exa=0.5, cfg=0.5):
+    return {"engines": ["chatterbox"], "chatterbox_model": model, "chatterbox_exaggeration": exa, "chatterbox_cfg": cfg}
+
+
+SAMPLES = {
+    "1-wizard-normal": _cb(),
+    "2-wizard-dramatic": _cb(exa=0.7, cfg=0.3),
+    "3-wizard-calm": _cb(exa=0.35, cfg=0.5),
+    "4-wizard-turbo": _cb("turbo"),
+}
 
 out = Path(sys.argv[1] if len(sys.argv) > 1 else "output/voice-samples")
 work = Path("output/work/voice-samples")
