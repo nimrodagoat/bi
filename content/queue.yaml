@@ -15,6 +15,45 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
+- id: wizard-con-eiffel-tower
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A con man sold the Eiffel Tower for scrap. Then he came back to sell it again 🧙"
+  tags: [history, con artists, scams, paris, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Eiffel Tower Paris 1900 view"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: tower, label: "The Eiffel Tower"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {tower: point}, point: 0.9}
+      say: "In nineteen twenty five, a man sold the Eiffel Tower. He didn't own it. Nobody could."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Victor Lustig mugshot"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Victor Lustig"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "His name was Victor Lustig. Posing as a government official, he told scrap dealers, in secret, that the tower was too costly to repair and would be sold for scrap."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SOLD!", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "One dealer paid. Even a bribe on top. Lustig fled with the cash. The dealer was too embarrassed to tell the police."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AGAIN?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "So, the story goes, Lustig came back and tried it again. This time, the buyer went to the police. He escaped."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AL CAPONE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Later he even conned Al Capone. Would you have bought the tower? Follow for another tale from the wizard."
+
 - id: wizard3d-antikythera
   format: stickman
   style: wizard3d
@@ -52,9 +91,317 @@
     pose: shrug
     hold: 0.5
     say: It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard.
+
+- id: wizard-con-mona-lisa
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1911 the Mona Lisa vanished. Police questioned Picasso. The thief was hiding it in his room 🧙"
+  tags: [history, art, heist, mona lisa, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mona Lisa Louvre empty wall 1911"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.36, cue: empty, label: "The empty wall, 1911"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {empty: point}, point: 0.9}
+      say: "One morning in August nineteen eleven, visitors to the Louvre in Paris found four iron hooks on an empty wall. The Mona Lisa was gone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PICASSO?!", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The museum closed for a week. Police even questioned a young painter called Pablo Picasso."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Vincenzo Peruggia"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Vincenzo Peruggia"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The real thief was a handyman who had worked at the Louvre, Vincenzo Peruggia. He hid inside, then walked out with it under his smock."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2 YEARS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "For two years it sat in his room in Paris. He was caught trying to sell it in Florence."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mona Lisa Leonardo da Vinci"}, x: 0.5, y: 0.37, w: 0.5, max_h: 0.36, cue: 0.1, label: "Mona Lisa"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? Before the theft, few people outside the art world knew her. The theft made her the most famous painting on Earth. Follow for another tale from the wizard."
+
+- id: wizard3d-voynich
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: This 600-year-old book is written in a language nobody on Earth can read 🧙
+  tags:
+  - history
+  - mystery
+  - voynich manuscript
+  - codes
+  - wizard
+  shots:
+  - scene: footage
+    picture:
+      search: Voynich manuscript page plants
+    pose: point
+    say: There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years.
+  - scene: footage
+    big: UNREADABLE
+    pose: idle
+    say: It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises.
+  - scene: footage
+    big: '1912'
+    pose: cast
+    say: It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor.
+  - scene: footage
+    big: 1400s
+    pose: point
+    say: Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake.
+  - scene: footage
+    picture:
+      search: Voynich manuscript text
+    pose: shrug
+    hold: 0.5
+    say: Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard.
+
+- id: wizard-con-princess-caraboo
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A princess from a faraway island fooled England's rich for weeks. She was a cobbler's daughter 🧙"
+  tags: [history, con artists, impostors, england, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1817", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In eighteen seventeen, a young woman in a turban appeared in an English village. Nobody understood a word she said."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Princess Caraboo portrait"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Princess Caraboo"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Using pictures and gestures, she told her story. She was Princess Caraboo, from the island of Javasu, kidnapped by pirates."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ROYAL GUEST", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A rich family took her in. For weeks she fenced, swam, prayed to a god she called Allah Tallah, and dazzled their guests."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "RECOGNISED", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Then a newspaper printed her description. A landlady recognised her. She was Mary Baker, a cobbler's daughter from Devon."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LEECHES", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "She later settled in Bristol, selling leeches to the hospital. Would you have believed her? Follow for another tale from the wizard."
+
+- id: wizard-con-vermeer-goering
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "He was arrested for selling a masterpiece to the Nazis. His defence: I painted it myself 🧙"
+  tags: [history, art, forgery, world war 2, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1945", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen forty five, Dutch police arrested a painter. He had sold a lost Vermeer, a national treasure, to Hermann Göring."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Han van Meegeren"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Han van Meegeren"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "His name was Han van Meegeren. Helping the enemy could mean a long prison sentence, or worse."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "I PAINTED IT", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "So he made a shocking confession. It wasn't a Vermeer. He had painted it himself. And several other famous Vermeers too."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PROVE IT", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Nobody believed him. So, watched by experts, he painted a brand new Vermeer."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HERO", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The traitor became a folk hero. The man who fooled Göring. He got one year for forgery, but died before serving it. Follow for another tale from the wizard."
+
+- id: wizard3d-mansa-musa
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙
+  tags:
+  - history
+  - africa
+  - mali
+  - mansa musa
+  - wizard
+  shots:
+  - scene: footage
+    picture:
+      search: Catalan Atlas Mansa Musa
+    pose: point
+    say: In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months.
+  - scene: footage
+    big: GOLD
+    pose: cast
+    say: He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it.
+  - scene: footage
+    big: CAIRO
+    pose: idle
+    say: When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards.
+  - scene: footage
+    picture:
+      search: Djinguereber Mosque Timbuktu
+    pose: point
+    say: Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there.
+  - scene: footage
+    big: RICHEST?
+    pose: shrug
+    hold: 0.5
+    say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
+
+- id: wizard-con-poyais
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "He sold land in a rich new country. Hundreds sailed there. The country didn't exist 🧙"
+  tags: [history, con artists, scams, poyais, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LONDON, 1822", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In eighteen twenty two, a Scottish soldier named Gregor MacGregor arrived in London with amazing news. He was the prince of a country called Poyais."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "POYAIS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It was in Central America, he said, with fertile land, a capital city, and rivers with gold."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Poyais banknote"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "A Poyais banknote"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He sold land, bonds and even Poyais money. Hundreds of hopeful settlers bought tickets and sailed off."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JUNGLE", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "They found only jungle and swamp. No city. No gold. Many of them died of disease before help arrived."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AGAIN!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And MacGregor? He tried the same trick again in France. He was never really punished. Follow for another tale from the wizard."
+
+- id: wizard3d-great-wall-space
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: You've heard you can see the Great Wall of China from space. Astronauts say no 🧙
+  tags:
+  - history
+  - china
+  - great wall
+  - myths
+  - wizard
+  shots:
+  - scene: footage
+    picture:
+      search: Great Wall of China Mutianyu
+    pose: point
+    say: You've probably heard it. The Great Wall of China is the only human-made thing you can see from space. It's in quizzes, books, and even old school lessons.
+  - scene: footage
+    big: MYTH
+    pose: cast
+    say: It's a myth. And it's older than space travel. People were saying it long before anyone had ever been up there.
+  - scene: footage
+    picture:
+      search: Great Wall of China from the air
+    pose: idle
+    say: The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it. From far away, it simply blends in.
+  - scene: footage
+    picture:
+      search: Earth from the Moon Apollo
+    pose: point
+    say: From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either, in two thousand and three.
+  - scene: footage
+    big: CITY LIGHTS
+    pose: shrug
+    hold: 0.5
+    say: What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard.
+
+- id: wizard-con-fake-surgeon
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A fake doctor operated on wounded sailors in a war. His patients survived 🧙"
+  tags: [history, impostors, con artists, korean war, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KOREA, 1951", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen fifty one, a Canadian warship off Korea took on wounded soldiers. The ship's surgeon had to operate."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOT A DOCTOR", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The surgeon was Ferdinand Demara. He wasn't a doctor. He had never even finished high school. He'd taken the name of a real doctor."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPEED READING", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He reportedly speed-read a surgery textbook, then removed a bullet from near a man's heart. And all of them lived."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CAUGHT BY MUM", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Newspapers praised the heroic doctor. Then the real doctor's mother read the story."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE GREAT IMPOSTOR", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "He had also posed as a monk, a teacher and a prison guard. Hollywood made a film of his life. Follow for another tale from the wizard."
+
 - id: wizard-moon-hoax-1835
   format: stickman
   style: whiteboard
+  backdrop: tent
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -166,46 +513,50 @@
       pose: shrug
     hold: 0.5
     say: It was all made up. And Herschel? He was far away, and only heard about it later. He reportedly laughed at first, then got tired of the questions. Follow for another tale from the wizard.
-- id: wizard3d-voynich
+
+- id: wizard3d-moai-walked
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: This 600-year-old book is written in a language nobody on Earth can read 🧙
+  title: Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙
   tags:
   - history
-  - mystery
-  - voynich manuscript
-  - codes
+  - easter island
+  - moai
+  - rapa nui
   - wizard
   shots:
   - scene: footage
     picture:
-      search: Voynich manuscript page plants
+      search: Moai Rano Raraku Easter Island
     pose: point
-    say: There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years.
-  - scene: footage
-    big: UNREADABLE
-    pose: idle
-    say: It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises.
-  - scene: footage
-    big: '1912'
-    pose: cast
-    say: It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor.
-  - scene: footage
-    big: 1400s
-    pose: point
-    say: Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake.
+    say: On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry.
   - scene: footage
     picture:
-      search: Voynich manuscript text
+      search: Moai Ahu Tongariki
+    pose: idle
+    say: They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles.
+  - scene: footage
+    big: THEY WALKED
+    pose: cast
+    say: So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana.
+  - scene: footage
+    big: ROCK, ROCK
+    pose: point
+    say: In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward.
+  - scene: footage
+    picture:
+      search: Moai Easter Island sunset
     pose: shrug
     hold: 0.5
-    say: Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard.
+    say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
+
 - id: wizard-potemkin-villages
   format: stickman
   style: whiteboard
+  backdrop: gameplay
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -316,9 +667,50 @@
       pose: shrug
     hold: 0.5
     say: But most historians think it never happened, at least not like that. The rumour was likely spread by his rivals. The fake villages may themselves be fake. Follow for another tale from the wizard.
+
+- id: wizard3d-roanoke
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: In 1590 a man came home to his colony. Everyone was gone. One word was carved on a post 🧙
+  tags:
+  - history
+  - roanoke
+  - lost colony
+  - mystery
+  - wizard
+  shots:
+  - scene: footage
+    picture:
+      search: John White Roanoke map
+    pose: point
+    say: In fifteen eighty seven, more than a hundred English settlers made a new home on Roanoke Island, in America.
+  - scene: footage
+    picture:
+      search: Virginia Dare baptism
+    pose: idle
+    say: Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter, Virginia Dare, the first English child born in America.
+  - scene: footage
+    big: 3 YEARS
+    pose: cast
+    say: A war with Spain kept him away for three years. When he finally got back, the whole colony was gone.
+  - scene: footage
+    big: CROATOAN
+    pose: point
+    say: No bodies. No signs of a fight. Just one word carved into a wooden post. Croatoan. The name of a nearby island.
+  - scene: footage
+    picture:
+      search: Croatoan carved tree Roanoke
+    pose: shrug
+    hold: 0.5
+    say: A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard.
+
 - id: wizard-first-photo-person
   format: stickman
   style: whiteboard
+  backdrop: tent
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -434,46 +826,11 @@
       pose: shrug
     hold: 0.5
     say: Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard.
-- id: wizard3d-mansa-musa
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙
-  tags:
-  - history
-  - africa
-  - mali
-  - mansa musa
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Catalan Atlas Mansa Musa
-    pose: point
-    say: In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months.
-  - scene: footage
-    big: GOLD
-    pose: cast
-    say: He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it.
-  - scene: footage
-    big: CAIRO
-    pose: idle
-    say: When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards.
-  - scene: footage
-    picture:
-      search: Djinguereber Mosque Timbuktu
-    pose: point
-    say: Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there.
-  - scene: footage
-    big: RICHEST?
-    pose: shrug
-    hold: 0.5
-    say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
+
 - id: wizard-mozart-miserere
   format: stickman
   style: whiteboard
+  backdrop: gameplay
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -585,47 +942,11 @@
       pose: shrug
     hold: 0.5
     say: And the twist? The secret wasn't so secret. A few copies already existed. Mozart's became the famous one. Follow for another tale from the wizard.
-- id: wizard3d-great-wall-space
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: You've heard you can see the Great Wall of China from space. Astronauts say no 🧙
-  tags:
-  - history
-  - china
-  - great wall
-  - myths
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Great Wall of China Mutianyu
-    pose: point
-    say: You've probably heard it. The Great Wall of China is the only human-made thing you can see from space. It's in quizzes, books, and even old school lessons.
-  - scene: footage
-    big: MYTH
-    pose: cast
-    say: It's a myth. And it's older than space travel. People were saying it long before anyone had ever been up there.
-  - scene: footage
-    picture:
-      search: Great Wall of China from the air
-    pose: idle
-    say: The wall is very long, but it's narrow, and it's made of stone and earth the same colour as the land around it. From far away, it simply blends in.
-  - scene: footage
-    picture:
-      search: Earth from the Moon Apollo
-    pose: point
-    say: From the Moon, astronauts couldn't see any buildings at all. China's first astronaut said he couldn't see the wall either, in two thousand and three.
-  - scene: footage
-    big: CITY LIGHTS
-    pose: shrug
-    hold: 0.5
-    say: What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard.
+
 - id: wizard-sandy-island
   format: stickman
   style: whiteboard
+  backdrop: tent
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -730,9 +1051,11 @@
       pose: shrug
     hold: 0.5
     say: Maybe it was a mistake in the old position. Maybe floating rock from a volcano. Either way, the scientists became famous for un-discovering an island. Follow for another tale from the wizard.
+
 - id: wizard-mike-headless-chicken
   format: stickman
   style: whiteboard
+  backdrop: gameplay
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -833,47 +1156,11 @@
       pose: shrug
     hold: 0.5
     say: And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard.
-- id: wizard3d-moai-walked
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙
-  tags:
-  - history
-  - easter island
-  - moai
-  - rapa nui
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Moai Rano Raraku Easter Island
-    pose: point
-    say: On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry.
-  - scene: footage
-    picture:
-      search: Moai Ahu Tongariki
-    pose: idle
-    say: They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles.
-  - scene: footage
-    big: THEY WALKED
-    pose: cast
-    say: So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana.
-  - scene: footage
-    big: ROCK, ROCK
-    pose: point
-    say: In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward.
-  - scene: footage
-    picture:
-      search: Moai Easter Island sunset
-    pose: shrug
-    hold: 0.5
-    say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
+
 - id: wizard-xray-hand
   format: stickman
   style: whiteboard
+  backdrop: tent
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -985,47 +1272,11 @@
       pose: shrug
     hold: 0.5
     say: He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard.
-- id: wizard3d-roanoke
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: In 1590 a man came home to his colony. Everyone was gone. One word was carved on a post 🧙
-  tags:
-  - history
-  - roanoke
-  - lost colony
-  - mystery
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: John White Roanoke map
-    pose: point
-    say: In fifteen eighty seven, more than a hundred English settlers made a new home on Roanoke Island, in America.
-  - scene: footage
-    picture:
-      search: Virginia Dare baptism
-    pose: idle
-    say: Their governor, John White, sailed back to England for supplies. He left behind his daughter, and his new baby granddaughter, Virginia Dare, the first English child born in America.
-  - scene: footage
-    big: 3 YEARS
-    pose: cast
-    say: A war with Spain kept him away for three years. When he finally got back, the whole colony was gone.
-  - scene: footage
-    big: CROATOAN
-    pose: point
-    say: No bodies. No signs of a fight. Just one word carved into a wooden post. Croatoan. The name of a nearby island.
-  - scene: footage
-    picture:
-      search: Croatoan carved tree Roanoke
-    pose: shrug
-    hold: 0.5
-    say: A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard.
+
 - id: wizard-cottingley-fairies
   format: stickman
   style: whiteboard
+  backdrop: gameplay
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -1130,9 +1381,11 @@
       pose: shrug
     hold: 0.5
     say: But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard.
+
 - id: wizard-violet-jessop
   format: stickman
   style: whiteboard
+  backdrop: tent
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
@@ -1248,6 +1501,7 @@
       pose: shrug
     hold: 0.5
     say: Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard.
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
