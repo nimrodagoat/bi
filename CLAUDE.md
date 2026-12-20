@@ -20,8 +20,9 @@ all original (never copy other channels' stories); no emoji inside messages (the
 font can't draw them; titles may have one).
 
 **Current format since Dec 8 (owner): ONLY WIZARD VIDEOS**, 2-3 2D "wizard tales" plus 2 3D
-wizard videos a day (3D live since Dec 20, when the owner approved the test; `every_hours: 5`; queue order
-2D, 3D, 2D, 3D, 2D, repeating). Since Dec 20 there are THREE kinds: 2D tales in a colourful medieval circus
+wizard videos a day (3D live since Dec 20, when the owner approved the test). Since Dec 20 (owner: "two of each"):
+6 a day, the free upload quota's limit (`every_hours: 4`): 2 Minecraft + 2 circus + 2 3D; queue order 2D, 3D, 2D,
+2D, 3D, 2D, repeating, the 2D ones alternating gameplay / tent. Since Dec 20 there are THREE kinds: 2D tales in a colourful medieval circus
 tent (`backdrop: tent`), 2D tales over the owner's Minecraft parkour clip (`backdrop: gameplay`; credit added
 automatically), both with medieval Kevin MacLeod music (`stickman.wizard_look`), and the 3D tales; the 2D ones
 alternate tent / gameplay. Story direction (owner, Dec 20): mainly con artists, impostors, heists, forgers and
