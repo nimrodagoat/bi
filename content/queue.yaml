@@ -15,43 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard3d-antikythera
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Divers found a 2,000-year-old lump of bronze. Inside were gears. It was a computer 🧙
-  tags:
-  - history
-  - ancient greece
-  - antikythera mechanism
-  - archaeology
-  - wizard
-  shots:
-  - scene: footage
-    big: '1901'
-    pose: point
-    say: In nineteen hundred and one, sponge divers off the Greek island of Antikythera found an ancient shipwreck, full of treasure. Bronze statues, glass, coins and jewellery.
-  - scene: footage
-    picture:
-      search: Antikythera mechanism fragment A
-    pose: idle
-    say: Among the statues was a small lump of corroded bronze. Nobody paid it much attention. For years, nobody looked closely.
-  - scene: footage
-    big: GEARS
-    pose: cast
-    say: Decades later, scientists looked inside it with X rays. It was full of tiny, precise gears. At least thirty of them.
-  - scene: footage
-    picture:
-      search: Antikythera mechanism reconstruction
-    pose: point
-    say: Turn a handle, and it showed where the sun and moon would be in the sky. It could even predict eclipses, and keep track of the Olympic Games.
-  - scene: footage
-    big: 2000 YEARS
-    pose: shrug
-    hold: 0.5
-    say: It is over two thousand years old. Nothing as clever would be built again for more than a thousand years. Follow for another tale from the wizard.
 - id: wizard-con-princess-caraboo
   format: stickman
   style: whiteboard
