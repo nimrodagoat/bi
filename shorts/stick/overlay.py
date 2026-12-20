@@ -328,7 +328,7 @@ def paint(cv, shot, t: float, now: float) -> None:
         if start <= now < end:
             fade = gfx.clamp((end - now) / 0.12)
             if style == "whiteboard":
-                draw_caption_top(ctx, chunk, now - start, fade, cv.item.get("backdrop") == "tent")
+                draw_caption_top(ctx, chunk, now - start, fade, cv.item.get("backdrop") in ("tent", "gameplay"))
             else:
                 draw_caption(ctx, chunk, hl, now - start, fade, y0=1500 if style == "wizard3d" else CAPTION_Y)
             break

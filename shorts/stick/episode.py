@@ -470,6 +470,11 @@ def render(item: dict, out_path: Path, work: Path, cfg: dict) -> Path:
     if item.get("style") == "whiteboard":
         look = cfg.get("stickman", {}).get("wizard_look", {}) or {}
         item.setdefault("backdrop", look.get("backdrop", "page"))
+        if item["backdrop"] == "gameplay":
+            clip = item.get("gameplay_clip", "minecraft-parkour.mp4")
+            credit = (cfg.get("visuals", {}).get("gameplay_credits") or {}).get(clip)
+            if credit:
+                item["gameplay_credit"] = credit
         if item.get("music", look.get("music", False)):
             _add_music(item, look, mix, total)
     from . import images

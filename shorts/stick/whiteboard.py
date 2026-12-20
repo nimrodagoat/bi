@@ -5,11 +5,12 @@ hand-lettered captions run along the top (see overlay.py)."""
 from __future__ import annotations
 
 import math
+from pathlib import Path
 
 import cairo
 
 from . import images
-from .gfx import H, W, back_out, clamp, draw_surface, ease_out, glow, rounded_rect, set_color, stroke_line, text
+from .gfx import FPS, H, W, back_out, clamp, draw_surface, ease_out, glow, rounded_rect, set_color, stroke_line, text
 from .scenes import fill, scene
 
 INK = "#1b1b1b"
@@ -438,6 +439,66 @@ def _tent(ctx, now: float) -> None:
         ctx.fill()
 
 
+# ------------------------------------------------------------ gameplay backdrop
+# Owner, Dec 20: a second kind of 2D tale with the old Minecraft parkour clip behind
+# the wizard (`backdrop: gameplay`). The clip is the owner's (credit in config:
+# visuals.gameplay_credits); it's already vertical with the watermark cropped off.
+class _Gameplay:
+    def __init__(self, clip: Path, start: float):
+        self.clip, self.start = clip, start
+        self.proc = None
+        self.index = -1
+        self.surf = None
+
+    def _open(self, at: float) -> None:
+        import subprocess
+        if self.proc:
+            self.proc.kill()
+        self.proc = subprocess.Popen(
+            ["ffmpeg", "-loglevel", "error", "-stream_loop", "-1", "-ss", f"{self.start + at:.3f}", "-i", str(self.clip),
+             "-vf", f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},fps={FPS}",
+             "-an", "-f", "rawvideo", "-pix_fmt", "bgra", "-"],
+            stdout=subprocess.PIPE, stderr=subprocess.DEVNULL)
+        self.index = round(at * FPS) - 1
+
+    def frame(self, now: float) -> cairo.ImageSurface | None:
+        want = round(now * FPS)
+        if self.proc is None or want <= self.index - 1 or want > self.index + FPS * 2:
+            self._open(want / FPS)
+        size = W * H * 4
+        while self.index < want:
+            buf = self.proc.stdout.read(size)
+            if len(buf) < size:
+                return self.surf
+            self.index += 1
+            if self.index == want:
+                self.surf = cairo.ImageSurface.create_for_data(bytearray(buf), cairo.FORMAT_ARGB32, W, H, W * 4)
+        return self.surf
+
+
+def _gameplay(cv, ctx, now: float) -> None:
+    g = getattr(cv, "_gameplay", None)
+    if g is None:
+        import random
+        clip = Path(__file__).resolve().parents[2] / "assets" / "gameplay" / cv.item.get("gameplay_clip", "minecraft-parkour.mp4")
+        start = random.Random(f"gameplay-{cv.item.get('id', '')}").uniform(0, 60)
+        g = cv._gameplay = _Gameplay(clip, start)
+    surf = g.frame(now) if g.clip.exists() else None
+    if surf is None:
+        ctx.rectangle(-400, -400, W + 800, H + 800)
+        set_color(ctx, "#3a6a3a")
+        ctx.fill()
+        return
+    ctx.save()
+    ctx.identity_matrix()
+    ctx.set_source_surface(surf, 0, 0)
+    ctx.paint()
+    ctx.rectangle(0, 0, W, H)
+    ctx.set_source_rgba(0, 0, 0, 0.12)  # a touch darker so the lettering reads
+    ctx.fill()
+    ctx.restore()
+
+
 def ink(s: str, size: int, tent: bool, color: str = "#1d4fa0"):
     """Blue hand lettering; on the tent it gets a white outline so it reads on the stripes."""
     if tent:
@@ -452,9 +513,12 @@ def whiteboard(cv, shot, t):
     `big: {text, cue, y, color}`: a big hand-lettered word (e.g. a year)."""
     ctx = cv.ctx
     o = shot.spec
-    tent = cv.item.get("backdrop") == "tent"
-    if tent:
+    backdrop = cv.item.get("backdrop")
+    tent = backdrop in ("tent", "gameplay")  # outlined lettering on anything busier than the page
+    if backdrop == "tent":
         _tent(ctx, shot.start + t)
+    elif backdrop == "gameplay":
+        _gameplay(cv, ctx, shot.start + t)
     else:
         ctx.rectangle(-400, -400, W + 800, H + 800)
         set_color(ctx, "#fbfbf8")

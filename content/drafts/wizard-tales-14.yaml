@@ -1,0 +1,232 @@
+# WIZARD'S TALES, batch 14: CON ARTISTS (owner, Dec 20: "number 4, I like a lot").
+# 2D, alternating backdrops: the circus tent and the Minecraft parkour clip.
+- id: wizard-con-eiffel-tower
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A con man sold the Eiffel Tower for scrap. Then he came back to sell it again 🧙"
+  tags: [history, con artists, scams, paris, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Eiffel Tower 1920s photograph"}, x: 0.5, y: 0.37, w: 0.6, max_h: 0.36, cue: tower, label: "Paris, 1925"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {tower: point}, point: 0.9}
+      say: "In nineteen twenty five, a man sold the Eiffel Tower. He didn't own it. Nobody could."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Victor Lustig mugshot"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Victor Lustig"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "His name was Victor Lustig. Posing as a government official, he told scrap dealers, in secret, that the tower was too costly to repair and would be sold for scrap."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SOLD!", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "One dealer paid. Even a bribe on top. Lustig fled with the cash. The dealer was too embarrassed to tell the police."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AGAIN?", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "So, the story goes, Lustig came back and tried it again. This time, the buyer went to the police. He escaped."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AL CAPONE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Later he even conned Al Capone. Would you have bought the tower? Follow for another tale from the wizard."
+
+- id: wizard-con-mona-lisa
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "In 1911 the Mona Lisa vanished. Police questioned Picasso. The thief was hiding it in his room 🧙"
+  tags: [history, art, heist, mona lisa, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mona Lisa Louvre empty wall 1911"}, x: 0.5, y: 0.37, w: 0.75, max_h: 0.36, cue: empty, label: "The empty wall, 1911"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {empty: point}, point: 0.9}
+      say: "One morning in August nineteen eleven, visitors to the Louvre in Paris found four iron hooks on an empty wall. The Mona Lisa was gone."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PICASSO?!", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The museum closed for a week. Police even questioned a young painter called Pablo Picasso."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Vincenzo Peruggia"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Vincenzo Peruggia"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The real thief was a handyman who had worked at the Louvre, Vincenzo Peruggia. He hid inside, then walked out with it under his smock."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2 YEARS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "For two years it sat in his room in Paris. He was caught trying to sell it in Florence."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Mona Lisa Leonardo da Vinci"}, x: 0.5, y: 0.37, w: 0.5, max_h: 0.36, cue: 0.1, label: "Mona Lisa"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? Before the theft, few people outside the art world knew her. The theft made her the most famous painting on Earth. Follow for another tale from the wizard."
+
+- id: wizard-con-princess-caraboo
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A princess from a faraway island fooled England's rich for weeks. She was a cobbler's daughter 🧙"
+  tags: [history, con artists, impostors, england, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1817", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In eighteen seventeen, a young woman in a turban appeared in an English village. Nobody understood a word she said."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Princess Caraboo portrait"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Princess Caraboo"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Using pictures and gestures, she told her story. She was Princess Caraboo, from the island of Javasu, kidnapped by pirates."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ROYAL GUEST", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A rich family took her in. For weeks she fenced, swam, prayed to a god she called Allah Tallah, and dazzled their guests."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "RECOGNISED", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Then a newspaper printed her description. A landlady recognised her. She was Mary Baker, a cobbler's daughter from Devon."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LEECHES", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "She later settled in Bristol, selling leeches to the hospital. Would you have believed her? Follow for another tale from the wizard."
+
+- id: wizard-con-vermeer-goering
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "He was arrested for selling a masterpiece to the Nazis. His defence: I painted it myself 🧙"
+  tags: [history, art, forgery, world war 2, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1945", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen forty five, Dutch police arrested a painter. He had sold a lost Vermeer, a national treasure, to Hermann Göring."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Han van Meegeren 1945"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Han van Meegeren"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "His name was Han van Meegeren. Helping the enemy could mean a long prison sentence, or worse."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "I PAINTED IT", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "So he made a shocking confession. It wasn't a Vermeer. He had painted it himself. And several other famous Vermeers too."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PROVE IT", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Nobody believed him. So, watched by experts, he painted a brand new Vermeer."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HERO", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The traitor became a folk hero. The man who fooled Göring. He got one year for forgery, but died before serving it. Follow for another tale from the wizard."
+
+- id: wizard-con-poyais
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "He sold land in a rich new country. Hundreds sailed there. The country didn't exist 🧙"
+  tags: [history, con artists, scams, poyais, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Gregor MacGregor portrait"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Gregor MacGregor"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In eighteen twenty two, a Scottish soldier named Gregor MacGregor arrived in London with amazing news. He was the prince of a country called Poyais."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "POYAIS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It was in Central America, he said, with fertile land, a capital city, and rivers with gold."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Poyais banknote"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "A Poyais banknote"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He sold land, bonds and even Poyais money. Hundreds of hopeful settlers bought tickets and sailed off."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JUNGLE", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "They found only jungle and swamp. No city. No gold. Many of them died of disease before help arrived."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AGAIN!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And MacGregor? He tried the same trick again in France. He was never really punished. Follow for another tale from the wizard."
+
+- id: wizard-con-fake-surgeon
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A fake doctor operated on wounded sailors in a war. His patients survived 🧙"
+  tags: [history, impostors, con artists, korean war, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KOREA, 1951", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen fifty one, a Canadian warship off Korea took on wounded soldiers. The ship's surgeon had to operate."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOT A DOCTOR", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The surgeon was Ferdinand Demara. He wasn't a doctor. He had never even finished high school. He'd taken the name of a real doctor."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPEED READING", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He reportedly speed-read a surgery textbook, then removed a bullet from near a man's heart. And all of them lived."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CAUGHT BY MUM", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Newspapers praised the heroic doctor. Then the real doctor's mother read the story."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE GREAT IMPOSTOR", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "He had also posed as a monk, a teacher and a prison guard. Hollywood made a film of his life. Follow for another tale from the wizard."
