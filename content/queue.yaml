@@ -15,44 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard3d-voynich
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: This 600-year-old book is written in a language nobody on Earth can read 🧙
-  tags:
-  - history
-  - mystery
-  - voynich manuscript
-  - codes
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Voynich manuscript page plants
-    pose: point
-    say: There's a book in a library at Yale University that nobody in the world can read. People have studied it for more than a hundred years.
-  - scene: footage
-    big: UNREADABLE
-    pose: idle
-    say: It's full of strange plants that don't exist, star charts, and pages of tiny bathing figures. All written in an alphabet nobody recognises.
-  - scene: footage
-    big: '1912'
-    pose: cast
-    say: It's called the Voynich manuscript, after the book dealer who bought it in nineteen twelve. Some say it once belonged to an emperor.
-  - scene: footage
-    big: 1400s
-    pose: point
-    say: Scientists tested the parchment. It was made in the early fourteen hundreds. So it's not a modern fake.
-  - scene: footage
-    picture:
-      search: Voynich manuscript text
-    pose: shrug
-    hold: 0.5
-    say: Code breakers from the Second World War, language experts and computers have all tried. Some think it's a lost language. Some think it's nonsense. Nobody has cracked it. Follow for another tale from the wizard.
-
 - id: wizard-con-poyais
   format: stickman
   style: whiteboard
@@ -161,7 +123,6 @@
       pose: shrug
     hold: 0.5
     say: And MacGregor? He tried the same trick again in France. He was never really punished. Follow for another tale from the wizard.
-
 - id: wizard-con-fake-surgeon
   format: stickman
   style: whiteboard
@@ -266,7 +227,6 @@
       pose: shrug
     hold: 0.5
     say: He had also posed as a monk, a teacher and a prison guard. Hollywood made a film of his life. Follow for another tale from the wizard.
-
 - id: wizard3d-mansa-musa
   format: stickman
   style: wizard3d
@@ -304,7 +264,6 @@
     pose: shrug
     hold: 0.5
     say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
-
 - id: wizard-moon-hoax-1835
   format: stickman
   style: whiteboard
@@ -420,7 +379,6 @@
       pose: shrug
     hold: 0.5
     say: It was all made up. And Herschel? He was far away, and only heard about it later. He reportedly laughed at first, then got tired of the questions. Follow for another tale from the wizard.
-
 - id: wizard-potemkin-villages
   format: stickman
   style: whiteboard
@@ -535,7 +493,6 @@
       pose: shrug
     hold: 0.5
     say: But most historians think it never happened, at least not like that. The rumour was likely spread by his rivals. The fake villages may themselves be fake. Follow for another tale from the wizard.
-
 - id: wizard3d-great-wall-space
   format: stickman
   style: wizard3d
@@ -574,7 +531,6 @@
     pose: shrug
     hold: 0.5
     say: What you can see from orbit, at night, is cities glowing. Follow for another tale from the wizard.
-
 - id: wizard-first-photo-person
   format: stickman
   style: whiteboard
@@ -694,7 +650,6 @@
       pose: shrug
     hold: 0.5
     say: Without knowing it, he became one of the first people ever photographed, maybe the very first. Nobody knows his name. Follow for another tale from the wizard.
-
 - id: wizard-mozart-miserere
   format: stickman
   style: whiteboard
@@ -810,7 +765,6 @@
       pose: shrug
     hold: 0.5
     say: And the twist? The secret wasn't so secret. A few copies already existed. Mozart's became the famous one. Follow for another tale from the wizard.
-
 - id: wizard3d-moai-walked
   format: stickman
   style: wizard3d
@@ -849,7 +803,6 @@
     pose: shrug
     hold: 0.5
     say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
-
 - id: wizard-sandy-island
   format: stickman
   style: whiteboard
@@ -958,7 +911,6 @@
       pose: shrug
     hold: 0.5
     say: Maybe it was a mistake in the old position. Maybe floating rock from a volcano. Either way, the scientists became famous for un-discovering an island. Follow for another tale from the wizard.
-
 - id: wizard-mike-headless-chicken
   format: stickman
   style: whiteboard
@@ -1063,7 +1015,6 @@
       pose: shrug
     hold: 0.5
     say: And today? Fruita holds a festival in his honour, every year. Follow for another tale from the wizard.
-
 - id: wizard3d-roanoke
   format: stickman
   style: wizard3d
@@ -1102,7 +1053,6 @@
     pose: shrug
     hold: 0.5
     say: A storm stopped him from searching. Some think they went to live with friendly tribes nearby. Nobody knows for sure. Follow for another tale from the wizard.
-
 - id: wizard-xray-hand
   format: stickman
   style: whiteboard
@@ -1218,7 +1168,6 @@
       pose: shrug
     hold: 0.5
     say: He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard.
-
 - id: wizard-cottingley-fairies
   format: stickman
   style: whiteboard
@@ -1327,38 +1276,42 @@
       pose: shrug
     hold: 0.5
     say: But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard.
-
 - id: wizard3d-piltdown-man
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "For 40 years, science's 'missing link' was a fake made from an ape's jaw 🧙"
-  tags: [history, hoax, piltdown man, science, wizard]
+  title: For 40 years, science's 'missing link' was a fake made from an ape's jaw 🧙
+  tags:
+  - history
+  - hoax
+  - piltdown man
+  - science
+  - wizard
   shots:
-    - scene: footage
-      big: "1912"
-      pose: point
-      say: "In nineteen twelve, an amateur fossil hunter named Charles Dawson made the discovery of the century, in a gravel pit at Piltdown, in England."
-    - scene: footage
-      picture: {search: "Piltdown Man group portrait painting"}
-      pose: idle
-      say: "A skull with a human-like head and an ape-like jaw. The missing link between apes and humans! Top scientists agreed. Some even posed for a painting with it."
-    - scene: footage
-      big: "40 YEARS"
-      pose: cast
-      say: "For forty years, Piltdown Man sat in textbooks. But it never quite fitted the other fossils being found around the world."
-    - scene: footage
-      big: "ORANGUTAN"
-      pose: point
-      say: "In nineteen fifty three, new tests revealed the truth. A human skull, only centuries old, and an orangutan's jaw, with the teeth filed down and stained to look ancient."
-    - scene: footage
-      big: "DAWSON?"
-      pose: shrug
-      hold: 0.5
-      say: "Who did it? Most suspect Dawson himself. Later studies found many of his other finds were fakes too. Follow for another tale from the wizard."
-
+  - scene: footage
+    big: '1912'
+    pose: point
+    say: In nineteen twelve, an amateur fossil hunter named Charles Dawson made the discovery of the century, in a gravel pit at Piltdown, in England.
+  - scene: footage
+    picture:
+      search: Piltdown Man group portrait painting
+    pose: idle
+    say: A skull with a human-like head and an ape-like jaw. The missing link between apes and humans! Top scientists agreed. Some even posed for a painting with it.
+  - scene: footage
+    big: 40 YEARS
+    pose: cast
+    say: For forty years, Piltdown Man sat in textbooks. But it never quite fitted the other fossils being found around the world.
+  - scene: footage
+    big: ORANGUTAN
+    pose: point
+    say: In nineteen fifty three, new tests revealed the truth. A human skull, only centuries old, and an orangutan's jaw, with the teeth filed down and stained to look ancient.
+  - scene: footage
+    big: DAWSON?
+    pose: shrug
+    hold: 0.5
+    say: Who did it? Most suspect Dawson himself. Later studies found many of his other finds were fakes too. Follow for another tale from the wizard.
 - id: wizard-violet-jessop
   format: stickman
   style: whiteboard
@@ -1478,7 +1431,6 @@
       pose: shrug
     hold: 0.5
     say: Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard.
-
 - id: wizard-con-koepenick
   format: stickman
   style: whiteboard
@@ -1486,67 +1438,138 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "A shoemaker bought an old army uniform and took over a whole town hall 🧙"
-  tags: [history, impostors, con artists, germany, wizard]
+  title: A shoemaker bought an old army uniform and took over a whole town hall 🧙
+  tags:
+  - history
+  - impostors
+  - con artists
+  - germany
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BERLIN, 1906", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In nineteen oh six, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform from second-hand shops."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE UNIFORM", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "He put it on, stopped a squad of real soldiers in the street, and ordered them to follow him. They did."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE TOWN HALL", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "He marched them to the town hall of Köpenick, arrested the mayor, and took the town's cash box. Then he simply walked away."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "PARDONED", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "He was caught days later. But Germany laughed, the Kaiser reportedly too, and he was pardoned early."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "A PASSPORT", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Why did he do it? He said he wanted a passport. That town hall didn't even issue them. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BERLIN, 1906
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen oh six, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform from second-hand shops.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE UNIFORM
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: He put it on, stopped a squad of real soldiers in the street, and ordered them to follow him. They did.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE TOWN HALL
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: He marched them to the town hall of Köpenick, arrested the mayor, and took the town's cash box. Then he simply walked away.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: PARDONED
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: He was caught days later. But Germany laughed, the Kaiser reportedly too, and he was pardoned early.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: A PASSPORT
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Why did he do it? He said he wanted a passport. That town hall didn't even issue them. Follow for another tale from the wizard.
 - id: wizard3d-operation-mincemeat
   format: stickman
   style: wizard3d
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Britain fooled Hitler with a dead man carrying fake letters, and a fake girlfriend 🧙"
-  tags: [history, world war 2, deception, operation mincemeat, wizard]
+  title: Britain fooled Hitler with a dead man carrying fake letters, and a fake girlfriend 🧙
+  tags:
+  - history
+  - world war 2
+  - deception
+  - operation mincemeat
+  - wizard
   shots:
-    - scene: footage
-      big: "1943"
-      pose: point
-      say: "In nineteen forty three, the body of a British officer washed up on a beach in Spain. Chained to him was a briefcase of secret letters."
-    - scene: footage
-      big: "NOT SICILY"
-      pose: idle
-      say: "The letters said the Allies would invade Greece and Sardinia. Not Sicily. Spanish officials passed copies to the Germans."
-    - scene: footage
-      big: "MAJOR MARTIN"
-      pose: cast
-      say: "But Major William Martin never existed. British intelligence had dressed a dead man as an officer, and given him a fake life. Theatre tickets, bills, and love letters from a fiancée called Pam."
-    - scene: footage
-      big: "SICILY"
-      pose: point
-      say: "Hitler sent troops to Greece. When the Allies landed in Sicily that summer, the defences were weaker than they could have been."
-    - scene: footage
-      big: "GLYNDWR MICHAEL"
-      pose: shrug
-      hold: 0.5
-      say: "The dead man's real name stayed secret for decades. He was Glyndwr Michael, a poor Welshman. Today his grave bears both names. Follow for another tale from the wizard."
-
+  - scene: footage
+    big: '1943'
+    pose: point
+    say: In nineteen forty three, the body of a British officer washed up on a beach in Spain. Chained to him was a briefcase of secret letters.
+  - scene: footage
+    big: NOT SICILY
+    pose: idle
+    say: The letters said the Allies would invade Greece and Sardinia. Not Sicily. Spanish officials passed copies to the Germans.
+  - scene: footage
+    big: MAJOR MARTIN
+    pose: cast
+    say: But Major William Martin never existed. British intelligence had dressed a dead man as an officer, and given him a fake life. Theatre tickets, bills, and love letters from a fiancée called Pam.
+  - scene: footage
+    big: SICILY
+    pose: point
+    say: Hitler sent troops to Greece. When the Allies landed in Sicily that summer, the defences were weaker than they could have been.
+  - scene: footage
+    big: GLYNDWR MICHAEL
+    pose: shrug
+    hold: 0.5
+    say: The dead man's real name stayed secret for decades. He was Glyndwr Michael, a poor Welshman. Today his grave bears both names. Follow for another tale from the wizard.
 - id: wizard-con-cardiff-giant
   format: stickman
   style: whiteboard
@@ -1554,38 +1577,114 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Farmers dug up a 10-foot stone giant. Crowds paid to see it. Then someone faked the fake 🧙"
-  tags: [history, hoax, cardiff giant, barnum, wizard]
+  title: Farmers dug up a 10-foot stone giant. Crowds paid to see it. Then someone faked the fake 🧙
+  tags:
+  - history
+  - hoax
+  - cardiff giant
+  - barnum
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Cardiff Giant 1869"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: giant, label: "Digging up the giant, 1869"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {giant: point}, point: 0.9}
-      say: "In eighteen sixty nine, men digging a well on a farm in Cardiff, New York, hit a stone foot. It belonged to a giant, three metres tall."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "50 CENTS A LOOK", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "A petrified man, people said! Thousands paid to see him."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CARVED", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "In truth a man named George Hull had him carved from a block of gypsum, and buried him there a year earlier."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "P. T. Barnum portrait"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "P. T. Barnum"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The showman P. T. Barnum tried to rent the giant. They refused. So Barnum made his own copy, and said theirs was the fake."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FAKE OF A FAKE", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "And the twist? Barnum's fake of a fake drew even bigger crowds. Would you have paid to see it? Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Cardiff Giant 1869
+      x: 0.5
+      y: 0.37
+      w: 0.8
+      max_h: 0.36
+      cue: giant
+      label: Digging up the giant, 1869
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        giant: point
+      point: 0.9
+    say: In eighteen sixty nine, men digging a well on a farm in Cardiff, New York, hit a stone foot. It belonged to a giant, three metres tall.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 50 CENTS A LOOK
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: A petrified man, people said! Thousands paid to see him.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CARVED
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: In truth a man named George Hull had him carved from a block of gypsum, and buried him there a year earlier.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: P. T. Barnum portrait
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: P. T. Barnum
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The showman P. T. Barnum tried to rent the giant. They refused. So Barnum made his own copy, and said theirs was the fake.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FAKE OF A FAKE
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And the twist? Barnum's fake of a fake drew even bigger crowds. Would you have paid to see it? Follow for another tale from the wizard.
 - id: wizard-con-ponzi
   format: stickman
   style: whiteboard
@@ -1593,37 +1692,107 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "This man's name became the word for a famous scam. He didn't even invent it 🧙"
-  tags: [history, scams, ponzi, con artists, wizard]
+  title: This man's name became the word for a famous scam. He didn't even invent it 🧙
+  tags:
+  - history
+  - scams
+  - ponzi
+  - con artists
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BOSTON, 1920", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In nineteen twenty, a man in Boston promised something amazing. Give him your money, and in forty five days you get half as much again."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Charles Ponzi"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Charles Ponzi"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "His name was Charles Ponzi. He said he made it trading postal coupons between countries."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NEW MONEY", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Really, he paid early investors with money from newer ones. Crowds queued in the street to hand him cash. Millions of dollars."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "COLLAPSE", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Within months a newspaper dug in, and it all fell apart. Today we call this trick a Ponzi scheme."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NOT THE FIRST", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "But he wasn't the first. Forty years earlier, a woman named Sarah Howe ran the same trick in the same city. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BOSTON, 1920
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen twenty, a man in Boston promised something amazing. Give him your money, and in forty five days you get half as much again.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Charles Ponzi
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: Charles Ponzi
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: His name was Charles Ponzi. He said he made it trading postal coupons between countries.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NEW MONEY
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Really, he paid early investors with money from newer ones. Crowds queued in the street to hand him cash. Millions of dollars.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: COLLAPSE
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Within months a newspaper dug in, and it all fell apart. Today we call this trick a Ponzi scheme.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NOT THE FIRST
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: But he wasn't the first. Forty years earlier, a woman named Sarah Howe ran the same trick in the same city. Follow for another tale from the wizard.
 - id: wizard-con-diamond-hoax
   format: stickman
   style: whiteboard
@@ -1631,37 +1800,107 @@
   narrator: wizard
   series: WIZARD'S TALES
   day: 1
-  title: "Two men found a field covered in diamonds. Bankers and Tiffany's believed them 🧙"
-  tags: [history, hoax, diamonds, wild west, wizard]
+  title: Two men found a field covered in diamonds. Bankers and Tiffany's believed them 🧙
+  tags:
+  - history
+  - hoax
+  - diamonds
+  - wild west
+  - wizard
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1872", cue: 0.1, y: 0.36, size: 220}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In eighteen seventy two, two prospectors walked into a San Francisco bank with a bag of uncut diamonds and rubies."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "A SECRET FIELD", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "They said they'd found a field in the wild West where gems lay in the dirt. Rich bankers took a look, and a New York jeweller valued the stones."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$660,000", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Investors bought them out for a fortune. But the field had been seeded, with cheap gems bought in London."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Clarence King geologist"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Clarence King"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "A young geologist, Clarence King, visited. Gems lay only where the soil was disturbed. One even had a jeweller's cut marks."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "A BANK", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "And the trickster Philip Arnold? He went home, paid a small settlement, and never saw jail. He even opened a bank. Follow for another tale from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '1872'
+      cue: 0.1
+      y: 0.36
+      size: 220
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In eighteen seventy two, two prospectors walked into a San Francisco bank with a bag of uncut diamonds and rubies.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: A SECRET FIELD
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: They said they'd found a field in the wild West where gems lay in the dirt. Rich bankers took a look, and a New York jeweller valued the stones.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $660,000
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Investors bought them out for a fortune. But the field had been seeded, with cheap gems bought in London.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Clarence King geologist
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: Clarence King
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: A young geologist, Clarence King, visited. Gems lay only where the soil was disturbed. One even had a jeweller's cut marks.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: A BANK
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And the trickster Philip Arnold? He went home, paid a small settlement, and never saw jail. He even opened a bank. Follow for another tale from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
