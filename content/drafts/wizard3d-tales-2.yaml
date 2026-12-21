@@ -1,0 +1,63 @@
+# WIZARD'S TALES 3D, batch 2 (daily routine, Dec 21): hoaxes and great deceptions.
+# `style: wizard3d`, rendered ahead of time by the "Make 3D" workflow.
+- id: wizard3d-piltdown-man
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "For 40 years, science's 'missing link' was a fake made from an ape's jaw 🧙"
+  tags: [history, hoax, piltdown man, science, wizard]
+  shots:
+    - scene: footage
+      big: "1912"
+      pose: point
+      say: "In nineteen twelve, an amateur fossil hunter named Charles Dawson made the discovery of the century, in a gravel pit at Piltdown, in England."
+    - scene: footage
+      picture: {search: "Piltdown Man group portrait painting"}
+      pose: idle
+      say: "A skull with a human-like head and an ape-like jaw. The missing link between apes and humans! Top scientists agreed. Some even posed for a painting with it."
+    - scene: footage
+      big: "40 YEARS"
+      pose: cast
+      say: "For forty years, Piltdown Man sat in textbooks. But it never quite fitted the other fossils being found around the world."
+    - scene: footage
+      big: "ORANGUTAN"
+      pose: point
+      say: "In nineteen fifty three, new tests revealed the truth. A human skull, only centuries old, and an orangutan's jaw, with the teeth filed down and stained to look ancient."
+    - scene: footage
+      big: "DAWSON?"
+      pose: shrug
+      hold: 0.5
+      say: "Who did it? Most suspect Dawson himself. Later studies found many of his other finds were fakes too. Follow for another tale from the wizard."
+
+- id: wizard3d-operation-mincemeat
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Britain fooled Hitler with a dead man carrying fake letters, and a fake girlfriend 🧙"
+  tags: [history, world war 2, deception, operation mincemeat, wizard]
+  shots:
+    - scene: footage
+      big: "1943"
+      pose: point
+      say: "In nineteen forty three, the body of a British officer washed up on a beach in Spain. Chained to him was a briefcase of secret letters."
+    - scene: footage
+      big: "NOT SICILY"
+      pose: idle
+      say: "The letters said the Allies would invade Greece and Sardinia. Not Sicily. Spanish officials passed copies to the Germans."
+    - scene: footage
+      big: "MAJOR MARTIN"
+      pose: cast
+      say: "But Major William Martin never existed. British intelligence had dressed a dead man as an officer, and given him a fake life. Theatre tickets, bills, and love letters from a fiancée called Pam."
+    - scene: footage
+      big: "SICILY"
+      pose: point
+      say: "Hitler sent troops to Greece. When the Allies landed in Sicily that summer, the defences were weaker than they could have been."
+    - scene: footage
+      big: "GLYNDWR MICHAEL"
+      pose: shrug
+      hold: 0.5
+      say: "The dead man's real name stayed secret for decades. He was Glyndwr Michael, a poor Welshman. Today his grave bears both names. Follow for another tale from the wizard."

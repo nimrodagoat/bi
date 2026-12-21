@@ -1,0 +1,154 @@
+# WIZARD'S TALES, batch 15: con artists and hoaxers (daily routine, Dec 21). 2D; backdrops set when queued.
+- id: wizard-con-koepenick
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A shoemaker bought an old army uniform and took over a whole town hall 🧙"
+  tags: [history, impostors, con artists, germany, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BERLIN, 1906", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen oh six, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform from second-hand shops."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Wilhelm Voigt Hauptmann von Köpenick uniform"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Wilhelm Voigt"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "He put it on, stopped a squad of real soldiers in the street, and ordered them to follow him. They did."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Rathaus Köpenick"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: 0.1, label: "Köpenick town hall"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "He marched them to the town hall of Köpenick, arrested the mayor, and took the town's cash box. Then he simply walked away."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PARDONED", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "He was caught days later. But Germany laughed, the Kaiser reportedly too, and he was pardoned early."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A PASSPORT", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Why did he do it? He said he wanted a passport. That town hall didn't even issue them. Follow for another tale from the wizard."
+
+- id: wizard-con-cardiff-giant
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Farmers dug up a 10-foot stone giant. Crowds paid to see it. Then someone faked the fake 🧙"
+  tags: [history, hoax, cardiff giant, barnum, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Cardiff Giant 1869"}, x: 0.5, y: 0.37, w: 0.8, max_h: 0.36, cue: giant, label: "The Cardiff Giant"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle, pose_at: {giant: point}, point: 0.9}
+      say: "In eighteen sixty nine, men digging a well on a farm in Cardiff, New York, hit a stone foot. It belonged to a giant, three metres tall."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "50 CENTS A LOOK", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A petrified man, people said! Thousands paid to see him."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CARVED", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In truth a man named George Hull had him carved from a block of gypsum, and buried him there a year earlier."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "P. T. Barnum portrait"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "P. T. Barnum"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The showman P. T. Barnum tried to rent the giant. They refused. So Barnum made his own copy, and said theirs was the fake."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FAKE OF A FAKE", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And the twist? Barnum's fake of a fake drew even bigger crowds. Would you have paid to see it? Follow for another tale from the wizard."
+
+- id: wizard-con-ponzi
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "This man's name became the word for a famous scam. He didn't even invent it 🧙"
+  tags: [history, scams, ponzi, con artists, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BOSTON, 1920", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In nineteen twenty, a man in Boston promised something amazing. Give him your money, and in forty five days you get half as much again."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Charles Ponzi"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Charles Ponzi"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "His name was Charles Ponzi. He said he made it trading postal coupons between countries."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW MONEY", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Really, he paid early investors with money from newer ones. Crowds queued in the street to hand him cash. Millions of dollars."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "COLLAPSE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Within months a newspaper dug in, and it all fell apart. Today we call this trick a Ponzi scheme."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOT THE FIRST", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "But he wasn't the first. Forty years earlier, a woman named Sarah Howe ran the same trick in the same city. Follow for another tale from the wizard."
+
+- id: wizard-con-diamond-hoax
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Two men found a field covered in diamonds. Bankers and Tiffany's believed them 🧙"
+  tags: [history, hoax, diamonds, wild west, wizard]
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "1872", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In eighteen seventy two, two prospectors walked into a San Francisco bank with a bag of uncut diamonds and rubies."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A SECRET FIELD", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "They said they'd found a field in the wild West where gems lay in the dirt. Rich bankers took a look, and a New York jeweller valued the stones."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$660,000", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Investors bought them out for a fortune. But the field had been seeded, with cheap gems bought in London."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Clarence King geologist"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Clarence King"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "A young geologist, Clarence King, visited. Gems lay only where the soil was disturbed. One even had a jeweller's cut marks."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A BANK", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And the trickster Philip Arnold? He went home, paid a small settlement, and never saw jail. He even opened a bank. Follow for another tale from the wizard."
