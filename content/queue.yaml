@@ -15,43 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard3d-mansa-musa
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: In 1324 a king gave away so much gold in Cairo that the price of gold fell 🧙
-  tags:
-  - history
-  - africa
-  - mali
-  - mansa musa
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Catalan Atlas Mansa Musa
-    pose: point
-    say: In thirteen twenty four, Mansa Musa, king of the Mali Empire in West Africa, set off across the desert to Mecca. The journey took months.
-  - scene: footage
-    big: GOLD
-    pose: cast
-    say: He didn't travel light. Writers of the time described thousands of people, and camels carrying loads of gold. Some said every camel carried it.
-  - scene: footage
-    big: CAIRO
-    pose: idle
-    say: When he passed through Cairo, he handed out so much gold, to so many people, that gold lost its value there for years afterwards.
-  - scene: footage
-    picture:
-      search: Djinguereber Mosque Timbuktu
-    pose: point
-    say: Back home, he built mosques and helped turn Timbuktu into a great city of learning. Scholars came from far away to study there.
-  - scene: footage
-    big: RICHEST?
-    pose: shrug
-    hold: 0.5
-    say: Some call him the richest person who ever lived. His wealth was so huge, nobody can really count it. Follow for another tale from the wizard.
 - id: wizard-moon-hoax-1835
   format: stickman
   style: whiteboard
