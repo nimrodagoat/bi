@@ -1,0 +1,63 @@
+# WIZARD'S TALES 3D, batch 3 (daily routine, Dec 22): heists.
+# `style: wizard3d`, rendered ahead of time by the "Make 3D" workflow.
+- id: wizard3d-crown-jewels-blood
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A man stole England's crown, squashed it with a hammer, and the King rewarded him 🧙"
+  tags: [history, heist, crown jewels, tower of london, wizard]
+  shots:
+    - scene: footage
+      big: "1671"
+      pose: point
+      say: "In sixteen seventy one, a man dressed as a parson made friends with the old keeper of the Crown Jewels, at the Tower of London."
+    - scene: footage
+      picture: {search: "Colonel Thomas Blood portrait"}
+      pose: idle
+      say: "He was Colonel Thomas Blood. He even suggested his nephew marry the keeper's daughter. One morning he came back, with his gang."
+    - scene: footage
+      big: "SQUASHED"
+      pose: cast
+      say: "They knocked the keeper down. Blood flattened the crown with a mallet to hide it under his cloak. Another man stuffed the royal orb down his trousers."
+    - scene: footage
+      big: "CAUGHT"
+      pose: point
+      say: "The keeper's son came home just in time. Blood was caught near the gate. He refused to speak to anyone but the King himself."
+    - scene: footage
+      big: "PARDONED"
+      pose: shrug
+      hold: 0.5
+      say: "And King Charles the Second pardoned him, and gave him land in Ireland. Why? Historians still argue. Would you have pardoned him? Follow for another tale from the wizard."
+
+- id: wizard3d-great-gold-robbery
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Thieves swapped gold for lead on a moving train. They were caught by a broken promise 🧙"
+  tags: [history, heist, train robbery, victorian, wizard]
+  shots:
+    - scene: footage
+      big: "1855"
+      pose: point
+      say: "In eighteen fifty five, a train left London with a fortune in gold, locked in iron safes, bound for Paris. Each safe needed two keys, kept in different places."
+    - scene: footage
+      big: "WAX KEYS"
+      pose: cast
+      say: "A gang of thieves, with help from railway staff, secretly pressed the keys into wax and made copies."
+    - scene: footage
+      big: "GOLD FOR LEAD"
+      pose: point
+      say: "On the moving train, in the guard's van, they opened the safes, took the gold, and filled them back up with lead shot, so the boxes weighed the same."
+    - scene: footage
+      big: "NO CLUES"
+      pose: idle
+      say: "The theft was discovered in Paris. Police in two countries were baffled for a year."
+    - scene: footage
+      big: "A BROKEN PROMISE"
+      pose: shrug
+      hold: 0.5
+      say: "Then the gang's leader, jailed for another crime, learned his partner had broken a promise to look after the woman and child he left behind. So he told the police everything. Follow for another tale from the wizard."

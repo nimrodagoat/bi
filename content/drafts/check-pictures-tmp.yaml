@@ -1,0 +1,551 @@
+- id: wizard-con-mary-toft
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: In 1726 a woman convinced the King's own doctor that she gave birth to rabbits
+    🧙
+  tags:
+  - history
+  - hoax
+  - medicine
+  - georgian england
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: GODALMING, 1726
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In seventeen twenty six, news spread from a small English town. A woman named
+      Mary Toft was giving birth to rabbits.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: RABBITS?!
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Her local surgeon said he had delivered them himself. King George the First
+      was so curious, he sent his own surgeon to look. That man believed it too.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Hogarth Cunicularii
+      x: 0.5
+      y: 0.37
+      w: 0.85
+      max_h: 0.36
+      cue: 0.1
+      label: Hogarth mocks the doctors
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Mary was brought to London to be watched day and night. Then a porter was
+      caught sneaking a rabbit into her room.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CONFESSED
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Threatened with a painful operation, she confessed. The rabbits had been
+      hidden and put in place.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NO MORE RABBIT
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The royal surgeon's reputation was ruined. And for a while, it's said, Londoners
+      lost their taste for rabbit stew. Follow for another tale from the wizard.
+- id: wizard-con-tichborne
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A butcher claimed to be a lost English lord. The lord's own mother said yes
+    🧙
+  tags:
+  - history
+  - impostors
+  - tichborne
+  - victorian
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Roger Tichborne photograph 1853
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: Roger Tichborne
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In eighteen fifty four, Roger Tichborne, heir to a rich English family, was
+      lost at sea. His mother never believed he was dead.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: AUSTRALIA
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: She put adverts in newspapers around the world. Twelve years later, a butcher
+      in Australia answered. He said he was Roger.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Tichborne Claimant
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: The Claimant
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: 'He was far heavier than Roger, and had forgotten the French that Roger spoke
+      fluently. But when they met in Paris, his mother said: it''s him.'
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ARTHUR ORTON
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: After she died, the family fought him in court. One of the longest trials
+      in English history found he was really Arthur Orton, from London.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: STILL BELIEVED
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: He went to prison. Yet thousands still cheered for him. Would you have believed
+      him? Follow for another tale from the wizard.
+- id: wizard-con-anna-anderson
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: For 60 years she said she was the lost Russian princess Anastasia. Then came
+    the DNA 🧙
+  tags:
+  - history
+  - impostors
+  - anastasia
+  - romanov
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BERLIN, 1920
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen twenty, a young woman with no papers was pulled from a canal
+      in Berlin. In hospital, she made an amazing claim.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Grand Duchess Anastasia Nikolaevna 1914
+      x: 0.5
+      y: 0.37
+      w: 0.5
+      max_h: 0.36
+      cue: 0.1
+      label: Grand Duchess Anastasia
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: She was Anastasia, youngest daughter of the last Tsar of Russia, the only
+      one to survive when her family was shot in nineteen eighteen.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ANNA ANDERSON
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: As Anna Anderson, she fought for decades in court. Some of the Tsar's relatives
+      believed her. Others called her a fraud.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DNA, 1994
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Ten years after her death, DNA tests gave the answer. She was not a Romanov.
+      She was most likely a Polish factory worker named Franziska Schanzkowska.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FOUND, 2007
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And the real Anastasia? Her remains were finally found in two thousand seven.
+      Follow for another tale from the wizard.
+- id: wizard-con-psalmanazar
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A man invented a whole country's language and customs, and fooled London
+    for years 🧙
+  tags:
+  - history
+  - impostors
+  - hoax
+  - formosa
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: LONDON, 1703
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Around seventeen oh three, a strange young man arrived in London. He said
+      he came from Formosa, the island we now call Taiwan.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: George Psalmanazar portrait
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: George Psalmanazar
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Calling himself George Psalmanazar, he ate raw meat, slept sitting up, and
+      told tales of his homeland. Few Europeans had ever been there.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Psalmanazar Formosan alphabet
+      x: 0.5
+      y: 0.37
+      w: 0.75
+      max_h: 0.36
+      cue: 0.1
+      label: His Formosan alphabet
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: He wrote a bestselling book about Formosa, with its own alphabet and language.
+      He even taught it at Oxford. All of it was invented.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NEVER BEEN THERE
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: He had never been to Formosa. Doubts grew, and years later he admitted the
+      whole thing.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NAME UNKNOWN
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: He became a respected writer and a friend of Samuel Johnson. But his real
+      name? Nobody knows it, even today. Follow for another tale from the wizard.
+- id: wizard3d-crown-jewels-blood
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A man stole England's crown, squashed it with a hammer, and the King rewarded
+    him 🧙
+  tags:
+  - history
+  - heist
+  - crown jewels
+  - tower of london
+  - wizard
+  shots:
+  - scene: footage
+    big: '1671'
+    pose: point
+    say: In sixteen seventy one, a man dressed as a parson made friends with the old
+      keeper of the Crown Jewels, at the Tower of London.
+  - scene: footage
+    picture:
+      search: Colonel Thomas Blood portrait
+    pose: idle
+    say: He was Colonel Thomas Blood. He even suggested his nephew marry the keeper's
+      daughter. One morning he came back, with his gang.
+  - scene: footage
+    big: SQUASHED
+    pose: cast
+    say: They knocked the keeper down. Blood flattened the crown with a mallet to
+      hide it under his cloak. Another man stuffed the royal orb down his trousers.
+  - scene: footage
+    big: CAUGHT
+    pose: point
+    say: The keeper's son came home just in time. Blood was caught near the gate.
+      He refused to speak to anyone but the King himself.
+  - scene: footage
+    big: PARDONED
+    pose: shrug
+    hold: 0.5
+    say: And King Charles the Second pardoned him, and gave him land in Ireland. Why?
+      Historians still argue. Would you have pardoned him? Follow for another tale
+      from the wizard.
+- id: wizard3d-great-gold-robbery
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: Thieves swapped gold for lead on a moving train. They were caught by a broken
+    promise 🧙
+  tags:
+  - history
+  - heist
+  - train robbery
+  - victorian
+  - wizard
+  shots:
+  - scene: footage
+    big: '1855'
+    pose: point
+    say: In eighteen fifty five, a train left London with a fortune in gold, locked
+      in iron safes, bound for Paris. Each safe needed two keys, kept in different
+      places.
+  - scene: footage
+    big: WAX KEYS
+    pose: cast
+    say: A gang of thieves, with help from railway staff, secretly pressed the keys
+      into wax and made copies.
+  - scene: footage
+    big: GOLD FOR LEAD
+    pose: point
+    say: On the moving train, in the guard's van, they opened the safes, took the
+      gold, and filled them back up with lead shot, so the boxes weighed about the
+      same.
+  - scene: footage
+    big: NO CLUES
+    pose: idle
+    say: The theft was discovered in Paris. Police in two countries were baffled for
+      over a year.
+  - scene: footage
+    big: A BROKEN PROMISE
+    pose: shrug
+    hold: 0.5
+    say: Then the gang's leader, jailed for another crime, learned his partner had
+      broken a promise to look after the woman and child he left behind. So he told
+      the police everything. Follow for another tale from the wizard.
