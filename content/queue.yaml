@@ -15,44 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard3d-moai-walked
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Easter Island legends say the giant statues walked. Scientists tried it. They do 🧙
-  tags:
-  - history
-  - easter island
-  - moai
-  - rapa nui
-  - wizard
-  shots:
-  - scene: footage
-    picture:
-      search: Moai Rano Raraku Easter Island
-    pose: point
-    say: On Rapa Nui, Easter Island, stand hundreds of giant stone heads called moai. Some weigh as much as a lorry.
-  - scene: footage
-    picture:
-      search: Moai Ahu Tongariki
-    pose: idle
-    say: They were carved in a quarry and moved for miles across the island. No wheels. No big animals to pull them. Some travelled more than ten miles.
-  - scene: footage
-    big: THEY WALKED
-    pose: cast
-    say: So how? The islanders' legends had an answer. The statues walked, moved by a sacred power called mana.
-  - scene: footage
-    big: ROCK, ROCK
-    pose: point
-    say: In twenty twelve, scientists tried it with a copy. With ropes on each side, a small team rocked it from side to side. And it walked forward.
-  - scene: footage
-    picture:
-      search: Moai Easter Island sunset
-    pose: shrug
-    hold: 0.5
-    say: The legend was right all along. Today, almost nine hundred moai still watch over the island. Follow for another tale from the wizard.
 - id: wizard-sandy-island
   format: stickman
   style: whiteboard
