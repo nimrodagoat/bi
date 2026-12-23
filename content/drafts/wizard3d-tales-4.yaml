@@ -49,7 +49,7 @@
       pose: idle
       say: "Railway bosses treated him like a king, with the best hotels, wine and gifts. He bought nothing at all."
     - scene: footage
-      picture: {search: "Jay Gould portrait"}
+      picture: {search: "Jay Gould financier railroad 1880"}
       pose: cast
       say: "Then he moved on to New York, and met Jay Gould, one of America's richest, most ruthless men. The lord promised to help Gould. Gould handed over a fortune in shares."
     - scene: footage

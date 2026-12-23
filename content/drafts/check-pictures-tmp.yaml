@@ -22,7 +22,7 @@
       steady: true
     pictures:
     - image:
-        search: The Turk chess automaton engraving
+        search: Kempelen chess Turk automaton
       x: 0.5
       y: 0.37
       w: 0.8
@@ -524,7 +524,7 @@
       He bought nothing at all.
   - scene: footage
     picture:
-      search: Jay Gould portrait
+      search: Jay Gould financier railroad 1880
     pose: cast
     say: Then he moved on to New York, and met Jay Gould, one of America's richest,
       most ruthless men. The lord promised to help Gould. Gould handed over a fortune
