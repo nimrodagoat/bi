@@ -1,0 +1,244 @@
+# THE WIZARD'S NEWS, batch 1 (owner, Dec 23: "swap the niche to internet news ... pop culture").
+# 2D wizard (tent / Minecraft gameplay, alternating), the owner's wizard voice. Facts from the
+# sources listed on each item (they go in the video description). Researched Dec 23 2026.
+- id: wizard-news-doomsday-record
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Avengers: Doomsday just broke the biggest box office record of all time 🧙"
+  tags: [avengers doomsday, box office, marvel, dune part three, news]
+  sources:
+    - https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/
+    - https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+    - https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$365 MILLION", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Avengers Doomsday just made history. In its first weekend in North America, it took in around three hundred and sixty five million dollars. The biggest opening ever."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$180M IN ONE DAY", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Its opening day alone made about one hundred and eighty million, another record. Around the world, that first weekend came close to one billion dollars."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DUNESDAY", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "And it didn't open alone. Dune Part Three came out the very same weekend. Fans called it Dunesday."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BEST WEEKEND EVER", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Dune added around seventy eight million at home. Together, they made it the biggest weekend in box office history."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL SHORT?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? Some analysts had expected even more from both films. Did you see Doomsday or Dune first? Follow for more news from the wizard."
+
+- id: wizard-news-doomsday-easter-eggs
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Avengers: Doomsday details you probably missed (spoilers!) 🧙"
+  tags: [avengers doomsday, easter eggs, marvel, kang, spoilers]
+  sources:
+    - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598
+    - https://www.ibtimes.com.au/avengers-doomsday-hidden-details-marvel-references-1881404
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPOILERS!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Spoiler warning for Avengers Doomsday. If you haven't seen it yet, look away now."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KANG'S HELMET", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "When Reed Richards visits Doctor Doom's throne room, look at the pedestals. Fans spotted what looks like Kang the Conqueror's helmet, burned and broken."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A TROPHY", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Next to it, reportedly, the staff of Rama Tut, another Kang. It hints Doom has already beaten him. And remember, this movie was once called The Kang Dynasty."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WEEKLY BUGLE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In the Spider-Man scenes, the famous Daily Bugle sign now reads Weekly Bugle. Fans think it means we're in a different universe."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WHAT DID YOU SEE?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Spotted something else? Tell the wizard in the comments. Follow for more news from the wizard."
+
+- id: wizard-news-spotify-wrapped
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The most-streamed song of 2026 came out four years ago 🧙"
+  tags: [spotify wrapped, bad bunny, djo, music, news]
+  sources:
+    - https://abcnews.com/GMA/Culture/spotify-wrapped-2026-top-artists-songs/story?id=138579516
+    - https://www.euronews.com/2026/12/02/spotify-wrapped-2026-who-is-the-most-streamed-artist-in-the-world-this-year
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WRAPPED 2026", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Spotify Wrapped for twenty twenty six is out, and it came with a few surprises."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Bad Bunny 2019 Glenn Francis"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Bad Bunny"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Bad Bunny is the most streamed artist in the world again. That's the fifth time he's taken the crown."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "USA: DRAKE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But in the United States, Drake came out on top, ahead of Taylor Swift."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "END OF BEGINNING", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The world's most streamed song? End of Beginning, by Djo. And Djo is the music name of actor Joe Keery, Steve from Stranger Things."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FROM 2022", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? That song first came out in twenty twenty two. It took years to become the biggest song on the planet. What was your top song? Follow for more news from the wizard."
+
+- id: wizard-news-gta6-goty
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "GTA 6 swept The Game Awards. PC players still can't play it 🧙"
+  tags: [gta 6, the game awards, rockstar, gaming, news]
+  sources:
+    - https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/
+    - https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GAME OF THE YEAR", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's official. Grand Theft Auto Six is Game of the Year at The Game Awards."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "8 AWARDS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "At the show in Los Angeles on December tenth, it won eight of the nine awards it was up for. It beat games like Resident Evil Requiem and 007 First Light."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO PC VERSION", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But there's a catch. GTA Six is only out on PlayStation Five and Xbox Series consoles. There's still no PC version."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TAKEN DOWN", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Some fans tried making their own unofficial PC versions. On December fifteenth, the publisher, Take-Two, asked GitHub to take down a dozen of them."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WAIT OR BUY?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So PC players will have to keep waiting. Would you buy a console for it, or wait? Follow for more news from the wizard."
+
+- id: wizard-news-internet-shutdown-hoax
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "A viral post said the internet would shut down in 42 hours. Here's what happened 🧙"
+  tags: [internet, viral, hoax, fact check, news]
+  sources:
+    - https://www.ibtimes.co.uk/viral-internet-shutdown-claim-service-outages-1838549
+    - https://journalarta.com/en/2026/12/15/fact-check-internet-shutting-down-42-hours-meta/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "42 HOURS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "This month, a post on X went viral. In forty two hours, it said, the internet will shut down."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PANIC", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It spread fast. And then, strangely, things really did start going wrong."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "OUTAGES", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Around the same days, Microsoft's Azure cloud, Meta's apps, and a big bank in India all had outages. People started to wonder."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO EVIDENCE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But fact checkers found no evidence behind the post at all. The account gave no reason, and there was no sign the outages were linked."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL ONLINE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The deadline came and went. And you're watching this, so the internet survived. Did you see the post? Follow for more news from the wizard."
+
+- id: wizard-news-2016-trend
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Why the whole internet spent 2026 pretending it was 2016 🧙"
+  tags: [2016, nostalgia, tiktok, trend, news]
+  sources:
+    - https://www.fastcompany.com/91476290/2026-is-the-new-2016-trend-meaning-why-tiktok
+    - https://www.nbcnews.com/pop-culture/pop-culture-news/2016-nostalgia-internet-instagram-celebrities-influencers-rcna254493
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2016", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "All year long, the internet has been obsessed with one year. Twenty sixteen."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE NEW 2016", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It started right at New Year. Twenty twenty six is the new twenty sixteen, people said. Exactly ten years later."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "+452%", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Everyone posted throwbacks. Old filters, Pokemon Go, Vine. TikTok said searches for twenty sixteen jumped over four hundred percent in the first week."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SIMPLER TIMES?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Why? Many say the internet felt simpler and more fun back then. Before AI content was everywhere."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WHAT DO YOU MISS?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Not everyone agrees. Plenty of people pointed out twenty sixteen had its bad side too. What do you miss most from twenty sixteen? Follow for more news from the wizard."

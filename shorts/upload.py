@@ -70,6 +70,8 @@ def build_metadata(item: dict, cfg: dict) -> dict:
     credit = f"\n\nMusic: {item['music_credit']}" if item.get("music_credit") else ""
     if item.get("gameplay_credit"):
         credit += f"\n\n{item['gameplay_credit']}"
+    if item.get("sources"):  # news videos: where every fact came from
+        credit += "\n\nSources: " + " ".join(item["sources"])
     if item.get("shots"):  # real pictures in fact videos: credit each one
         from .stick import images
         pics = [c for c in (images.credit(sp) for sp in images.specs_in(item)) if c]

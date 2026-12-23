@@ -6,7 +6,7 @@
 channel:
   # The default topic for new videos. Each video in content/queue.yaml can
   # override this with its own "niche:" line.
-  niche: "Text message storytimes"
+  niche: "Internet news and pop culture, presented by the wizard"  # owner, Dec 23
   language: en
 
 schedule:
@@ -302,10 +302,10 @@ stickman:
     hashtags: [stickman, animation, stickmananimation, horror, survival, story, scary]
     title_hashtags: [stickman, shorts]
   style_upload:  # per-style overrides of the upload settings above
-    whiteboard:  # the fact wizard (2D): history and legends
-      hashtags: [wizard, history, legends, facts, didyouknow, storytime, mythology]
-      title_hashtags: [history, shorts]
-      category_id: "27"  # Education
+    whiteboard:  # the wizard (2D); since Dec 23 (owner): internet news and pop culture
+      hashtags: [wizard, news, popculture, internetnews, trending, movies, gaming]
+      title_hashtags: [news, shorts]
+      category_id: "24"  # Entertainment
     wizard3d:  # the fact wizard in 3D (rendered ahead of time by the Make 3D workflow)
       hashtags: [wizard, history, 3danimation, legends, facts, didyouknow, storytime]
       title_hashtags: [history, shorts]

@@ -6,8 +6,8 @@ name: Make 3D
 # as an asset of the "wizard3d" release; the Daily Short job posts it in its turn.
 # Runs every 3 hours and does nothing when enough 3D tales are already waiting.
 on:
-  schedule:
-    - cron: "17 */3 * * *"
+  # schedule: stopped Dec 23 (owner: news only, no 3D). Put this back to start again:
+  #   - cron: "17 */3 * * *"
   workflow_dispatch:
     inputs:
       id:
