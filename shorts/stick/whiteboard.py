@@ -5,6 +5,7 @@ hand-lettered captions run along the top (see overlay.py)."""
 from __future__ import annotations
 
 import math
+import os
 from pathlib import Path
 
 import cairo
@@ -204,6 +205,8 @@ def _picture(ctx, spec, t, shot, k, tent=False):
             img = pil_to_surface(Image.open(path))
         _PICS[path] = img
     img = _PICS[path]
+    if img is None and os.environ.get("SHORTS_PLACEHOLDERS") != "1":
+        return  # the picture couldn't be fetched: leave the spot empty rather than show a grey box
     cx, cy = float(spec.get("x", 0.5)) * W, float(spec.get("y", 0.4)) * H
     bw = float(spec.get("w", 0.8)) * W
     if img is not None:
