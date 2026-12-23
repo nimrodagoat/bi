@@ -242,3 +242,83 @@
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
       hold: 0.5
       say: "Not everyone agrees. Plenty of people pointed out twenty sixteen had its bad side too. What do you miss most from twenty sixteen? Follow for more news from the wizard."
+
+- id: wizard-news-jayz-super-bowl
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Jay-Z is headlining the Super Bowl. His own company helps choose the performer 🧙"
+  tags: [jay-z, super bowl, halftime show, music, news]
+  sources:
+    - https://thescore.com/nfl/news/3636219/jay-z-to-headline-super-bowl-lxi-halftime-show
+    - https://abcnews4.com/news/entertainment/hip-hop-artist-jay-z-picks-himself-to-headline-super-bowl-lxi-halftime-show-february-14-inglewood-california-sofi-stadium-nfl-apple-music-roc-nation-entertainment-commissioner-roger-goodell
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SUPER BOWL LXI", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The next Super Bowl halftime show has its star. Jay-Z will headline, on February fourteenth, at SoFi Stadium near Los Angeles."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FIRST TIME", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Amazingly, it's his first time performing at a Super Bowl, after a career of nearly thirty years."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ROC NATION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But here's the twist. Since twenty nineteen, his own company, Roc Nation, has helped the NFL choose the halftime performers."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE PICKED HIMSELF?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "So some headlines joked that Jay-Z picked himself. Roc Nation's deal with the NFL now runs until twenty twenty nine."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GUESTS?", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "No guests have been announced yet, but fans are already guessing Beyoncé. Who do you want to see join him? Follow for more news from the wizard."
+
+- id: wizard-news-year-in-search
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Google revealed what America searched for in 2026. There's a catch 🧙"
+  tags: [google, year in search, trending, internet, news]
+  sources:
+    - https://blog.google/products-and-platforms/products/search/year-in-search-2026/
+    - https://www.fox5atlanta.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YEAR IN SEARCH", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Google has revealed what America searched for in twenty twenty six. And number one was the FIFA World Cup."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAD BUNNY", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In music, Bad Bunny was the top trending musician. Three of his songs were among the world's top ten trending songs."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DOT CAKE", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In movies, people searched for The Odyssey and Toy Story Five. And the most viral food? Dot cake, followed by Japanese cheesecake."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE CATCH", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But here's the catch. These lists aren't the most searched things. They're the searches that jumped the most compared to normal."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WEATHER", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Everyday searches like the weather are always huge, so they rarely trend. What did you search most this year? Follow for more news from the wizard."

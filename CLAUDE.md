@@ -19,7 +19,20 @@ a twist or punchline at the end; mix suspense-with-a-twist, comedy and wholesome
 all original (never copy other channels' stories); no emoji inside messages (the
 font can't draw them; titles may have one).
 
-**Current format since Dec 8 (owner): ONLY WIZARD VIDEOS**, 2-3 2D "wizard tales" plus 2 3D
+**Current format since Dec 23 (owner): THE WIZARD'S NEWS**: internet news and pop culture ("things you
+missed in Avengers: Doomsday", box office, games, music, viral trends), presented by the 2D wizard in the
+owner's voice, 6 a day (`every_hours: 4`), alternating circus tent / Minecraft gameplay, medieval music.
+Same 2D engine and layout as the tales below (`style: whiteboard`, 5 shots, 100-120 words), `series: THE
+WIZARD'S NEWS`, last line "Follow for more news from the wizard.", and a `sources:` list of URLs on each item
+(added to the description). Batches: content/drafts/wizard-news-*.yaml. Research with WebSearch (this sandbox
+can't open most sites): use only facts that reputable outlets agree on, attribute and hedge, label rumours,
+put a spoiler warning first for film/TV details, no gossip, lawsuits, arrests or private matters about living
+people, nothing about real deaths unless confirmed by major outlets. Pictures: Wikimedia Commons only (CC
+photos of public figures are fine); never film stills, posters, game art or logos; otherwise big words.
+News goes stale: keep ~1.5 days queued and write fresh ones daily. No 3D (owner stopped it; make-3d.yml's
+schedule is commented out). The wizard history tales were taken out of the queue (all still in drafts).
+
+**Earlier format, Dec 8 to Dec 23: ONLY WIZARD VIDEOS**, 2-3 2D "wizard tales" plus 2 3D
 wizard videos a day (3D live since Dec 20, when the owner approved the test). Since Dec 20 (owner: "two of each"):
 6 a day, the free upload quota's limit (`every_hours: 4`): 2 Minecraft + 2 circus + 2 3D; queue order 2D, 3D, 2D,
 2D, 3D, 2D, repeating, the 2D ones alternating gameplay / tent. Since Dec 20 there are THREE kinds: 2D tales in a colourful medieval circus

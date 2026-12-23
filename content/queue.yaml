@@ -15,1861 +15,328 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-xray-hand
+- id: wizard-news-doomsday-record
   format: stickman
   style: whiteboard
   backdrop: tent
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: 'The first X-ray of a person showed his wife''s hand. She said: I have seen my death 🧙'
-  tags:
-  - science
-  - history
-  - x-ray
-  - inventions
-  - wizard
+  title: "Avengers: Doomsday just broke the biggest box office record of all time 🧙"
+  tags: [avengers doomsday, box office, marvel, dune part three, news]
+  sources:
+    - https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/
+    - https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/
+    - https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Wilhelm Conrad Röntgen portrait
-      x: 0.5
-      y: 0.37
-      w: 0.6
-      max_h: 0.36
-      cue: physicist
-      label: Wilhelm Röntgen
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        physicist: point
-      point: 0.9
-    say: In November eighteen ninety five, a German physicist, Wilhelm Röntgen, was testing a glass tube in a dark lab, covered in black card.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: IT GLOWED
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Across the room, a coated screen began to glow. Some invisible ray was passing right through the card.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: X RAYS
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: He didn't know what it was. So he called it X, for unknown. The rays went through paper, wood, even flesh. But not bone.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Röntgen X-ray hand Anna Bertha ring 1895
-      x: 0.5
-      y: 0.37
-      w: 0.5
-      max_h: 0.36
-      cue: 0.1
-      label: Anna Bertha's hand, 1895
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: 'He photographed his wife Anna Bertha''s hand. Her bones, and her wedding ring. She reportedly said: I have seen my death.'
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NO PATENT
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: He won the very first Nobel Prize in Physics. But he refused to patent X rays, so every hospital could use them. Follow for another tale from the wizard.
-- id: wizard-cottingley-fairies
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$365 MILLION", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Avengers Doomsday just made history. In its first weekend in North America, it took in around three hundred and sixty five million dollars. The biggest opening ever."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$180M IN ONE DAY", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Its opening day alone made about one hundred and eighty million, another record. Around the world, that first weekend came close to one billion dollars."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DUNESDAY", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "And it didn't open alone. Dune Part Three came out the very same weekend. Fans called it Dunesday."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BEST WEEKEND EVER", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Dune added around seventy eight million at home. Together, they made it the biggest weekend in box office history."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL SHORT?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? Some analysts had expected even more from both films. Did you see Doomsday or Dune first? Follow for more news from the wizard."
+
+- id: wizard-news-doomsday-easter-eggs
   format: stickman
   style: whiteboard
   backdrop: gameplay
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: Two girls photographed fairies. Sherlock Holmes's creator believed them. 66 years later... 🧙
-  tags:
-  - history
-  - legends
-  - hoax
-  - fairies
-  - wizard
+  title: "Avengers: Doomsday details you probably missed (spoilers!) 🧙"
+  tags: [avengers doomsday, easter eggs, marvel, kang, spoilers]
+  sources:
+    - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-easter-eggs-10-comic-book-references-and-links-to-the-wider-mcu-spoilers-a231598
+    - https://www.ibtimes.com.au/avengers-doomsday-hidden-details-marvel-references-1881404
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: COTTINGLEY, 1917
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen seventeen, in the English village of Cottingley, two cousins, Elsie and Frances, said they played with fairies by the stream.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FAIRIES?
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Nobody believed them. So they borrowed a camera. The photos showed Frances with tiny dancing fairies, and Elsie with a little winged gnome.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Arthur Conan Doyle portrait
-      x: 0.5
-      y: 0.37
-      w: 0.6
-      max_h: 0.36
-      cue: 0.1
-      label: Arthur Conan Doyle
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Then a famous writer saw them. Arthur Conan Doyle, the creator of Sherlock Holmes. In nineteen twenty, he told the world they were proof that fairies were real.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: PAPER + HATPINS
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: In nineteen eighty three, as old women, the cousins confessed. The fairies were paper cut-outs from a book, held up with hatpins.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: THE FIFTH PHOTO
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: But Frances insisted, to the end of her life, that the last photo was real. Follow for another tale from the wizard.
-- id: wizard3d-piltdown-man
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: For 40 years, science's 'missing link' was a fake made from an ape's jaw 🧙
-  tags:
-  - history
-  - hoax
-  - piltdown man
-  - science
-  - wizard
-  shots:
-  - scene: footage
-    big: '1912'
-    pose: point
-    say: In nineteen twelve, an amateur fossil hunter named Charles Dawson made the discovery of the century, in a gravel pit at Piltdown, in England.
-  - scene: footage
-    picture:
-      search: Piltdown Man group portrait painting
-    pose: idle
-    say: A skull with a human-like head and an ape-like jaw. The missing link between apes and humans! Top scientists agreed. Some even posed for a painting with it.
-  - scene: footage
-    big: 40 YEARS
-    pose: cast
-    say: For forty years, Piltdown Man sat in textbooks. But it never quite fitted the other fossils being found around the world.
-  - scene: footage
-    big: ORANGUTAN
-    pose: point
-    say: In nineteen fifty three, new tests revealed the truth. A human skull, only centuries old, and an orangutan's jaw, with the teeth filed down and stained to look ancient.
-  - scene: footage
-    big: DAWSON?
-    pose: shrug
-    hold: 0.5
-    say: Who did it? Most suspect Dawson himself. Later studies found many of his other finds were fakes too. Follow for another tale from the wizard.
-- id: wizard-violet-jessop
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPOILERS!", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Spoiler warning for Avengers Doomsday. If you haven't seen it yet, look away now."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KANG'S HELMET", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "When Reed Richards visits Doctor Doom's throne room, look at the pedestals. Fans spotted what looks like Kang the Conqueror's helmet, burned and broken."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A TROPHY", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Next to it, reportedly, the staff of Rama Tut, another Kang. It hints Doom has already beaten him. And remember, this movie was once called The Kang Dynasty."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WEEKLY BUGLE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In the Spider-Man scenes, the famous Daily Bugle sign now reads Weekly Bugle. Fans think it means we're in a different universe."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WHAT DID YOU SEE?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Spotted something else? Tell the wizard in the comments. Follow for more news from the wizard."
+
+- id: wizard-news-spotify-wrapped
   format: stickman
   style: whiteboard
   backdrop: tent
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: She was on the Titanic when it sank. And on its two sister ships when they hit trouble 🧙
-  tags:
-  - history
-  - titanic
-  - ships
-  - survivors
-  - wizard
+  title: "The most-streamed song of 2026 came out four years ago 🧙"
+  tags: [spotify wrapped, bad bunny, djo, music, news]
+  sources:
+    - https://abcnews.com/GMA/Culture/spotify-wrapped-2026-top-artists-songs/story?id=138579516
+    - https://www.euronews.com/2026/12/02/spotify-wrapped-2026-who-is-the-most-streamed-artist-in-the-world-this-year
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Violet Jessop
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: violet
-      label: Violet Jessop
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        violet: point
-      point: 0.9
-    say: The White Star Line built three giant sister ships. A stewardess, Violet Jessop, was aboard all three when disaster struck.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: RMS Olympic HMS Hawke collision 1911
-      x: 0.5
-      y: 0.37
-      w: 0.82
-      max_h: 0.36
-      cue: 0.1
-      label: Olympic after the crash, 1911
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen eleven, she was on the Olympic when it crashed into a warship. Nobody died.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: TITANIC, 1912
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: In nineteen twelve, she was on the Titanic. As it sank, she was sent to a lifeboat, and someone handed her a baby.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: HMHS Britannic hospital ship
-      x: 0.5
-      y: 0.37
-      w: 0.82
-      max_h: 0.36
-      cue: 0.1
-      label: Britannic, 1916
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen sixteen, working for the Red Cross, she was on the Britannic when it hit a mine. She jumped, was pulled under, and hit her head. She survived again.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: THE BABY?
-      cue: 0.1
-      y: 0.36
-      size: 180
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: Decades later, she said, a woman phoned her. Did you save a baby the night the Titanic sank? I was that baby. Then she hung up. Follow for another tale from the wizard.
-- id: wizard-con-koepenick
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WRAPPED 2026", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Spotify Wrapped for twenty twenty six is out, and it came with a few surprises."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Bad Bunny 2019 Glenn Francis"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Bad Bunny"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Bad Bunny is the most streamed artist in the world again. That's the fifth time he's taken the crown."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "USA: DRAKE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But in the United States, Drake came out on top, ahead of Taylor Swift."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "END OF BEGINNING", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The world's most streamed song? End of Beginning, by Djo. And Djo is the music name of actor Joe Keery, Steve from Stranger Things."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FROM 2022", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? That song first came out in twenty twenty two. It took years to become the biggest song on the planet. What was your top song? Follow for more news from the wizard."
+
+- id: wizard-news-gta6-goty
   format: stickman
   style: whiteboard
   backdrop: gameplay
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: A shoemaker bought an old army uniform and took over a whole town hall 🧙
-  tags:
-  - history
-  - impostors
-  - con artists
-  - germany
-  - wizard
+  title: "GTA 6 swept The Game Awards. PC players still can't play it 🧙"
+  tags: [gta 6, the game awards, rockstar, gaming, news]
+  sources:
+    - https://www.videogameschronicle.com/news/the-game-awards-2026-complete-list-of-winners-as-gta-6-wins-game-of-the-year-and-7-more-awards/
+    - https://www.gamespot.com/articles/the-game-awards-2026-winners-nominees/
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: BERLIN, 1906
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen oh six, a poor shoemaker named Wilhelm Voigt bought a used army captain's uniform from second-hand shops.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: THE UNIFORM
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: He put it on, stopped a squad of real soldiers in the street, and ordered them to follow him. They did.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: THE TOWN HALL
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: He marched them to the town hall of Köpenick, arrested the mayor, and took the town's cash box. Then he simply walked away.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: PARDONED
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: He was caught days later. But Germany laughed, the Kaiser reportedly too, and he was pardoned early.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: A PASSPORT
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: Why did he do it? He said he wanted a passport. That town hall didn't even issue them. Follow for another tale from the wizard.
-- id: wizard3d-operation-mincemeat
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Britain fooled Hitler with a dead man carrying fake letters, and a fake girlfriend 🧙
-  tags:
-  - history
-  - world war 2
-  - deception
-  - operation mincemeat
-  - wizard
-  shots:
-  - scene: footage
-    big: '1943'
-    pose: point
-    say: In nineteen forty three, the body of a British officer washed up on a beach in Spain. Chained to him was a briefcase of secret letters.
-  - scene: footage
-    big: NOT SICILY
-    pose: idle
-    say: The letters said the Allies would invade Greece and Sardinia. Not Sicily. Spanish officials passed copies to the Germans.
-  - scene: footage
-    big: MAJOR MARTIN
-    pose: cast
-    say: But Major William Martin never existed. British intelligence had dressed a dead man as an officer, and given him a fake life. Theatre tickets, bills, and love letters from a fiancée called Pam.
-  - scene: footage
-    big: SICILY
-    pose: point
-    say: Hitler sent troops to Greece. When the Allies landed in Sicily that summer, the defences were weaker than they could have been.
-  - scene: footage
-    big: GLYNDWR MICHAEL
-    pose: shrug
-    hold: 0.5
-    say: The dead man's real name stayed secret for decades. He was Glyndwr Michael, a poor Welshman. Today his grave bears both names. Follow for another tale from the wizard.
-- id: wizard-con-cardiff-giant
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GAME OF THE YEAR", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's official. Grand Theft Auto Six is Game of the Year at The Game Awards."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "8 AWARDS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "At the show in Los Angeles on December tenth, it won eight of the nine awards it was up for. It beat games like Resident Evil Requiem and 007 First Light."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO PC VERSION", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But there's a catch. GTA Six is only out on PlayStation Five and Xbox Series consoles. There's still no PC version."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TAKEN DOWN", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Some fans tried making their own unofficial PC versions. On December fifteenth, the publisher, Take-Two, asked GitHub to take down a dozen of them."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WAIT OR BUY?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So PC players will have to keep waiting. Would you buy a console for it, or wait? Follow for more news from the wizard."
+
+- id: wizard-news-internet-shutdown-hoax
   format: stickman
   style: whiteboard
   backdrop: tent
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: Farmers dug up a 10-foot stone giant. Crowds paid to see it. Then someone faked the fake 🧙
-  tags:
-  - history
-  - hoax
-  - cardiff giant
-  - barnum
-  - wizard
+  title: "A viral post said the internet would shut down in 42 hours. Here's what happened 🧙"
+  tags: [internet, viral, hoax, fact check, news]
+  sources:
+    - https://www.ibtimes.co.uk/viral-internet-shutdown-claim-service-outages-1838549
+    - https://journalarta.com/en/2026/12/15/fact-check-internet-shutting-down-42-hours-meta/
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Cardiff Giant 1869
-      x: 0.5
-      y: 0.37
-      w: 0.8
-      max_h: 0.36
-      cue: giant
-      label: Digging up the giant, 1869
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-      pose_at:
-        giant: point
-      point: 0.9
-    say: In eighteen sixty nine, men digging a well on a farm in Cardiff, New York, hit a stone foot. It belonged to a giant, three metres tall.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 50 CENTS A LOOK
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: A petrified man, people said! Thousands paid to see him.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: CARVED
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: In truth a man named George Hull had him carved from a block of gypsum, and buried him there a year earlier.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: P. T. Barnum portrait
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: P. T. Barnum
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: The showman P. T. Barnum tried to rent the giant. They refused. So Barnum made his own copy, and said theirs was the fake.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FAKE OF A FAKE
-      cue: 0.1
-      y: 0.36
-      size: 130
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: And the twist? Barnum's fake of a fake drew even bigger crowds. Would you have paid to see it? Follow for another tale from the wizard.
-- id: wizard-con-ponzi
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "42 HOURS", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "This month, a post on X went viral. In forty two hours, it said, the internet will shut down."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PANIC", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It spread fast. And then, strangely, things really did start going wrong."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "OUTAGES", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Around the same days, Microsoft's Azure cloud, Meta's apps, and a big bank in India all had outages. People started to wonder."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO EVIDENCE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But fact checkers found no evidence behind the post at all. The account gave no reason, and there was no sign the outages were linked."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL ONLINE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The deadline came and went. And you're watching this, so the internet survived. Did you see the post? Follow for more news from the wizard."
+
+- id: wizard-news-2016-trend
   format: stickman
   style: whiteboard
   backdrop: gameplay
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: This man's name became the word for a famous scam. He didn't even invent it 🧙
-  tags:
-  - history
-  - scams
-  - ponzi
-  - con artists
-  - wizard
+  title: "Why the whole internet spent 2026 pretending it was 2016 🧙"
+  tags: [2016, nostalgia, tiktok, trend, news]
+  sources:
+    - https://www.fastcompany.com/91476290/2026-is-the-new-2016-trend-meaning-why-tiktok
+    - https://www.nbcnews.com/pop-culture/pop-culture-news/2016-nostalgia-internet-instagram-celebrities-influencers-rcna254493
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: BOSTON, 1920
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen twenty, a man in Boston promised something amazing. Give him your money, and in forty five days you get half as much again.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Charles Ponzi
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: Charles Ponzi
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: His name was Charles Ponzi. He said he made it trading postal coupons between countries.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NEW MONEY
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Really, he paid early investors with money from newer ones. Crowds queued in the street to hand him cash. Millions of dollars.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: COLLAPSE
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Within months a newspaper dug in, and it all fell apart. Today we call this trick a Ponzi scheme.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NOT THE FIRST
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: But he wasn't the first. Forty years earlier, a woman named Sarah Howe ran the same trick in the same city. Follow for another tale from the wizard.
-- id: wizard3d-crown-jewels-blood
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A man stole England's crown, squashed it with a hammer, and the King rewarded him 🧙
-  tags:
-  - history
-  - heist
-  - crown jewels
-  - tower of london
-  - wizard
-  shots:
-  - scene: footage
-    big: '1671'
-    pose: point
-    say: In sixteen seventy one, a man dressed as a parson made friends with the old keeper of the Crown Jewels, at the Tower of London.
-  - scene: footage
-    picture:
-      search: Colonel Thomas Blood portrait
-    pose: idle
-    say: He was Colonel Thomas Blood. He even suggested his nephew marry the keeper's daughter. One morning he came back, with his gang.
-  - scene: footage
-    big: SQUASHED
-    pose: cast
-    say: They knocked the keeper down. Blood flattened the crown with a mallet to hide it under his cloak. Another man stuffed the royal orb down his trousers.
-  - scene: footage
-    big: CAUGHT
-    pose: point
-    say: The keeper's son came home just in time. Blood was caught near the gate. He refused to speak to anyone but the King himself.
-  - scene: footage
-    big: PARDONED
-    pose: shrug
-    hold: 0.5
-    say: And King Charles the Second pardoned him, and gave him land in Ireland. Why? Historians still argue. Would you have pardoned him? Follow for another tale from the wizard.
-- id: wizard-con-diamond-hoax
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2016", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "All year long, the internet has been obsessed with one year. Twenty sixteen."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE NEW 2016", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It started right at New Year. Twenty twenty six is the new twenty sixteen, people said. Exactly ten years later."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "+452%", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Everyone posted throwbacks. Old filters, Pokemon Go, Vine. TikTok said searches for twenty sixteen jumped over four hundred percent in the first week."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SIMPLER TIMES?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Why? Many say the internet felt simpler and more fun back then. Before AI content was everywhere."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WHAT DO YOU MISS?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Not everyone agrees. Plenty of people pointed out twenty sixteen had its bad side too. What do you miss most from twenty sixteen? Follow for more news from the wizard."
+
+- id: wizard-news-jayz-super-bowl
   format: stickman
   style: whiteboard
   backdrop: tent
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: Two men found a field covered in diamonds. Bankers and Tiffany's believed them 🧙
-  tags:
-  - history
-  - hoax
-  - diamonds
-  - wild west
-  - wizard
+  title: "Jay-Z is headlining the Super Bowl. His own company helps choose the performer 🧙"
+  tags: [jay-z, super bowl, halftime show, music, news]
+  sources:
+    - https://thescore.com/nfl/news/3636219/jay-z-to-headline-super-bowl-lxi-halftime-show
+    - https://abcnews4.com/news/entertainment/hip-hop-artist-jay-z-picks-himself-to-headline-super-bowl-lxi-halftime-show-february-14-inglewood-california-sofi-stadium-nfl-apple-music-roc-nation-entertainment-commissioner-roger-goodell
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: '1872'
-      cue: 0.1
-      y: 0.36
-      size: 220
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In eighteen seventy two, two prospectors walked into a San Francisco bank with a bag of uncut diamonds and rubies.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: A SECRET FIELD
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: They said they'd found a field in the wild West where gems lay in the dirt. Rich bankers took a look, and a New York jeweller valued the stones.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: $660,000
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Investors bought them out for a fortune. But the field had been seeded, with cheap gems bought in London.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Clarence King geologist
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: Clarence King
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: A young geologist, Clarence King, visited. Gems lay only where the soil was disturbed. One even had a jeweller's cut marks.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: A BANK
-      cue: 0.1
-      y: 0.36
-      size: 200
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: And the trickster Philip Arnold? He went home, paid a small settlement, and never saw jail. He even opened a bank. Follow for another tale from the wizard.
-- id: wizard-con-mary-toft
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SUPER BOWL LXI", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The next Super Bowl halftime show has its star. Jay-Z will headline, on February fourteenth, at SoFi Stadium near Los Angeles."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FIRST TIME", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Amazingly, it's his first time performing at a Super Bowl, after a career of nearly thirty years."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ROC NATION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "But here's the twist. Since twenty nineteen, his own company, Roc Nation, has helped the NFL choose the halftime performers."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HE PICKED HIMSELF?", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "So some headlines joked that Jay-Z picked himself. Roc Nation's deal with the NFL now runs until twenty twenty nine."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GUESTS?", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "No guests have been announced yet, but fans are already guessing Beyoncé. Who do you want to see join him? Follow for more news from the wizard."
+
+- id: wizard-news-year-in-search
   format: stickman
   style: whiteboard
   backdrop: gameplay
   narrator: wizard
-  series: WIZARD'S TALES
+  series: THE WIZARD'S NEWS
   day: 1
-  title: In 1726 a woman convinced the King's own doctor that she gave birth to rabbits 🧙
-  tags:
-  - history
-  - hoax
-  - medicine
-  - georgian england
-  - wizard
+  title: "Google revealed what America searched for in 2026. There's a catch 🧙"
+  tags: [google, year in search, trending, internet, news]
+  sources:
+    - https://blog.google/products-and-platforms/products/search/year-in-search-2026/
+    - https://www.fox5atlanta.com/news/google-year-search-2026-fifa-world-cup-dolly-parton-bad-bunny-top-most-searched-trends
   shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: GODALMING, 1726
-      cue: 0.1
-      y: 0.36
-      size: 130
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In seventeen twenty six, news spread from a small English town. A woman named Mary Toft was giving birth to rabbits.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: RABBITS?!
-      cue: 0.1
-      y: 0.36
-      size: 180
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Her local surgeon said he had delivered them himself. King George the First was so curious, he sent his own surgeon to look. That man believed it too.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Hogarth Cunicularii
-      x: 0.5
-      y: 0.37
-      w: 0.85
-      max_h: 0.36
-      cue: 0.1
-      label: Hogarth mocks the doctors
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Mary was brought to London to be watched day and night. Then a porter was caught sneaking a rabbit into her room.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: CONFESSED
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: Threatened with a painful operation, she confessed. The rabbits had been hidden and put in place.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NO MORE RABBIT
-      cue: 0.1
-      y: 0.36
-      size: 130
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: The royal surgeon's reputation was ruined. And for a while, it's said, Londoners lost their taste for rabbit stew. Follow for another tale from the wizard.
-- id: wizard3d-great-gold-robbery
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Thieves swapped gold for lead on a moving train. They were caught by a broken promise 🧙
-  tags:
-  - history
-  - heist
-  - train robbery
-  - victorian
-  - wizard
-  shots:
-  - scene: footage
-    big: '1855'
-    pose: point
-    say: In eighteen fifty five, a train left London with a fortune in gold, locked in iron safes, bound for Paris. Each safe needed two keys, kept in different places.
-  - scene: footage
-    big: WAX KEYS
-    pose: cast
-    say: A gang of thieves, with help from railway staff, secretly pressed the keys into wax and made copies.
-  - scene: footage
-    big: GOLD FOR LEAD
-    pose: point
-    say: On the moving train, in the guard's van, they opened the safes, took the gold, and filled them back up with lead shot, so the boxes weighed the same.
-  - scene: footage
-    big: NO CLUES
-    pose: idle
-    say: The theft was discovered in Paris. Police in two countries were baffled for a year.
-  - scene: footage
-    big: A BROKEN PROMISE
-    pose: shrug
-    hold: 0.5
-    say: Then the gang's leader, jailed for another crime, learned his partner had broken a promise to look after the woman and child he left behind. So he told the police everything. Follow for another tale from the wizard.
-- id: wizard-con-tichborne
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A butcher claimed to be a lost English lord. The lord's own mother said yes 🧙
-  tags:
-  - history
-  - impostors
-  - tichborne
-  - victorian
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Roger Tichborne photograph 1853
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: Roger Tichborne
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In eighteen fifty four, Roger Tichborne, heir to a rich English family, was lost at sea. His mother never believed he was dead.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: AUSTRALIA
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: She put adverts in newspapers around the world. Twelve years later, a butcher in Australia answered. He said he was Roger.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: IT'S HIM!
-      cue: 0.1
-      y: 0.36
-      size: 180
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: 'He was far heavier than Roger, and had forgotten the French that Roger spoke fluently. But when they met in Paris, his mother said: it''s him.'
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: ARTHUR ORTON
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: After she died, the family fought him in court. One of the longest trials in English history found he was really Arthur Orton, from London.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: STILL BELIEVED
-      cue: 0.1
-      y: 0.36
-      size: 130
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: He went to prison. Yet thousands still cheered for him. Would you have believed him? Follow for another tale from the wizard.
-- id: wizard-con-anna-anderson
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: For 60 years she said she was the lost Russian princess Anastasia. Then came the DNA 🧙
-  tags:
-  - history
-  - impostors
-  - anastasia
-  - romanov
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: BERLIN, 1920
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen twenty, a young woman with no papers was pulled from a canal in Berlin. In hospital, she made an amazing claim.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Grand Duchess Anastasia Nikolaevna 1914
-      x: 0.5
-      y: 0.37
-      w: 0.5
-      max_h: 0.36
-      cue: 0.1
-      label: Grand Duchess Anastasia
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: She was Anastasia, youngest daughter of the last Tsar of Russia, the only one to survive when her family was shot in nineteen eighteen.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: ANNA ANDERSON
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: As Anna Anderson, she fought for decades in court. Some of the Tsar's relatives believed her. Others called her a fraud.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: DNA, 1994
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: Ten years after her death, DNA tests gave the answer. She was not a Romanov. She was most likely a Polish factory worker named Franziska Schanzkowska.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FOUND, 2007
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: And the real Anastasia? Her remains were finally found in two thousand seven. Follow for another tale from the wizard.
-- id: wizard3d-feejee-mermaid
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Crowds paid to see a real mermaid in 1842. It was half a monkey 🧙
-  tags:
-  - history
-  - hoax
-  - barnum
-  - mermaid
-  - wizard
-  shots:
-  - scene: footage
-    big: NEW YORK, 1842
-    pose: point
-    say: In eighteen forty two, New York newspapers buzzed with news. A real mermaid had been caught near the Fiji Islands, and was coming to town.
-  - scene: footage
-    picture:
-      search: P. T. Barnum portrait
-    pose: idle
-    say: It went on show at the museum of the great showman P. T. Barnum. His posters showed a beautiful woman with a fish's tail.
-  - scene: footage
-    picture:
-      search: Feejee mermaid
-    pose: cast
-    say: What visitors actually saw was a small, dried, snarling thing. Experts later said it was the top half of a monkey, sewn onto the tail of a fish.
-  - scene: footage
-    big: SOLD OUT
-    pose: point
-    say: Did people mind? It didn't seem to matter. Crowds poured in, and Barnum's ticket sales soared.
-  - scene: footage
-    big: LOST
-    pose: shrug
-    hold: 0.5
-    say: And the mermaid? It's thought to have burned in one of Barnum's museum fires. Some say it still sits in a museum drawer. Would you have paid to see it? Follow for another tale from the wizard.
-- id: wizard-con-psalmanazar
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A man invented a whole country's language and customs, and fooled London for years 🧙
-  tags:
-  - history
-  - impostors
-  - hoax
-  - formosa
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: LONDON, 1703
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Around seventeen oh three, a strange young man arrived in London. He said he came from Formosa, the island we now call Taiwan.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: George Psalmanazar portrait
-      x: 0.5
-      y: 0.37
-      w: 0.55
-      max_h: 0.36
-      cue: 0.1
-      label: George Psalmanazar
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: Calling himself George Psalmanazar, he ate raw meat, slept sitting up, and told tales of his homeland. Few Europeans had ever been there.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Psalmanazar Formosan alphabet
-      x: 0.5
-      y: 0.37
-      w: 0.75
-      max_h: 0.36
-      cue: 0.1
-      label: His Formosan alphabet
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: He wrote a bestselling book about Formosa, with its own alphabet and language. He even taught it at Oxford. All of it was invented.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NEVER BEEN THERE
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: He had never been to Formosa. Doubts grew, and years later he admitted the whole thing.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: NAME UNKNOWN
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: He became a respected writer and a friend of Samuel Johnson. But his real name? Nobody knows it, even today. Follow for another tale from the wizard.
-- id: wizard-con-mechanical-turk
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A chess-playing robot beat players across Europe for 80 years. There was a man inside 🧙
-  tags:
-  - history
-  - hoax
-  - chess
-  - automaton
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: VIENNA, 1770
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In seventeen seventy, an inventor showed the Empress of Austria a machine. A life-sized figure in robes, sitting at a cabinet with a chessboard.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: CHECKMATE
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: The Turk, as it was called, played chess. And it won. It toured Europe and America for decades, and is said to have beaten Napoleon and Benjamin Franklin.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: CHEATING?
-      cue: 0.1
-      y: 0.36
-      size: 180
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: One story says Napoleon tried illegal moves to test it. The machine swept the pieces off the board.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Kempelen chess Turk automaton
-      x: 0.5
-      y: 0.37
-      w: 0.6
-      max_h: 0.36
-      cue: 0.1
-      label: How it really worked
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: The secret? A real chess master hid inside the cabinet, sliding around as the doors were opened to show the gears.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FIRE, 1854
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: The Turk burned in a museum fire in eighteen fifty four. Only then did its last owner's son reveal how it worked. Follow for another tale from the wizard.
-- id: wizard3d-lord-gordon-gordon
-  format: stickman
-  style: wizard3d
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A fake Scottish lord conned a ruthless tycoon, then almost started a fight with Canada 🧙
-  tags:
-  - history
-  - con artists
-  - impostors
-  - jay gould
-  - wizard
-  shots:
-  - scene: footage
-    big: '1871'
-    pose: point
-    say: In eighteen seventy one, a charming Scottish lord arrived in Minnesota. Lord Gordon-Gordon said he wanted to buy land for his tenants back home.
-  - scene: footage
-    big: WINED AND DINED
-    pose: idle
-    say: Railway bosses treated him like a king, with the best hotels, wine and gifts. He bought nothing at all.
-  - scene: footage
-    big: JAY GOULD
-    pose: cast
-    say: Then he moved on to New York, and met Jay Gould, one of America's richest, most ruthless men. The lord promised to help Gould. Gould handed over a fortune in shares.
-  - scene: footage
-    big: CANADA
-    pose: point
-    say: Gould soon smelled a rat and sued. The lord fled to Canada. So some angry Minnesota men crossed the border and kidnapped him.
-  - scene: footage
-    big: ARRESTED
-    pose: shrug
-    hold: 0.5
-    say: Canada arrested the kidnappers. Troops were readied, it's said, and two countries argued. The kidnappers came home as heroes. One later became a congressman. Follow for another tale from the wizard.
-- id: wizard-con-fox-sisters
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Two young sisters talked to ghosts and started a religion. Then one of them confessed 🧙
-  tags:
-  - history
-  - hoax
-  - spiritualism
-  - ghosts
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: '1848'
-      cue: 0.1
-      y: 0.36
-      size: 220
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In eighteen forty eight, in a small house in New York State, two young sisters, Maggie and Kate Fox, heard knocking in the night.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Fox sisters spiritualism
-      x: 0.5
-      y: 0.37
-      w: 0.75
-      max_h: 0.36
-      cue: 0.1
-      label: The Fox sisters
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: They said it was the spirit of a murdered man, and it rapped back answers to their questions. The sisters became famous mediums.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: SPIRITUALISM
-      cue: 0.1
-      y: 0.36
-      size: 140
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Their seances helped start a whole movement. Spiritualism. Millions came to believe the dead could talk.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: TOE JOINTS
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: Forty years later, Maggie went on stage and confessed. She made the knocks by cracking her toe joints. Then she showed the crowd.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: IN THE WALL
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: But in nineteen oh four, newspapers reported bones found inside a wall of the old house. Some say planted. Some say not. Follow for another tale from the wizard.
-- id: wizard-con-gardner-heist
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: Two fake police officers stole $500 million of art in 81 minutes. It was never found 🧙
-  tags:
-  - history
-  - heist
-  - art theft
-  - boston
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: BOSTON, 1990
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Early one morning in March nineteen ninety, two police officers knocked at the Isabella Stewart Gardner Museum in Boston.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FAKE POLICE
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: The guard let them in. But they weren't police. They tied up the guards, and spent eighty one minutes inside.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    pictures:
-    - image:
-        search: Vermeer The Concert
-      x: 0.5
-      y: 0.37
-      w: 0.6
-      max_h: 0.36
-      cue: 0.1
-      label: Vermeer, The Concert
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: They took thirteen works, including a Vermeer and Rembrandt's only seascape. Together worth around half a billion dollars.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: $10 MILLION
-      cue: 0.1
-      y: 0.36
-      size: 160
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: Decades later, not one piece has been found. The museum still offers a ten million dollar reward.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: EMPTY FRAMES
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: And on the walls, the empty frames still hang, waiting for the paintings to come home. Where do you think they are? Follow for another tale from the wizard.
-- id: wizard-con-hitler-diaries
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: WIZARD'S TALES
-  day: 1
-  title: A magazine paid millions for Hitler's secret diaries. Even the initials were wrong 🧙
-  tags:
-  - history
-  - forgery
-  - hoax
-  - journalism
-  - wizard
-  shots:
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: '1983'
-      cue: 0.1
-      y: 0.36
-      size: 220
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: In nineteen eighty three, a German magazine announced the scoop of the century. Adolf Hitler's secret diaries, sixty volumes, hidden for decades.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 9 MILLION MARKS
-      cue: 0.1
-      y: 0.36
-      size: 120
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: cast
-      spell: true
-    say: It had paid over nine million marks for them. A famous historian even said they looked real.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 2 WEEKS
-      cue: 0.1
-      y: 0.36
-      size: 190
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: point
-      point: 0.9
-    say: Within two weeks, scientists tested the paper and glue. They contained materials made after the war. The diaries were fake.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: FH, NOT AH
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: idle
-    say: The forger, Konrad Kujau, had even stuck the wrong initials on a cover, it's said. An old-style F, instead of A.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: REAL FAKES
-      cue: 0.1
-      y: 0.36
-      size: 170
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
-      pose: shrug
-    hold: 0.5
-    say: After prison, Kujau became a celebrity. He sold his paintings as genuine Kujau fakes. Follow for another tale from the wizard.
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YEAR IN SEARCH", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Google has revealed what America searched for in twenty twenty six. And number one was the FIFA World Cup."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAD BUNNY", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In music, Bad Bunny was the top trending musician. Three of his songs were among the world's top ten trending songs."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DOT CAKE", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "In movies, people searched for The Odyssey and Toy Story Five. And the most viral food? Dot cake, followed by Japanese cheesecake."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE CATCH", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But here's the catch. These lists aren't the most searched things. They're the searches that jumped the most compared to normal."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WEATHER", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Everyday searches like the weather are always huge, so they rarely trend. What did you search most this year? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
