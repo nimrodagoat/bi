@@ -1,0 +1,63 @@
+# WIZARD'S TALES 3D, batch 4 (daily routine, Dec 23): showmen and swindlers.
+# `style: wizard3d`, rendered ahead of time by the "Make 3D" workflow.
+- id: wizard3d-feejee-mermaid
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "Crowds paid to see a real mermaid in 1842. It was half a monkey 🧙"
+  tags: [history, hoax, barnum, mermaid, wizard]
+  shots:
+    - scene: footage
+      big: "NEW YORK, 1842"
+      pose: point
+      say: "In eighteen forty two, New York newspapers buzzed with news. A real mermaid had been caught near the Fiji Islands, and was coming to town."
+    - scene: footage
+      picture: {search: "P. T. Barnum portrait"}
+      pose: idle
+      say: "It went on show at the museum of the great showman P. T. Barnum. His posters showed a beautiful woman with a fish's tail."
+    - scene: footage
+      picture: {search: "Feejee mermaid"}
+      pose: cast
+      say: "What visitors actually saw was a small, dried, snarling thing. Experts later said it was the top half of a monkey, sewn onto the tail of a fish."
+    - scene: footage
+      big: "SOLD OUT"
+      pose: point
+      say: "Did people mind? It didn't seem to matter. Crowds poured in, and Barnum's ticket sales soared."
+    - scene: footage
+      big: "LOST"
+      pose: shrug
+      hold: 0.5
+      say: "And the mermaid? It's thought to have burned in one of Barnum's museum fires. Some say it still sits in a museum drawer. Would you have paid to see it? Follow for another tale from the wizard."
+
+- id: wizard3d-lord-gordon-gordon
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: "A fake Scottish lord conned a ruthless tycoon, then almost started a fight with Canada 🧙"
+  tags: [history, con artists, impostors, jay gould, wizard]
+  shots:
+    - scene: footage
+      big: "1871"
+      pose: point
+      say: "In eighteen seventy one, a charming Scottish lord arrived in Minnesota. Lord Gordon-Gordon said he wanted to buy land for his tenants back home."
+    - scene: footage
+      big: "WINED AND DINED"
+      pose: idle
+      say: "Railway bosses treated him like a king, with the best hotels, wine and gifts. He bought nothing at all."
+    - scene: footage
+      picture: {search: "Jay Gould portrait"}
+      pose: cast
+      say: "Then he moved on to New York, and met Jay Gould, one of America's richest, most ruthless men. The lord promised to help Gould. Gould handed over a fortune in shares."
+    - scene: footage
+      big: "CANADA"
+      pose: point
+      say: "Gould soon smelled a rat and sued. The lord fled to Canada. So some angry Minnesota men crossed the border and kidnapped him."
+    - scene: footage
+      big: "ARRESTED"
+      pose: shrug
+      hold: 0.5
+      say: "Canada arrested the kidnappers. Troops were readied, it's said, and two countries argued. The kidnappers came home as heroes. One later became a congressman. Follow for another tale from the wizard."

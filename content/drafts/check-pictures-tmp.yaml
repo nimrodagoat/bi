@@ -1,0 +1,543 @@
+- id: wizard-con-mechanical-turk
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A chess-playing robot beat players across Europe for 80 years. There was
+    a man inside 🧙
+  tags:
+  - history
+  - hoax
+  - chess
+  - automaton
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: The Turk chess automaton engraving
+      x: 0.5
+      y: 0.37
+      w: 0.8
+      max_h: 0.36
+      cue: machine
+      label: The Turk, 1770
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+      pose_at:
+        machine: point
+      point: 0.9
+    say: In seventeen seventy, an inventor showed the Empress of Austria a machine.
+      A life-sized figure in robes, sitting at a cabinet with a chessboard.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CHECKMATE
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The Turk, as it was called, played chess. And it won. It toured Europe and
+      America for decades, and is said to have beaten Napoleon and Benjamin Franklin.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CHEATING?
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: One story says Napoleon tried illegal moves to test it. The machine swept
+      the pieces off the board.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: A HIDDEN MAN
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: The secret? A real chess master hid inside the cabinet, sliding around as
+      the doors were opened to show the gears.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FIRE, 1854
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The Turk burned in a museum fire in eighteen fifty four. Only then did its
+      last owner's son reveal how it worked. Follow for another tale from the wizard.
+- id: wizard-con-fox-sisters
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: Two young sisters talked to ghosts and started a religion. Then one of them
+    confessed 🧙
+  tags:
+  - history
+  - hoax
+  - spiritualism
+  - ghosts
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '1848'
+      cue: 0.1
+      y: 0.36
+      size: 220
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In eighteen forty eight, in a small house in New York State, two young sisters,
+      Maggie and Kate Fox, heard knocking in the night.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Fox sisters spiritualism
+      x: 0.5
+      y: 0.37
+      w: 0.75
+      max_h: 0.36
+      cue: 0.1
+      label: The Fox sisters
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: They said it was the spirit of a murdered man, and it rapped back answers
+      to their questions. The sisters became famous mediums.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: SPIRITUALISM
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Their seances helped start a whole movement. Spiritualism. Millions came
+      to believe the dead could talk.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TOE JOINTS
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Forty years later, Maggie went on stage and confessed. She made the knocks
+      by cracking her toe joints. Then she showed the crowd.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: IN THE WALL
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: But in nineteen oh four, newspapers reported bones found inside a wall of
+      the old house. Some say planted. Some say not. Follow for another tale from
+      the wizard.
+- id: wizard-con-gardner-heist
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: Two fake police officers stole $500 million of art in 81 minutes. It was
+    never found 🧙
+  tags:
+  - history
+  - heist
+  - art theft
+  - boston
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BOSTON, 1990
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Early one morning in March nineteen ninety, two police officers knocked at
+      the Isabella Stewart Gardner Museum in Boston.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FAKE POLICE
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The guard let them in. But they weren't police. They tied up the guards,
+      and spent eighty one minutes inside.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Vermeer The Concert
+      x: 0.5
+      y: 0.37
+      w: 0.6
+      max_h: 0.36
+      cue: 0.1
+      label: Vermeer, The Concert
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: They took thirteen works, including a Vermeer and Rembrandt's only seascape.
+      Together worth around half a billion dollars.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $10 MILLION
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Decades later, not one piece has been found. The museum still offers a ten
+      million dollar reward.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: EMPTY FRAMES
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And on the walls, the empty frames still hang, waiting for the paintings
+      to come home. Where do you think they are? Follow for another tale from the
+      wizard.
+- id: wizard-con-hitler-diaries
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A magazine paid millions for Hitler's secret diaries. Even the initials were
+    wrong 🧙
+  tags:
+  - history
+  - forgery
+  - hoax
+  - journalism
+  - wizard
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '1983'
+      cue: 0.1
+      y: 0.36
+      size: 220
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In nineteen eighty three, a German magazine announced the scoop of the century.
+      Adolf Hitler's secret diaries, sixty volumes, hidden for decades.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 9 MILLION MARKS
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: It had paid over nine million marks for them. A famous historian even said
+      they looked real.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 2 WEEKS
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Within two weeks, scientists tested the paper and glue. They contained materials
+      made after the war. The diaries were fake.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FH, NOT AH
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: The forger, Konrad Kujau, had even stuck the wrong initials on a cover, it's
+      said. An old-style F, instead of A.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: REAL FAKES
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: After prison, Kujau became a celebrity. He sold his paintings as genuine
+      Kujau fakes. Follow for another tale from the wizard.
+- id: wizard3d-feejee-mermaid
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: Crowds paid to see a real mermaid in 1842. It was half a monkey 🧙
+  tags:
+  - history
+  - hoax
+  - barnum
+  - mermaid
+  - wizard
+  shots:
+  - scene: footage
+    big: NEW YORK, 1842
+    pose: point
+    say: In eighteen forty two, New York newspapers buzzed with news. A real mermaid
+      had been caught near the Fiji Islands, and was coming to town.
+  - scene: footage
+    picture:
+      search: P. T. Barnum portrait
+    pose: idle
+    say: It went on show at the museum of the great showman P. T. Barnum. His posters
+      showed a beautiful woman with a fish's tail.
+  - scene: footage
+    picture:
+      search: Feejee mermaid
+    pose: cast
+    say: What visitors actually saw was a small, dried, snarling thing. Experts later
+      said it was the top half of a monkey, sewn onto the tail of a fish.
+  - scene: footage
+    big: SOLD OUT
+    pose: point
+    say: Did people mind? It didn't seem to matter. Crowds poured in, and Barnum's
+      ticket sales soared.
+  - scene: footage
+    big: LOST
+    pose: shrug
+    hold: 0.5
+    say: And the mermaid? It's thought to have burned in one of Barnum's museum fires.
+      Some say it still sits in a museum drawer. Would you have paid to see it? Follow
+      for another tale from the wizard.
+- id: wizard3d-lord-gordon-gordon
+  format: stickman
+  style: wizard3d
+  narrator: wizard
+  series: WIZARD'S TALES
+  day: 1
+  title: A fake Scottish lord conned a ruthless tycoon, then almost started a fight
+    with Canada 🧙
+  tags:
+  - history
+  - con artists
+  - impostors
+  - jay gould
+  - wizard
+  shots:
+  - scene: footage
+    big: '1871'
+    pose: point
+    say: In eighteen seventy one, a charming Scottish lord arrived in Minnesota. Lord
+      Gordon-Gordon said he wanted to buy land for his tenants back home.
+  - scene: footage
+    big: WINED AND DINED
+    pose: idle
+    say: Railway bosses treated him like a king, with the best hotels, wine and gifts.
+      He bought nothing at all.
+  - scene: footage
+    picture:
+      search: Jay Gould portrait
+    pose: cast
+    say: Then he moved on to New York, and met Jay Gould, one of America's richest,
+      most ruthless men. The lord promised to help Gould. Gould handed over a fortune
+      in shares.
+  - scene: footage
+    big: CANADA
+    pose: point
+    say: Gould soon smelled a rat and sued. The lord fled to Canada. So some angry
+      Minnesota men crossed the border and kidnapped him.
+  - scene: footage
+    big: ARRESTED
+    pose: shrug
+    hold: 0.5
+    say: Canada arrested the kidnappers. Troops were readied, it's said, and two countries
+      argued. The kidnappers came home as heroes. One later became a congressman.
+      Follow for another tale from the wizard.
