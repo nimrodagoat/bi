@@ -15,6 +15,46 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
+- id: wizard-news-nfl-christmas-netflix
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Christmas Day football is on Netflix again. Here's what's happening 🧙"
+  tags: [nfl, netflix, christmas, football, news]
+  sources:
+    - https://cbssports.com/nfl/news/2026-nfl-christmas-games-schedule-matchups-tv-channels
+    - https://www.netflix.com/tudum/articles/nfl-games-on-netflix
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CHRISTMAS DAY", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Hark! For the third Christmas in a row, NFL football is streaming on Netflix."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PACKERS AT BEARS", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "First up, at one in the afternoon Eastern time, the Green Bay Packers visit the Chicago Bears. One of the oldest rivalries in the sport."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BILLS AT BRONCOS", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Then at four thirty, the Buffalo Bills take on the Denver Broncos. The night game, Rams at Seahawks, is on Fox."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BEYONCÉ, SNOOP", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Netflix's Christmas halftime shows have been huge. Beyoncé performed the first one, in twenty twenty four. Last year it was Snoop Dogg."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FROM DVDs", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Not bad for a company that started out mailing DVDs. Which game are you watching? Follow for more news from the wizard."
+
 - id: wizard-news-2016-trend
   format: stickman
   style: whiteboard
@@ -336,6 +376,168 @@
       pose: shrug
     hold: 0.5
     say: Everyday searches like the weather are always huge, so they rarely trend. What did you search most this year? Follow for more news from the wizard.
+- id: wizard-news-zelda-trailer
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The first trailer for the live-action Zelda movie is here 🧙"
+  tags: [zelda, nintendo, movie trailer, link, news]
+  sources:
+    - https://abcnews.com/culture/story/legend-zelda-life-1st-trailer-highly-anticipated-film/?id=139122385
+    - https://www.gamesradar.com/entertainment/live-action-movies/the-legend-of-zelda-movie-trailer/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ZELDA", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's finally real. Nintendo and Sony have shown the first trailer for the live-action Legend of Zelda movie."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HYRULE FIELD", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It opens with Link and Zelda riding across Hyrule Field, with Hyrule Castle rising behind them. Their quest? The Triforce."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LINK & ZELDA", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Benjamin Evan Ainsworth plays Link, and Bo Bragason is Princess Zelda. The trailer also revealed who plays Ganondorf."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MIYAMOTO", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Wes Ball directs. And co-producing is Shigeru Miyamoto, the man who created Zelda in the first place."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "40 YEARS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The first Zelda game came out in nineteen eighty six. It took forty years to reach the big screen. It's due in cinemas next spring. Will you watch it? Follow for more news from the wizard."
+
+- id: wizard-news-halo-warcraft
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "A Halo movie and a Warcraft TV show are coming, from the team behind Fallout 🧙"
+  tags: [halo, warcraft, xbox, skydance, news]
+  sources:
+    - https://www.gematsu.com/2026/12/xbox-expands-partnership-with-skydance-to-develop-halo-film-warcraft-tv-series
+    - https://wccftech.com/halo-movie-warcraft-tv-series-skydance-jonathan-nolan/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HALO: THE MOVIE", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Xbox just made two big announcements. Halo is getting its first ever movie for cinemas."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WARCRAFT TV", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "And World of Warcraft's world is getting a TV series. Both come from a bigger deal between Xbox and the studio Skydance."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Jonathan Nolan Lisa Joy"}, x: 0.5, y: 0.37, w: 0.7, max_h: 0.36, cue: 0.1, label: "Jonathan Nolan and Lisa Joy"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The Warcraft show is produced by Jonathan Nolan and Lisa Joy. Their company also made the hit Fallout series."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO CAST YET", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But don't get too excited yet. There's no director, no cast and no release date for either one."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SECOND CHANCE", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And it's a second try for both. Halo had a TV show that was cancelled, and Warcraft had a movie back in twenty sixteen. Which one are you hyped for? Follow for more news from the wizard."
+
+- id: wizard-news-007-sequel
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "007 First Light sold 5 million copies. Now James Bond is coming back 🧙"
+  tags: [007 first light, james bond, io interactive, gaming, news]
+  sources:
+    - https://www.thewrap.com/culture-lifestyle/culture/james-bond-007-first-light-video-game-sequel-ioi-amazon/
+    - https://www.gematsu.com/2026/12/007-first-light-sequel-in-development
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "007", cue: 0.1, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "James Bond will return. A sequel to the game 007 First Light is officially in the works."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "5 MILLION", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The announcement came right after First Light passed five million copies sold. It was even up for Game of the Year."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HITMAN MAKERS", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's being made by IO Interactive, the studio behind Hitman, together with Amazon MGM Studios, who now own James Bond."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PLOT TWIST", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The twist? Back in June, an Amazon boss suggested Amazon might take over future Bond games. Now IO Interactive is making the sequel after all."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SWITCH 2 NEXT", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "No release date yet. But First Light itself comes to Switch Two in March. Would you play as Bond again? Follow for more news from the wizard."
+
+- id: wizard-news-diana-dress
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Princess Diana's 'revenge dress' sold for $7.2 million. In 1997 it went for $65,000 🧙"
+  tags: [princess diana, revenge dress, auction, fashion, news]
+  sources:
+    - https://www.scmp.com/news/world/europe/article/3377487/princess-dianas-iconic-revenge-dress-sells-us72-million-auction
+    - https://www.adn.com/nation-world/2026/12/09/princess-dianas-iconic-black-revenge-dress-sells-at-auction-for-72-million/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$7.2 MILLION", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A single black dress just sold for about seven point two million dollars. It belonged to Princess Diana."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      pictures:
+        - {image: {search: "Diana, Princess of Wales 1997"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Princess Diana"}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "She wore it in nineteen ninety four, on the night a TV interview aired in which Prince Charles admitted to an affair. The press called it the revenge dress."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SOTHEBY'S", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "This month it went under the hammer at Sotheby's in New York. The buyer's name hasn't been revealed."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MARILYN'S RECORD", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Reports call it a record for a dress at auction, beating a famous Marilyn Monroe gown sold in twenty sixteen."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$65,000", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? When it was last sold, in nineteen ninety seven, it went for around sixty five thousand dollars. Would you pay that much for a dress? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
