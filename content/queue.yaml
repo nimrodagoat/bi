@@ -15,48 +15,6 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-news-mariah-number-one
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "A song from 1994 is the number one song in America. Again 🧙"
-  tags: [mariah carey, christmas, billboard, music, news]
-  sources:
-    - https://www.guinnessworldrecords.com/world-records/472589-most-weeks-at-no-1-in-the-usa-single
-    - https://www.rova.nz/articles/mariah-carey-notches-25-weeks-at-no-1-with-all-i-want-for-christmas
-    - https://www.wafb.com/2026/12/07/mariah-is-choosin-christmas-not-texas/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NUMBER ONE", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Merry Christmas! And guess which song is number one in America? Yes. Again."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Mariah Carey performing"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Mariah Carey"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Mariah Carey's All I Want for Christmas Is You is back on top of the Billboard Hot One Hundred."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WORLD RECORD", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "It now has more weeks at number one than any song in history. Guinness gave it the record last year, and it keeps adding more."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "25 WEEKS?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Mariah herself says it's now twenty five weeks in total. Every one of them in December or January."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FROM 1994", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The twist? The song came out in nineteen ninety four. It's older than most of the people streaming it. Is it your favourite Christmas song? Follow for more news from the wizard."
-
 - id: wizard-news-jumanji-open-world
   format: stickman
   style: whiteboard
@@ -64,39 +22,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Jumanji 3 opens on Christmas Day, right in Avengers: Doomsday's way 🧙"
-  tags: [jumanji open world, box office, dwayne johnson, movies, news]
+  title: 'Jumanji 3 opens on Christmas Day, right in Avengers: Doomsday''s way 🧙'
+  tags:
+  - jumanji open world
+  - box office
+  - dwayne johnson
+  - movies
+  - news
   sources:
-    - https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/
-    - https://www.koimoi.com/box-office/jumanji-open-world-north-america-box-office-can-it-break-into-the-top-5-biggest-domestic-debuts-of-2026/
+  - https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/
+  - https://www.koimoi.com/box-office/jumanji-open-world-north-america-box-office-can-it-break-into-the-top-5-biggest-domestic-debuts-of-2026/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "JUMANJI", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Today, a new challenger enters the box office. Jumanji Open World opens in cinemas on Christmas Day."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE ROCK", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "It's the third film in the modern Jumanji series, with Dwayne Johnson and the gang pulled back into the game once again."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$50-70M?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Box office trackers expect somewhere around fifty to seventy million dollars in its first weekend. That could be the series' best start ever."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DOOMSDAY", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "But there's a giant in the way. Avengers Doomsday, in its second weekend, is forecast to make more than twice that."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SUNDAY", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "We'll know the real numbers on Sunday. Which one are you seeing this weekend? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: JUMANJI
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Today, a new challenger enters the box office. Jumanji Open World opens in cinemas on Christmas Day.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE ROCK
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: It's the third film in the modern Jumanji series, with Dwayne Johnson and the gang pulled back into the game once again.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $50-70M?
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Box office trackers expect somewhere around fifty to seventy million dollars in its first weekend. That could be the series' best start ever.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DOOMSDAY
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: But there's a giant in the way. Avengers Doomsday, in its second weekend, is forecast to make more than twice that.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: SUNDAY
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: We'll know the real numbers on Sunday. Which one are you seeing this weekend? Follow for more news from the wizard.
 - id: wizard-news-007-sequel
   format: stickman
   style: whiteboard
@@ -322,40 +347,107 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Critics gave Avengers: Doomsday Marvel's worst score. Fans disagree 🧙"
-  tags: [avengers doomsday, rotten tomatoes, cinemascore, marvel, news]
+  title: 'Critics gave Avengers: Doomsday Marvel''s worst score. Fans disagree 🧙'
+  tags:
+  - avengers doomsday
+  - rotten tomatoes
+  - cinemascore
+  - marvel
+  - news
   sources:
-    - https://www.ibtimes.co.uk/avengers-doomsday-franchise-low-cinemascore-1839757
-    - https://www.khaleejtimes.com/avengers-doomsday-audience-score-critics-rotten-tomatoes
-    - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-cinemascore-revealed-and-it-could-spell-trouble-for-latest-mcu-movie-a231590
+  - https://www.ibtimes.co.uk/avengers-doomsday-franchise-low-cinemascore-1839757
+  - https://www.khaleejtimes.com/avengers-doomsday-audience-score-critics-rotten-tomatoes
+  - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsdays-cinemascore-revealed-and-it-could-spell-trouble-for-latest-mcu-movie-a231590
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "RECORD... AND?", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Avengers Doomsday broke the box office record. But not everyone loved it."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CRITICS: ~40%", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "On Rotten Tomatoes, only around forty percent of critics gave it a good review. Reports say that's the lowest of any Marvel Cinematic Universe film."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FANS: ~84%", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Fans, though, were much kinder. The audience score sits around eighty four percent."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CINEMASCORE: B", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "But there's a catch. Opening night audiences polled by CinemaScore gave it a B. Every Avengers film for fourteen years had scored an A or better."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "YOUR VERDICT?", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So who's right, the critics or the fans? If you've seen it, give it a score in the comments. Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: RECORD... AND?
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Avengers Doomsday broke the box office record. But not everyone loved it.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'CRITICS: ~40%'
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: On Rotten Tomatoes, only around forty percent of critics gave it a good review. Reports say that's the lowest of any Marvel Cinematic Universe film.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'FANS: ~84%'
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Fans, though, were much kinder. The audience score sits around eighty four percent.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'CINEMASCORE: B'
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: But there's a catch. Opening night audiences polled by CinemaScore gave it a B. Every Avengers film for fourteen years had scored an A or better.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: YOUR VERDICT?
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So who's right, the critics or the fans? If you've seen it, give it a score in the comments. Follow for more news from the wizard.
 - id: wizard-news-fortnite-winterfest
   format: stickman
   style: whiteboard
@@ -363,39 +455,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Fortnite is giving out 14 free Christmas presents. Here's the trick 🧙"
-  tags: [fortnite, winterfest, epic games, gaming, news]
+  title: Fortnite is giving out 14 free Christmas presents. Here's the trick 🧙
+  tags:
+  - fortnite
+  - winterfest
+  - epic games
+  - gaming
+  - news
   sources:
-    - https://www.cgmagonline.com/news/fortnite-winterfest-2026/
-    - https://comicbook.com/gaming/news/fortnite-winterfest-2026-presents-free/
+  - https://www.cgmagonline.com/news/fortnite-winterfest-2026/
+  - https://comicbook.com/gaming/news/fortnite-winterfest-2026-presents-free/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WINTERFEST", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Fortnite players, it's Winterfest time. The yearly holiday event is live right now."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "14 PRESENTS", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "There are fourteen free presents waiting in the cosy cabin. You can open one each day, and they include sprays, a contrail and a Jam Track."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FAMILY GUY", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "This year's event also comes with a surprise guest. A Family Guy crossover, right in the middle of the snow."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "UNTIL JAN 8", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Winterfest started on December seventeenth and runs until January eighth. That's more days than there are presents."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE TRICK", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So here's the trick. You can skip a few days, be with your family, and still collect every present. Have you opened yours yet? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: WINTERFEST
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Fortnite players, it's Winterfest time. The yearly holiday event is live right now.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 14 PRESENTS
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: There are fourteen free presents waiting in the cosy cabin. You can open one each day, and they include sprays, a contrail and a Jam Track.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FAMILY GUY
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: This year's event also comes with a surprise guest. A Family Guy crossover, right in the middle of the snow.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: UNTIL JAN 8
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Winterfest started on December seventeenth and runs until January eighth. That's more days than there are presents.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE TRICK
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So here's the trick. You can skip a few days, be with your family, and still collect every present. Have you opened yours yet? Follow for more news from the wizard.
 - id: wizard-news-baby-shark-views
   format: stickman
   style: whiteboard
@@ -403,39 +562,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "The most-watched video on YouTube isn't a music star. It's Baby Shark 🧙"
-  tags: [youtube, baby shark, records, viral, news]
+  title: The most-watched video on YouTube isn't a music star. It's Baby Shark 🧙
+  tags:
+  - youtube
+  - baby shark
+  - records
+  - viral
+  - news
   sources:
-    - https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online
-    - https://blog.youtube/culture-and-trends/baby-shark/
+  - https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online
+  - https://blog.youtube/culture-and-trends/baby-shark/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "#1 ON YOUTUBE", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "What's the most watched video in the history of YouTube? Not a pop star. Not a movie trailer."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BABY SHARK", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "It's Baby Shark Dance, by Pinkfong. It took the top spot back in twenty twenty, and nothing has caught it since."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "16,600,000,000+", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Guinness counted more than sixteen and a half billion views this February. Some trackers now put it past seventeen billion. That's twice the number of people on Earth."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DESPACITO?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "The giant hit Despacito used to hold the crown. Now, reportedly, another kids' song, Cocomelon's Wheels on the Bus, has passed it too."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DOO DOO DOO", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So the real rulers of YouTube are toddlers. How many of those views were you? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '#1 ON YOUTUBE'
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: What's the most watched video in the history of YouTube? Not a pop star. Not a movie trailer.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BABY SHARK
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: It's Baby Shark Dance, by Pinkfong. It took the top spot back in twenty twenty, and nothing has caught it since.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 16,600,000,000+
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Guinness counted more than sixteen and a half billion views this February. Some trackers now put it past seventeen billion. That's twice the number of people on Earth.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DESPACITO?
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: The giant hit Despacito used to hold the crown. Now, reportedly, another kids' song, Cocomelon's Wheels on the Bus, has passed it too.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DOO DOO DOO
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So the real rulers of YouTube are toddlers. How many of those views were you? Follow for more news from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
