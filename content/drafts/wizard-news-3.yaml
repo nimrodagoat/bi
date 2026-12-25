@@ -61,10 +61,9 @@
       say: "Today, a new challenger enters the box office. Jumanji Open World opens in cinemas on Christmas Day."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Dwayne Johnson 2023"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Dwayne Johnson"}
+      big: {text: "THE ROCK", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "It's the third film in the modern Jumanji series, with Dwayne Johnson back in the game."
+      say: "It's the third film in the modern Jumanji series, with Dwayne Johnson and the gang pulled back into the game once again."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "$50-70M?", cue: 0.1, y: 0.36, size: 180}
@@ -150,12 +149,12 @@
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "FAMILY GUY", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "This year's event also comes with a Family Guy crossover."
+      say: "This year's event also comes with a surprise guest. A Family Guy crossover, right in the middle of the snow."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "UNTIL JAN 8", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Winterfest runs until January eighth. That's more days than there are presents."
+      say: "Winterfest started on December seventeenth and runs until January eighth. That's more days than there are presents."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "THE TRICK", cue: 0.1, y: 0.36, size: 180}
