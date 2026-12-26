@@ -140,15 +140,14 @@
       say: "Awards season is here. The Golden Globe nominations are out, and one film is way out in front."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Christopher Nolan 2023"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Christopher Nolan"}
+      big: {text: "NOLAN: 9", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
       say: "Christopher Nolan's The Odyssey earned nine nominations, including Best Director for Nolan and Best Actor for Matt Damon."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "BEEF: 5", cue: 0.1, y: 0.36, size: 190}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "On the TV side, the Netflix series Beef leads with five nominations."
+      say: "On the TV side, the Netflix anthology series Beef leads the pack with five nominations."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "RECORD: 11", cue: 0.1, y: 0.36, size: 180}
@@ -233,7 +232,7 @@
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "NO-BAKE", cue: 0.1, y: 0.36, size: 200}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "In the kitchen, TikTok predicted the season of no-bake desserts. Less oven, more eating."
+      say: "In the kitchen, TikTok predicted this would be the season of no-bake desserts. Less time at the oven, more time eating."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "YOUR TREE?", cue: 0.1, y: 0.36, size: 180}

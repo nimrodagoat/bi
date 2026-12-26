@@ -122,6 +122,247 @@
       pose: shrug
     hold: 0.5
     say: So the real rulers of YouTube are toddlers. How many of those views were you? Follow for more news from the wizard.
+- id: wizard-news-steam-winter-sale
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The Steam Winter Sale is live. Here's what you need to know before it ends 🧙"
+  tags: [steam, winter sale, pc gaming, deals, news]
+  sources:
+    - https://www.pcgamer.com/games/steam-winter-sale-2026-live/
+    - https://www.player.one/steam-winter-sale-2026-starts-december-17-discounts-steam-awards-voting-164873
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WINTER SALE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "PC gamers, guard your wallets. The Steam Winter Sale is live right now."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "UP TO 90% OFF", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Thousands of games are discounted, some by as much as ninety percent. That includes big releases from this year, and lots of older favourites."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STEAM AWARDS", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "While you shop, you can also vote in the Steam Awards. Voting closes on January second."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STEAM REPLAY", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And Valve has released Steam Replay twenty twenty six. It shows how you spent your year of gaming. Be warned, the hours might shock you."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ENDS JAN 4", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The sale ends on January fourth. Last year's winter sale helped push Steam to a record number of players online. What are you buying? Follow for more news from the wizard."
+
+- id: wizard-news-doctor-who-no-christmas
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Christmas came and went. There was no Doctor Who. Here's why 🧙"
+  tags: [doctor who, bbc, christmas special, tv, news]
+  sources:
+    - https://www.avclub.com/doctor-who-christmas-special-2026-cancelled
+    - https://gizmodo.com/doctor-who-2026-christmas-special-canceled-russell-t-davies-exits-series-2000770017
+    - https://www.gamesradar.com/entertainment/sci-fi-shows/disney-is-no-longer-teaming-up-with-the-bbc-for-doctor-who-as-a-new-christmas-special-is-confirmed-for-2026/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO DOCTOR WHO?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Did you notice something missing on Christmas Day? For many fans, Christmas means a Doctor Who special. This year, there wasn't one."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PROMISED", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Last year, the BBC said Doctor Who would be back at Christmas twenty twenty six, with a special episode written by Russell T Davies."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DISNEY+ LEFT", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "That came after Disney Plus ended its partnership with the BBC on the show. Then, in June, the BBC confirmed there would be no Christmas special after all."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEVER EXISTED?", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The twist? According to reports, Davies said the special never really existed, and no script was ever finished."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WHAT NEXT?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So what's next for the Doctor? Nobody has said yet. Did you miss it this Christmas? Follow for more news from the wizard."
+
+- id: wizard-news-spider-verse-trailer
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The new Spider-Verse trailer just broke an all-time record 🧙"
+  tags: [spider-verse, spider-man, trailer, animation, news]
+  sources:
+    - https://www.laughingplace.com/disney-merchandise/beyond-spider-verse-trailer-record/
+    - https://comicbookmovie.com/spider_man/into-the-spider_verse/spider-man-beyond-the-spider-verse-trailer-just-broke-a-huge-all-time-record-for-an-animated-movie-a231411
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPIDER-VERSE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The first trailer for Spider-Man Beyond the Spider-Verse is out, and it just made history."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "272 MILLION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It was watched around two hundred and seventy two million times in its first twenty four hours. The biggest launch ever for an animated movie trailer."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BYE, MOANA", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It beat the old record holder, Moana Two, by about a hundred million views."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JUNE 18, 2027", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The movie picks up the story of Miles Morales right where Across the Spider-Verse left off. It's due in cinemas on June eighteenth, twenty twenty seven."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPIDER-MAN x2", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The twist? The all-time trailer record belongs to Spider-Man too. Brand New Day, with over seven hundred million views. Spidey rules the internet. Follow for more news from the wizard."
+
+- id: wizard-news-golden-globes-noms
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Christopher Nolan's The Odyssey leads the Golden Globes, close to an all-time record 🧙"
+  tags: [golden globes, the odyssey, christopher nolan, awards, news]
+  sources:
+    - https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/
+    - https://www.foxla.com/news/2027-golden-globe-nominations
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GOLDEN GLOBES", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Awards season is here. The Golden Globe nominations are out, and one film is way out in front."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOLAN: 9", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Christopher Nolan's The Odyssey earned nine nominations, including Best Director for Nolan and Best Actor for Matt Damon."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BEEF: 5", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "On the TV side, the Netflix anthology series Beef leads the pack with five nominations."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "RECORD: 11", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Nine nominations ties The Odyssey with Barbie for the third most in Globes history. The record is still eleven, held by the film Nashville, from the nineteen seventies."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JANUARY 10", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The winners will be revealed on January tenth. Will The Odyssey sweep the night? Follow for more news from the wizard."
+
+- id: wizard-news-2027-movies
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The biggest movies coming in 2027, according to the release calendar 🧙"
+  tags: [2027 movies, star wars, shrek 5, minecraft movie, news]
+  sources:
+    - https://dexerto.com/tv-movies/2027-movies-release-calendar-all-new-films-3436106
+    - https://www.looper.com/2295476/most-anticipated-movies-2027/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2027", cue: 0.1, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Twenty twenty six is almost over. So here are some of the biggest movies coming next year, by the current calendar."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ZELDA + STAR WARS", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In spring, the live-action Legend of Zelda. Then in late May, Star Wars Starfighter."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPIDER-VERSE + SHREK", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "June looks huge. Beyond the Spider-Verse on June eighteenth, and Shrek Five at the end of the month."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MINECRAFT 2", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Then in July, A Minecraft Movie Squared, the sequel to the hit Minecraft movie, with Kirsten Dunst joining the cast as Alex."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DATES MAY MOVE", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Of course, release dates love to move, so some of these may shift. Which one are you most excited for? Follow for more news from the wizard."
+
+- id: wizard-news-tiktok-christmas-decor
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "TikTok decided how your Christmas should look this year. Searches went up 40 times 🧙"
+  tags: [tiktok, christmas, trends, decor, news]
+  sources:
+    - https://newsroom.tiktok.com/holidays-happen-on-tiktok-your-guide-to-the-2026-season?lang=en
+    - https://www.goodmorningamerica.com/shop/story/ralph-lauren-christmas-decor-trend-127599709
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "40x", cue: 0.1, y: 0.36, size: 230}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Did TikTok decorate your house this year? TikTok says searches for Christmas decorations in America jumped more than forty times in October and November."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOVEMBER 1ST", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Many creators started posting Christmas content on November first, the day after Halloween. Some started even earlier."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PLAID", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "One of the big looks was cosy, classic plaid, with horses and old-fashioned touches. People called it Ralph Lauren Christmas."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO-BAKE", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In the kitchen, TikTok predicted this would be the season of no-bake desserts. Less time at the oven, more time eating."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YOUR TREE?", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So, was your Christmas made by the algorithm? Tell the wizard what your tree looked like. Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
