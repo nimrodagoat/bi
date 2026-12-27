@@ -136,7 +136,7 @@
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "NEW RECORD", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Remember Jumanji Open World, opening on Christmas Day? It just broke a record."
+      say: "Remember Jumanji Open World, the movie opening on Christmas Day? Well, it just broke a box office record."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "$25.8 MILLION", cue: 0.1, y: 0.36, size: 150}
@@ -192,7 +192,7 @@
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "ROSALÍA: 9", cue: 0.1, y: 0.36, size: 170}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Rosalía follows with nine, and Olivia Rodrigo is among the artists with seven."
+      say: "Rosalía follows with nine, and Olivia Rodrigo is among four artists tied with seven each."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "FEB 7", cue: 0.1, y: 0.36, size: 210}
@@ -232,7 +232,7 @@
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "ZELDA REMAKE", cue: 0.1, y: 0.36, size: 160}
       wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "On Nintendo's Switch Two, the top seller in November was the Ocarina of Time remake."
+      say: "Over on Nintendo's Switch Two, the top seller in November was the brand new Ocarina of Time remake."
     - scene: whiteboard
       camera: {zoom: [1.0, 1.0], steady: true}
       big: {text: "DECEMBER?", cue: 0.1, y: 0.36, size: 180}
