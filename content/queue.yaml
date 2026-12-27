@@ -15,23 +15,23 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-news-tiktok-christmas-decor
+- id: wizard-news-harry-potter-premiere
   format: stickman
   style: whiteboard
-  backdrop: tent
+  backdrop: gameplay
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: TikTok decided how your Christmas should look this year. Searches went up 40 times 🧙
+  title: The Harry Potter TV series is finally here. And it has a ten-year plan 🧙
   tags:
-  - tiktok
-  - christmas
-  - trends
-  - decor
+  - harry potter
+  - hbo
+  - tv series
+  - hogwarts
   - news
   sources:
-  - https://newsroom.tiktok.com/holidays-happen-on-tiktok-your-guide-to-the-2026-season?lang=en
-  - https://www.goodmorningamerica.com/shop/story/ralph-lauren-christmas-decor-trend-127599709
+  - https://www.forbes.com/sites/erikkain/2026/12/23/harry-potter-hbo-max-release-date-time-episode-schedule/
+  - https://mugglenet.com/2026/12/where-to-watch-harry-potter-tv-series/
   shots:
   - scene: whiteboard
     camera:
@@ -40,17 +40,17 @@
       - 1.0
       steady: true
     big:
-      text: 40x
+      text: HARRY POTTER
       cue: 0.1
       y: 0.36
-      size: 230
+      size: 160
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: point
       point: 0.9
-    say: Did TikTok decorate your house this year? TikTok says searches for Christmas decorations in America jumped more than forty times in October and November.
+    say: A fellow wizard has arrived! The Harry Potter TV series from HBO premiered on Christmas Day.
   - scene: whiteboard
     camera:
       zoom:
@@ -58,7 +58,328 @@
       - 1.0
       steady: true
     big:
-      text: NOVEMBER 1ST
+      text: 2 EPISODES
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The first two episodes dropped at once, The Boy Who Lived and The Sorting Hat. One new episode follows every week.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 8 EPISODES
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: This first season has eight episodes, and the finale lands in early February.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 1 BOOK = 1 SEASON
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: The big idea? Each season adapts one book, with much more time for the details the films had to cut.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 7 BOOKS
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Seven books means seven seasons, so the young cast will grow up on screen, just like the readers did. Have you started watching? Follow for more news from the wizard.
+- id: wizard-news-wham-christmas-number-one
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: A 1984 song just won Christmas number one for a record third time 🧙
+  tags:
+  - wham
+  - last christmas
+  - christmas number one
+  - uk charts
+  - news
+  sources:
+  - https://www.thepinknews.com/2026/12/25/whams-last-christmas-is-christmas-number-one-10-years-to-the-day-since-george-michael-died/
+  - https://gsmglobalnews.com/article/d20261226-bfre16.html
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CHRISTMAS NO. 1
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The UK's Christmas number one has been revealed. And it's a song from nineteen eighty four.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: LAST CHRISTMAS
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Wham's Last Christmas took the crown. It beat the new version of Step Into Christmas by Elton John and CMAT, which came second.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 3 TIMES
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: It's the first song ever to be Christmas number one three times. It also won in twenty twenty three and twenty twenty four.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 39 YEARS LATE
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Funny thing is, when it first came out, Last Christmas never reached Christmas number one at all. It took almost forty years.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 10 YEARS
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: And this year's win came exactly ten years after singer George Michael died, on Christmas Day, twenty sixteen. Follow for more news from the wizard.
+- id: wizard-news-doomsday-billion
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: 'Avengers: Doomsday made a billion dollars in six days. One movie was faster 🧙'
+  tags:
+  - avengers doomsday
+  - box office
+  - billion
+  - marvel
+  - news
+  sources:
+  - https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/
+  - https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $1 BILLION
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Avengers Doomsday has crossed one billion dollars at the worldwide box office. It took just six days.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $47M MONDAY
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: On the way, it made about forty seven million dollars on a Monday in North America. The biggest Monday in history.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TIED 2ND
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Six days ties it with Spider-Man Brand New Day as the second fastest movie ever to a billion.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'ENDGAME: 5 DAYS'
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: The fastest? Avengers Endgame, which did it in just five days back in twenty nineteen.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $2.5 BILLION?
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Now the big question. Can it catch Brand New Day, which reached about two and a half billion? Do you think it will? Follow for more news from the wizard.
+- id: wizard-news-jumanji-christmas-record
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: Jumanji 3 broke a Christmas Day record that stood since 2009 🧙
+  tags:
+  - jumanji open world
+  - box office
+  - christmas
+  - dwayne johnson
+  - news
+  sources:
+  - https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million
+  - https://movieweb.com/jumanji-open-world-christmas-box-office-record/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NEW RECORD
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Remember Jumanji Open World, the movie opening on Christmas Day? Well, it just broke a box office record.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $25.8 MILLION
       cue: 0.1
       y: 0.36
       size: 150
@@ -68,7 +389,7 @@
       scale: 1.05
       pose: cast
       spell: true
-    say: Many creators started posting Christmas content on November first, the day after Halloween. Some started even earlier.
+    say: It made about twenty five point eight million dollars on Christmas Day in North America, including its Christmas Eve previews.
   - scene: whiteboard
     camera:
       zoom:
@@ -76,17 +397,17 @@
       - 1.0
       steady: true
     big:
-      text: PLAID
+      text: SHERLOCK, 2009
       cue: 0.1
       y: 0.36
-      size: 220
+      size: 140
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: point
       point: 0.9
-    say: One of the big looks was cosy, classic plaid, with horses and old-fashioned touches. People called it Ralph Lauren Christmas.
+    say: That's the biggest Christmas Day opening ever. The old record belonged to Sherlock Holmes, way back in twenty oh nine.
   - scene: whiteboard
     camera:
       zoom:
@@ -94,16 +415,16 @@
       - 1.0
       steady: true
     big:
-      text: NO-BAKE
+      text: STILL NO. 2
       cue: 0.1
       y: 0.36
-      size: 200
+      size: 170
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: idle
-    say: In the kitchen, TikTok predicted this would be the season of no-bake desserts. Less time at the oven, more time eating.
+    say: But here's the catch. It still came second that day. Avengers Doomsday made around forty million on the same Friday.
   - scene: whiteboard
     camera:
       zoom:
@@ -111,7 +432,225 @@
       - 1.0
       steady: true
     big:
-      text: YOUR TREE?
+      text: $50M WEEKEND?
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Sony expects around fifty million for the whole weekend. Did you see it over Christmas? Follow for more news from the wizard.
+- id: wizard-news-beyonce-100-grammys
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: Beyoncé just became the first artist ever with 100 Grammy nominations 🧙
+  tags:
+  - beyonce
+  - grammys
+  - raye
+  - music
+  - news
+  sources:
+  - https://www.cbsnews.com/news/grammy-awards-2027-nominations-list/
+  - https://www.ctvnews.ca/entertainment/article/raye-leads-2027-grammy-nominations-followed-by-rosalia-ella-langley-olivia-rodrigo-and-more/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: '100'
+      cue: 0.1
+      y: 0.36
+      size: 240
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: One hundred. That's how many Grammy nominations Beyoncé now has. No artist in history has ever reached that number.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    pictures:
+    - image:
+        search: Beyoncé performing Renaissance World Tour
+      x: 0.5
+      y: 0.37
+      w: 0.55
+      max_h: 0.36
+      cue: 0.1
+      label: Beyoncé
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Her hundredth came for Best R and B Solo Performance. In second place all time is her husband, Jay-Z, with eighty nine.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'RAYE: 11'
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: But this year's most nominated artist is British singer Raye, with eleven. That ties the record for a female artist in one year.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'ROSALÍA: 9'
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Rosalía follows with nine, and Olivia Rodrigo is among four artists tied with seven each.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FEB 7
+      cue: 0.1
+      y: 0.36
+      size: 210
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The winners will be revealed at the Grammys on February seventh. Who should win big? Follow for more news from the wizard.
+- id: wizard-news-gta6-best-seller
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: GTA 6 came out in November. It's already the best-selling game of 2026 🧙
+  tags:
+  - gta 6
+  - circana
+  - best-selling games
+  - gaming
+  - news
+  sources:
+  - https://www.ibtimes.com.au/gta-vi-tops-us-video-game-sales-2026-1881837
+  - https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NO. 1 OF 2026
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Grand Theft Auto Six only came out in November. And it's already the best selling game of the year in the United States.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BIGGEST LAUNCH
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The research firm Circana says its launch was the biggest in American history, by dollar sales.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NBA 2K27
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: In just weeks, it overtook NBA Two K Twenty Seven, which had led the year. Resident Evil Requiem is third.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ZELDA REMAKE
+      cue: 0.1
+      y: 0.36
+      size: 160
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Over on Nintendo's Switch Two, the top seller in November was the brand new Ocarina of Time remake.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DECEMBER?
       cue: 0.1
       y: 0.36
       size: 180
@@ -121,248 +660,7 @@
       scale: 1.05
       pose: shrug
     hold: 0.5
-    say: So, was your Christmas made by the algorithm? Tell the wizard what your tree looked like. Follow for more news from the wizard.
-- id: wizard-news-harry-potter-premiere
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "The Harry Potter TV series is finally here. And it has a ten-year plan 🧙"
-  tags: [harry potter, hbo, tv series, hogwarts, news]
-  sources:
-    - https://www.forbes.com/sites/erikkain/2026/12/23/harry-potter-hbo-max-release-date-time-episode-schedule/
-    - https://mugglenet.com/2026/12/where-to-watch-harry-potter-tv-series/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "HARRY POTTER", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "A fellow wizard has arrived! The Harry Potter TV series from HBO premiered on Christmas Day."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "2 EPISODES", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The first two episodes dropped at once, The Boy Who Lived and The Sorting Hat. One new episode follows every week."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "8 EPISODES", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "This first season has eight episodes, and the finale lands in early February."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "1 BOOK = 1 SEASON", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "The big idea? Each season adapts one book, with much more time for the details the films had to cut."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "7 BOOKS", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Seven books means seven seasons, so the young cast will grow up on screen, just like the readers did. Have you started watching? Follow for more news from the wizard."
-
-- id: wizard-news-wham-christmas-number-one
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "A 1984 song just won Christmas number one for a record third time 🧙"
-  tags: [wham, last christmas, christmas number one, uk charts, news]
-  sources:
-    - https://www.thepinknews.com/2026/12/25/whams-last-christmas-is-christmas-number-one-10-years-to-the-day-since-george-michael-died/
-    - https://gsmglobalnews.com/article/d20261226-bfre16.html
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CHRISTMAS NO. 1", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The UK's Christmas number one has been revealed. And it's a song from nineteen eighty four."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "LAST CHRISTMAS", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Wham's Last Christmas took the crown. It beat the new version of Step Into Christmas by Elton John and CMAT, which came second."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "3 TIMES", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "It's the first song ever to be Christmas number one three times. It also won in twenty twenty three and twenty twenty four."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "39 YEARS LATE", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Funny thing is, when it first came out, Last Christmas never reached Christmas number one at all. It took almost forty years."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "10 YEARS", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "And this year's win came exactly ten years after singer George Michael died, on Christmas Day, twenty sixteen. Follow for more news from the wizard."
-
-- id: wizard-news-doomsday-billion
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "Avengers: Doomsday made a billion dollars in six days. One movie was faster 🧙"
-  tags: [avengers doomsday, box office, billion, marvel, news]
-  sources:
-    - https://variety.com/2026/film/box-office/avengers-doomsday-1-billion-six-days-tying-spider-man-brand-new-day-record-1236981384/
-    - https://deadline.com/2026/12/box-office-avengers-doomsday-billion-monday-record-1237256529/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$1 BILLION", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Avengers Doomsday has crossed one billion dollars at the worldwide box office. It took just six days."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$47M MONDAY", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "On the way, it made about forty seven million dollars on a Monday in North America. The biggest Monday in history."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "TIED 2ND", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Six days ties it with Spider-Man Brand New Day as the second fastest movie ever to a billion."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ENDGAME: 5 DAYS", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "The fastest? Avengers Endgame, which did it in just five days back in twenty nineteen."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$2.5 BILLION?", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Now the big question. Can it catch Brand New Day, which reached about two and a half billion? Do you think it will? Follow for more news from the wizard."
-
-- id: wizard-news-jumanji-christmas-record
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "Jumanji 3 broke a Christmas Day record that stood since 2009 🧙"
-  tags: [jumanji open world, box office, christmas, dwayne johnson, news]
-  sources:
-    - https://www.the-numbers.com/news/262000830-Saturday-update-Jumanji-Open-World-sets-a-Christmas-Day-record-Avengers-Doomsday-heads-for-125-million
-    - https://movieweb.com/jumanji-open-world-christmas-box-office-record/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NEW RECORD", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Remember Jumanji Open World, the movie opening on Christmas Day? Well, it just broke a box office record."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$25.8 MILLION", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "It made about twenty five point eight million dollars on Christmas Day in North America, including its Christmas Eve previews."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SHERLOCK, 2009", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "That's the biggest Christmas Day opening ever. The old record belonged to Sherlock Holmes, way back in twenty oh nine."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "STILL NO. 2", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "But here's the catch. It still came second that day. Avengers Doomsday made around forty million on the same Friday."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$50M WEEKEND?", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Sony expects around fifty million for the whole weekend. Did you see it over Christmas? Follow for more news from the wizard."
-
-- id: wizard-news-beyonce-100-grammys
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "Beyoncé just became the first artist ever with 100 Grammy nominations 🧙"
-  tags: [beyonce, grammys, raye, music, news]
-  sources:
-    - https://www.cbsnews.com/news/grammy-awards-2027-nominations-list/
-    - https://www.ctvnews.ca/entertainment/article/raye-leads-2027-grammy-nominations-followed-by-rosalia-ella-langley-olivia-rodrigo-and-more/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "100", cue: 0.1, y: 0.36, size: 240}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "One hundred. That's how many Grammy nominations Beyoncé now has. No artist in history has ever reached that number."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      pictures:
-        - {image: {search: "Beyoncé performing Renaissance World Tour"}, x: 0.5, y: 0.37, w: 0.55, max_h: 0.36, cue: 0.1, label: "Beyoncé"}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Her hundredth came for Best R and B Solo Performance. In second place all time is her husband, Jay-Z, with eighty nine."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "RAYE: 11", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "But this year's most nominated artist is British singer Raye, with eleven. That ties the record for a female artist in one year."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ROSALÍA: 9", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Rosalía follows with nine, and Olivia Rodrigo is among four artists tied with seven each."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FEB 7", cue: 0.1, y: 0.36, size: 210}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The winners will be revealed at the Grammys on February seventh. Who should win big? Follow for more news from the wizard."
-
-- id: wizard-news-gta6-best-seller
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "GTA 6 came out in November. It's already the best-selling game of 2026 🧙"
-  tags: [gta 6, circana, best-selling games, gaming, news]
-  sources:
-    - https://www.ibtimes.com.au/gta-vi-tops-us-video-game-sales-2026-1881837
-    - https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NO. 1 OF 2026", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Grand Theft Auto Six only came out in November. And it's already the best selling game of the year in the United States."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BIGGEST LAUNCH", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The research firm Circana says its launch was the biggest in American history, by dollar sales."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NBA 2K27", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "In just weeks, it overtook NBA Two K Twenty Seven, which had led the year. Resident Evil Requiem is third."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ZELDA REMAKE", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Over on Nintendo's Switch Two, the top seller in November was the brand new Ocarina of Time remake."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DECEMBER?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The full year's list, with Christmas sales, comes in January. Can anything catch GTA? Follow for more news from the wizard."
-
+    say: The full year's list, with Christmas sales, comes in January. Can anything catch GTA? Follow for more news from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
