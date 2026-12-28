@@ -122,6 +122,246 @@
       pose: shrug
     hold: 0.5
     say: The full year's list, with Christmas sales, comes in January. Can anything catch GTA? Follow for more news from the wizard.
+- id: wizard-news-christmas-weekend-box-office
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Christmas weekend at the box office was the second biggest ever. Here's who won 🧙"
+  tags: [box office, avengers doomsday, jumanji, christmas, news]
+  sources:
+    - https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/
+    - https://www.goldderby.com/film/2026/jumanji-open-world-weekend-box-office-avengers-doomsday-werwulf-mr-irrelevant/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CHRISTMAS WEEKEND", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The Christmas weekend box office results are in, and it was huge. Around two hundred and seventy three million dollars in North America."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DOOMSDAY: $118M", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Avengers Doomsday stayed number one with about one hundred and eighteen million. One of the biggest second weekends ever."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JUMANJI: $56M", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Jumanji Open World came second with around fifty six million, after its record Christmas Day."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO. 2 OF 2026", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Doomsday has now passed The Odyssey to become the second biggest movie of the year in North America. Only Spider-Man Brand New Day is ahead."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2015 STILL WINS", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The catch? The biggest Christmas weekend ever is still twenty fifteen, the year Star Wars The Force Awakens came out. Follow for more news from the wizard."
+
+- id: wizard-news-harry-potter-uk-ratings
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Harry Potter's TV premiere pulled the biggest UK audience for HBO since Game of Thrones 🧙"
+  tags: [harry potter, hbo, tv ratings, game of thrones, news]
+  sources:
+    - https://deadline.com/2026/12/harry-potter-uk-rating-hbo-biggest-game-of-thrones-finale-1237258849/
+    - https://www.advanced-television.com/2026/12/26/data-2-7m-watch-harry-potter-premiere-on-hbo-max-in-uk/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2.7 MILLION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The first numbers are in for the new Harry Potter series. In the UK, around two point seven million people watched the first episode on Christmas Day."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GAME OF THRONES", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "That's the biggest UK audience for an HBO series since the final episode of Game of Thrones, back in twenty nineteen."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TOP 10", cue: 0.1, y: 0.36, size: 210}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's also the first show that you could only stream to make Britain's ten most watched programmes of the day. Usually that list belongs to the BBC and ITV."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "OVERNIGHT ONLY", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And those are only overnight figures. People catching up over the holidays will push the total higher."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "USA?", cue: 0.1, y: 0.36, size: 210}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "HBO hasn't shared its American numbers yet. Was it worth the wait? Follow for more news from the wizard."
+
+- id: wizard-news-new-years-rockin-eve
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Who's performing at New Year's Rockin' Eve 2027, and the one big first 🧙"
+  tags: [new years eve, times square, lainey wilson, ryan seacrest, news]
+  sources:
+    - https://www.laughingplace.com/disney-entertainment/dick-clark-new-years-rockin-eve-ryan-seacrest-2027-lainey-wilson/
+    - https://www.showbizjunkies.com/tv/dick-clarks-new-years-rockin-eve-2027-performers/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW YEAR'S EVE", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The countdown to twenty twenty seven is almost here. And the lineup for New Year's Rockin' Eve is set."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LAINEY WILSON", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Ryan Seacrest hosts from Times Square, with Rita Ora, and country star Lainey Wilson headlines the night in New York."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BOYZ II MEN", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Also on the list are Bebe Rexha, Becky G, Boyz Two Men, Brooks and Dunn and Chaka Khan, with more parties in Chicago and Las Vegas."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DISNEY+ TOO", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And here's the first. For the first time ever, the show streams live on Disney Plus at the same time as on ABC."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DEC 31, 8PM ET", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "It starts at eight in the evening Eastern time on the thirty first. Where will you watch the ball drop? Follow for more news from the wizard."
+
+- id: wizard-news-apple-music-song-of-year
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Spotify and Apple Music don't agree on the song of 2026 🧙"
+  tags: [apple music, ella langley, spotify, music charts, news]
+  sources:
+    - https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/30/apple-replay-is-here-whats-the-no-1-song-on-apple-musics-2026-songs-chart
+    - https://www.nbcwashington.com/entertainment/entertainment-news/apple-replay-2026-songs-artists-ella-langley-olivia-dean/4189227/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SONG OF 2026?", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "What was the biggest song of twenty twenty six? That depends on which app you ask."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CHOOSIN' TEXAS", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "On Apple Music, the number one song in the world this year was Choosin' Texas, by country singer Ella Langley."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GOLDEN: NO. 4", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Olivia Dean's Man I Need came second, Drake third, and at number four, Golden, from the animated movie K-Pop Demon Hunters."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPOTIFY: DJO", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "But on Spotify, the world's most streamed song was End of Beginning by Djo, a song from twenty twenty two."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YOUR PICK?", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So that is two big apps, and two completely different songs of the year. Which one was really yours? Follow for more news from the wizard."
+
+- id: wizard-news-mrbeast-subscribers
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "MrBeast is so far ahead on YouTube that second place isn't even close 🧙"
+  tags: [mrbeast, youtube, subscribers, creators, news]
+  sources:
+    - https://www.tubefilter.com/2026/12/21/top-50-most-subscribed-youtube-channels-worldwide-week-of-12-20-2026/
+    - https://www.soundstripe.com/blogs/most-subscribed-youtube-channels
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "520,000,000+", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "As twenty twenty six ends, one YouTube channel stands far above the rest. MrBeast, with more than five hundred and twenty million subscribers."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "T-SERIES: ~316M", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Second place is the Indian music label T-Series, with around three hundred and sixteen million. That's a gap of about two hundred million."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "+1M IN A WEEK", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "And he's still growing fast. Trackers say he gained around a million new subscribers in a single week this month."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "COCOMELON", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The other big grower that week? The kids' channel Cocomelon. Toddlers are a powerful force on YouTube."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PEWDIEPIE?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And remember PewDiePie, once number one? He dropped out of the top ten in twenty twenty five. Who's your favourite creator? Follow for more news from the wizard."
+
+- id: wizard-news-vrchat-new-years-eve
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Last New Year's Eve, almost 150,000 people partied together inside a video game 🧙"
+  tags: [vrchat, new years eve, virtual reality, gaming, news]
+  sources:
+    - https://uploadvr.com/vrchat-nye-user-record
+    - https://www.pcgamer.com/games/vr/eight-years-after-arriving-on-steam-vrchat-just-hit-a-new-peak-concurrent-player-count/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "VIRTUAL PARTY", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Where will you be on New Year's Eve? For a lot of people, the answer is inside a game called VRChat."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "~150,000", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Last New Year's Eve, nearly one hundred and fifty thousand people were in VRChat at the same moment. A new record for the game."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EVERY TIME ZONE", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Players hold virtual countdowns for every time zone, so the party rolls around the world for a whole day. The biggest crowd came for the American Central time countdown."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STEAM RECORD", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And the game keeps growing. Years after it launched, VRChat hit a new player record on Steam this year."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW RECORD?", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So will this New Year's Eve break the record again? Would you party in VR? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
