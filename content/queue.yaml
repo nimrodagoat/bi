@@ -15,23 +15,24 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-news-vrchat-new-years-eve
+- id: wizard-news-words-of-the-year
   format: stickman
   style: whiteboard
-  backdrop: tent
+  backdrop: gameplay
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: Last New Year's Eve, almost 150,000 people partied together inside a video game 🧙
+  title: The dictionaries picked their words of 2026. Almost all of them are about AI 🧙
   tags:
-  - vrchat
-  - new years eve
-  - virtual reality
-  - gaming
+  - word of the year
+  - dictionaries
+  - ai
+  - language
   - news
   sources:
-  - https://uploadvr.com/vrchat-nye-user-record
-  - https://www.pcgamer.com/games/vr/eight-years-after-arriving-on-steam-vrchat-just-hit-a-new-peak-concurrent-player-count/
+  - https://www.axios.com/2026/12/14/ai-human-words-of-the-year
+  - https://abc7ny.com/story/merriam-webster-declares-agency-word-year/20161034/
+  - https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/
   shots:
   - scene: whiteboard
     camera:
@@ -40,17 +41,17 @@
       - 1.0
       steady: true
     big:
-      text: VIRTUAL PARTY
+      text: WORD OF 2026
       cue: 0.1
       y: 0.36
-      size: 150
+      size: 160
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: point
       point: 0.9
-    say: Where will you be on New Year's Eve? For a lot of people, the answer is inside a game called VRChat.
+    say: Every year the big dictionaries choose a word of the year. This year, they share one obsession.
   - scene: whiteboard
     camera:
       zoom:
@@ -58,17 +59,17 @@
       - 1.0
       steady: true
     big:
-      text: ~150,000
+      text: SLOPAGANDA
       cue: 0.1
       y: 0.36
-      size: 190
+      size: 170
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: cast
       spell: true
-    say: Last New Year's Eve, nearly one hundred and fifty thousand people were in VRChat at the same moment. A new record for the game.
+    say: Oxford chose slopaganda. Low quality propaganda made with generative AI and spread all over the internet.
   - scene: whiteboard
     camera:
       zoom:
@@ -76,7 +77,7 @@
       - 1.0
       steady: true
     big:
-      text: EVERY TIME ZONE
+      text: AGENCY + HUMAN
       cue: 0.1
       y: 0.36
       size: 140
@@ -86,7 +87,7 @@
       scale: 1.05
       pose: point
       point: 0.9
-    say: Players hold virtual countdowns for every time zone, so the party rolls around the world for a whole day. The biggest crowd came for the American Central time countdown.
+    say: Merriam Webster picked agency, about people keeping control as AI gets more independent. And Cambridge simply chose the word human.
   - scene: whiteboard
     camera:
       zoom:
@@ -94,16 +95,16 @@
       - 1.0
       steady: true
     big:
-      text: STEAM RECORD
+      text: MOGGING
       cue: 0.1
       y: 0.36
-      size: 160
+      size: 200
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: idle
-    say: And the game keeps growing. Years after it launched, VRChat hit a new player record on Steam this year.
+    say: Collins went another way, with mogging, slang for outshining someone. Its use reportedly jumped over two hundred percent this year. Dictionary dot com picked maxxing.
   - scene: whiteboard
     camera:
       zoom:
@@ -111,58 +112,17 @@
       - 1.0
       steady: true
     big:
-      text: NEW RECORD?
+      text: YOUR WORD?
       cue: 0.1
       y: 0.36
-      size: 170
+      size: 180
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: shrug
     hold: 0.5
-    say: So will this New Year's Eve break the record again? Would you party in VR? Follow for more news from the wizard.
-- id: wizard-news-words-of-the-year
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "The dictionaries picked their words of 2026. Almost all of them are about AI 🧙"
-  tags: [word of the year, dictionaries, ai, language, news]
-  sources:
-    - https://www.axios.com/2026/12/14/ai-human-words-of-the-year
-    - https://abc7ny.com/story/merriam-webster-declares-agency-word-year/20161034/
-    - https://www.smithsonianmag.com/smart-news/the-2026-words-of-the-year-are-here-from-slopaganda-to-maxxing-the-choices-highlight-angst-in-the-age-of-ai-180989992/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WORD OF 2026", cue: 0.1, y: 0.36, size: 160}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Every year the big dictionaries choose a word of the year. This year, they share one obsession."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SLOPAGANDA", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Oxford chose slopaganda. Low quality propaganda made with generative AI and spread all over the internet."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "AGENCY + HUMAN", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Merriam Webster picked agency, about people keeping control as AI gets more independent. And Cambridge simply chose the word human."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MOGGING", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Collins went another way, with mogging, slang for outshining someone. Its use reportedly jumped over two hundred percent this year. Dictionary dot com picked maxxing."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "YOUR WORD?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So the language of twenty twenty six was mostly about machines, and staying human. What would your word of the year be? Follow for more news from the wizard."
-
+    say: So the language of twenty twenty six was mostly about machines, and staying human. What would your word of the year be? Follow for more news from the wizard.
 - id: wizard-news-youtube-top-creator
   format: stickman
   style: whiteboard
@@ -170,40 +130,107 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "After six years, MrBeast is no longer YouTube's top US creator of the year 🧙"
-  tags: [youtube, mrbeast, louisayy, creators, news]
+  title: After six years, MrBeast is no longer YouTube's top US creator of the year 🧙
+  tags:
+  - youtube
+  - mrbeast
+  - louisayy
+  - creators
+  - news
   sources:
-    - https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/
-    - https://ppc.land/mrbeast-loses-no-1-on-youtubes-us-creator-list-after-six-years/
-    - https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/
+  - https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/
+  - https://ppc.land/mrbeast-loses-no-1-on-youtubes-us-creator-list-after-six-years/
+  - https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NEW NO. 1", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "YouTube has revealed its top creators of twenty twenty six in America. And for the first time in six years, number one is not MrBeast."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "LOUISAYY", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The top spot went to creator LouisAyy. MrBeast dropped all the way to third."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WORLD CUP + GTA 6", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The biggest topics of the year? The FIFA World Cup, Grand Theft Auto Six, and the American midterm elections."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CHOOSIN' TEXAS", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "And topping the trending songs was Ella Langley's Choosin' Texas, the same song Apple Music crowned this year."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "STILL THE BIGGEST", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The catch? This list is about the year's trends, not size. MrBeast still has by far the most subscribers on the planet. Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NEW NO. 1
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: YouTube has revealed its top creators of twenty twenty six in America. And for the first time in six years, number one is not MrBeast.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: LOUISAYY
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The top spot went to creator LouisAyy. MrBeast dropped all the way to third.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: WORLD CUP + GTA 6
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The biggest topics of the year? The FIFA World Cup, Grand Theft Auto Six, and the American midterm elections.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CHOOSIN' TEXAS
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: And topping the trending songs was Ella Langley's Choosin' Texas, the same song Apple Music crowned this year.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: STILL THE BIGGEST
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The catch? This list is about the year's trends, not size. MrBeast still has by far the most subscribers on the planet. Follow for more news from the wizard.
 - id: wizard-news-ball-drop-facts
   format: stickman
   style: whiteboard
@@ -211,40 +238,107 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "The Times Square ball drop: 60 seconds, tons of confetti, and wishes from strangers 🧙"
-  tags: [new years eve, times square, ball drop, nyc, news]
+  title: 'The Times Square ball drop: 60 seconds, tons of confetti, and wishes from strangers 🧙'
+  tags:
+  - new years eve
+  - times square
+  - ball drop
+  - nyc
+  - news
   sources:
-    - https://www.timessquarenyc.org/nye/nye-history-times-square-ball
-    - https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/
-    - https://goodmorningamerica.com/culture/story/new-2026-nye-ball-times-square-128703344
+  - https://www.timessquarenyc.org/nye/nye-history-times-square-ball
+  - https://secretnyc.co/times-square-ball-drop-new-years-eve-guide-2027/
+  - https://goodmorningamerica.com/culture/story/new-2026-nye-ball-times-square-128703344
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "60 SECONDS", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "On New Year's Eve, a glowing ball will drop in Times Square. It starts at eleven fifty nine, and takes exactly sixty seconds to come down."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CONSTELLATION", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "This one is called the Constellation Ball. It's the ninth ball in the tradition's history, and the biggest one yet."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WISHES", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "At midnight, tons of confetti fall on the crowd. Mixed in are wishes that visitors wrote on a wishing wall. And it's thrown by hand, by volunteers."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "TWICE IN 2026", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Here's a twist. This year the ball dropped twice. Once on New Year's Eve, and again on July third, for America's two hundred and fiftieth birthday."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "YOUR WISH?", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So what would you write on a piece of confetti for twenty twenty seven? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 60 SECONDS
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: On New Year's Eve, a glowing ball will drop in Times Square. It starts at eleven fifty nine, and takes exactly sixty seconds to come down.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CONSTELLATION
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: This one is called the Constellation Ball. It's the ninth ball in the tradition's history, and the biggest one yet.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: WISHES
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: At midnight, tons of confetti fall on the crowd. Mixed in are wishes that visitors wrote on a wishing wall. And it's thrown by hand, by volunteers.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: TWICE IN 2026
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Here's a twist. This year the ball dropped twice. Once on New Year's Eve, and again on July third, for America's two hundred and fiftieth birthday.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: YOUR WISH?
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So what would you write on a piece of confetti for twenty twenty seven? Follow for more news from the wizard.
 - id: wizard-news-dune-second-weekend
   format: stickman
   style: whiteboard
@@ -252,39 +346,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Dune 3 got crushed by the Avengers. But it's quietly beating Dune 2 🧙"
-  tags: [dune part three, box office, timothee chalamet, movies, news]
+  title: Dune 3 got crushed by the Avengers. But it's quietly beating Dune 2 🧙
+  tags:
+  - dune part three
+  - box office
+  - timothee chalamet
+  - movies
+  - news
   sources:
-    - https://www.wral.com/news/ap/7b978-avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/
-    - https://www.koimoi.com/box-office/dune-3-north-america-box-office-where-does-it-stand-after-opening-week-in-comparison-to-dune-2/
+  - https://www.wral.com/news/ap/7b978-avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office/
+  - https://www.koimoi.com/box-office/dune-3-north-america-box-office-where-does-it-stand-after-opening-week-in-comparison-to-dune-2/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DUNE: PART THREE", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Dune Part Three had the bad luck of opening on the same weekend as Avengers Doomsday. So how is it doing?"
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$39 MILLION", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "Over Christmas weekend, it made about thirty nine million dollars in North America. That's around half its first weekend, and good for third place."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "~$350M WORLDWIDE", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Around the world, it's now close to three hundred and fifty million dollars."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BEATING DUNE 2", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "And here's the twist. After its first week, it was reportedly a few million dollars ahead of where Dune Part Two was at the same point."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "LONG RUN", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So it lost the battle with the Avengers, but it might still win the long run. Team Dune or team Avengers? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'DUNE: PART THREE'
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Dune Part Three had the bad luck of opening on the same weekend as Avengers Doomsday. So how is it doing?
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: $39 MILLION
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: Over Christmas weekend, it made about thirty nine million dollars in North America. That's around half its first weekend, and good for third place.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ~$350M WORLDWIDE
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Around the world, it's now close to three hundred and fifty million dollars.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BEATING DUNE 2
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: And here's the twist. After its first week, it was reportedly a few million dollars ahead of where Dune Part Two was at the same point.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: LONG RUN
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So it lost the battle with the Avengers, but it might still win the long run. Team Dune or team Avengers? Follow for more news from the wizard.
 - id: wizard-news-memes-of-2026
   format: stickman
   style: whiteboard
@@ -292,39 +453,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "The memes of 2026, including the secret Stranger Things finale that never came 🧙"
-  tags: [memes, 2026, viral, stranger things, news]
+  title: The memes of 2026, including the secret Stranger Things finale that never came 🧙
+  tags:
+  - memes
+  - 2026
+  - viral
+  - stranger things
+  - news
   sources:
-    - https://krdo.com/news/2026/12/19/23-memes-and-viral-moments-that-set-the-internet-on-fire-this-year/
-    - https://hyperallergic.com/the-memes-that-got-us-through-2026/
+  - https://krdo.com/news/2026/12/19/23-memes-and-viral-moments-that-set-the-internet-on-fire-this-year/
+  - https://hyperallergic.com/the-memes-that-got-us-through-2026/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "MEMES OF 2026", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Twenty twenty six is nearly over. So what were the memes that defined it?"
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "AI EVERYWHERE", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "According to CNN's year-end roundup, AI shaped memes more than ever. AI music, AI videos, and lots of people making fun of AI."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SPONGEBOB", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Old cartoons made a big comeback too. Reaction memes like Crazy Squidward and Geeked Patrick were everywhere."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CONFORMITY GATE", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "And then there was Conformity Gate. Some fans became convinced a secret real ending of Stranger Things would appear on Netflix on January seventh."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "IT NEVER CAME", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "January seventh came and went. There was no secret episode. What was your favourite meme of the year? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: MEMES OF 2026
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Twenty twenty six is nearly over. So what were the memes that defined it?
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: AI EVERYWHERE
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: According to CNN's year-end roundup, AI shaped memes more than ever. AI music, AI videos, and lots of people making fun of AI.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: SPONGEBOB
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Old cartoons made a big comeback too. Reaction memes like Crazy Squidward and Geeked Patrick were everywhere.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CONFORMITY GATE
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: And then there was Conformity Gate. Some fans became convinced a secret real ending of Stranger Things would appear on Netflix on January seventh.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: IT NEVER CAME
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: January seventh came and went. There was no secret episode. What was your favourite meme of the year? Follow for more news from the wizard.
 - id: wizard-news-minecraft-deep-freeze
   format: stickman
   style: whiteboard
@@ -332,39 +560,106 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Minecraft's last update of 2026 added ice caves and a zombie that throws ice 🧙"
-  tags: [minecraft, deep freeze, mojang, gaming, news]
+  title: Minecraft's last update of 2026 added ice caves and a zombie that throws ice 🧙
+  tags:
+  - minecraft
+  - deep freeze
+  - mojang
+  - gaming
+  - news
   sources:
-    - https://exputer.com/news/games/minecraft-deep-freeze-update-december-8/
-    - https://nintendoeverything.com/minecraft-26-70-deep-freeze-update-out-now-patch-notes-new-content-nintendo-switch-2-mouse-controls-more/
+  - https://exputer.com/news/games/minecraft-deep-freeze-update-december-8/
+  - https://nintendoeverything.com/minecraft-26-70-deep-freeze-update-out-now-patch-notes-new-content-nintendo-switch-2-mouse-controls-more/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DEEP FREEZE", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Minecraft players, did you catch the last big update of twenty twenty six? It's called Deep Freeze."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ICE CAVES", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "It adds frozen ice caves to explore, with icicles hanging from the ceiling and brittle ice that can crack under your feet."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FROSTBITE", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "And there's a new enemy. The Frostbite, a frozen zombie that can attack you from a distance by throwing balls of ice. Get hit, and you start freezing."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DROP 4 OF 4", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "It's the fourth and final game drop of the year. Mojang now releases a new drop roughly every three months, instead of one giant update."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "2027?", cue: 0.1, y: 0.36, size: 210}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So what should Minecraft add next year? Tell the wizard in the comments. Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DEEP FREEZE
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Minecraft players, did you catch the last big update of twenty twenty six? It's called Deep Freeze.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ICE CAVES
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: It adds frozen ice caves to explore, with icicles hanging from the ceiling and brittle ice that can crack under your feet.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: FROSTBITE
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: And there's a new enemy. The Frostbite, a frozen zombie that can attack you from a distance by throwing balls of ice. Get hit, and you start freezing.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DROP 4 OF 4
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: It's the fourth and final game drop of the year. Mojang now releases a new drop roughly every three months, instead of one giant update.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 2027?
+      cue: 0.1
+      y: 0.36
+      size: 210
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So what should Minecraft add next year? Tell the wizard in the comments. Follow for more news from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
