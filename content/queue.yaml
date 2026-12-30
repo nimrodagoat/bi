@@ -122,6 +122,248 @@
       pose: shrug
     hold: 0.5
     say: So what should Minecraft add next year? Tell the wizard in the comments. Follow for more news from the wizard.
+- id: wizard-news-first-last-2027
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The first place on Earth to reach 2027, and the last one, where nobody lives 🧙"
+  tags: [new year 2027, kiribati, sydney fireworks, time zones, news]
+  sources:
+    - https://www.mentalfloss.com/geography/cities/first-last-places-world-celebrate-new-year-s-2027
+    - https://www.remitly.com/blog/lifestyle-culture/new-year-around-the-world-who-celebrates-first/
+    - https://www.nsw.gov.au/visiting-and-exploring-nsw/nsw-events/new-years-eve-sydney
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FIRST TO 2027", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Who gets to twenty twenty seven first? A small island in the Pacific called Kiritimati, part of the country of Kiribati."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "10:00 UTC", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Its midnight comes at ten in the morning, world time, on New Year's Eve. That's five in the morning in New York."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW ZEALAND", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Next come places like Tonga, Samoa and New Zealand. Then Sydney lights up its harbour, with fireworks at nine and again at midnight."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "26 HOURS", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "From the first midnight to the very last, the new year takes about twenty six hours to travel around the planet."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NOBODY THERE", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And the last places? Baker Island and Howland Island, two tiny American islands where nobody lives. So no one is there to celebrate. Follow for more news from the wizard."
+
+- id: wizard-news-harry-potter-47-million
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Harry Potter just smashed HBO's record, by 18 million viewers 🧙"
+  tags: [harry potter, hbo max, record, house of the dragon, news]
+  sources:
+    - https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-episodes-1-2-ratings/
+    - https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record
+    - https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "46.8 MILLION", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The Harry Potter series has its first worldwide numbers. And they're enormous. Forty six point eight million viewers for episode one, in just three days."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "+18 MILLION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "That's HBO's biggest premiere ever. It beat the old record, held by House of the Dragon, by about eighteen million viewers."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "EPISODE 2: 43M", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Episode two wasn't far behind, with around forty three million. And HBO says the show brought record sign ups to HBO Max."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THEIR OWN COUNT", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "One catch. These numbers come from the company itself, combining TV ratings with its own streaming count, so they're hard to compare."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WEEKLY", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "New episodes now arrive every week until February. Which Hogwarts house are you in? Follow for more news from the wizard."
+
+- id: wizard-news-2026-box-office-year
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Six movies made a billion dollars in 2026. One made two and a half 🧙"
+  tags: [box office, 2026, spider-man, the odyssey, news]
+  sources:
+    - https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026
+    - https://www.justjared.com/2026/12/28/2026-billion-dollar-box-office-movies-ranked/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "6 BILLIONAIRES", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Twenty twenty six was a giant year at the cinema. Six different movies crossed one billion dollars worldwide."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$2.5 BILLION", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The king of the year was Spider-Man Brand New Day, with around two and a half billion dollars. The only movie of the year to pass two billion."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE ODYSSEY", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Christopher Nolan's The Odyssey made around one point eight billion. And Toy Story Five became the biggest Toy Story film ever."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DOOMSDAY: TOP 3", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Avengers Doomsday only came out this month, and it's already in the year's top three after just two weekends."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DISNEY: $6B", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And Disney became the first Hollywood studio to pass six billion dollars in a single year, reportedly. What was your movie of the year? Follow for more news from the wizard."
+
+- id: wizard-news-games-of-2027
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The biggest games coming in 2027, according to the release calendar 🧙"
+  tags: [2027 games, fable, pokemon, kingdom hearts, news]
+  sources:
+    - https://www.dexerto.com/gaming/2027-video-game-release-calendar-new-games-3435946/
+    - https://theloadout.com/most-anticipated-games-of-2027-12-confirmed-release-dates
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GAMES OF 2027", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Gamers, twenty twenty seven is almost here. So what are the biggest games on the way?"
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FABLE", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "In February, the new Fable, one of the most watched upcoming games on the lists. Also in February, a new Tomb Raider, Legacy of Atlantis."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "WINDS & WAVES", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Pokemon fans are waiting for Pokemon Winds and Waves, due sometime in twenty twenty seven. No exact date yet."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "KINGDOM HEARTS IV", cue: 0.1, y: 0.36, size: 120}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And Kingdom Hearts Four is aiming for late twenty twenty seven, after years of waiting."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GTA 6 PC?", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And the big rumour? A PC version of GTA Six early next year. Rockstar hasn't confirmed it, so don't get your hopes too high. What are you most excited for? Follow for more news from the wizard."
+
+- id: wizard-news-uk-christmas-tv
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Harry Potter vs the King: who won Christmas Day on UK TV? 🧙"
+  tags: [uk tv ratings, christmas, kings speech, harry potter, news]
+  sources:
+    - https://www.itv.com/news/2026-12-26/kings-speech-beats-harry-potter-to-top-christmas-day-ratings
+    - https://www.advanced-television.com/2026/12/26/bbc-dominates-xmas-day-2026-viewing/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CHRISTMAS TV", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Britain's Christmas Day TV ratings are in. And there was a new challenger this year, the Harry Potter series."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE KING", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "But the winner was, as usual, the King's Christmas speech, with several million viewers across the channels showing it."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MCINTYRE + STRICTLY", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Close behind came Michael McIntyre's Christmas Wheel and the Strictly Come Dancing Christmas special. The BBC took most of the top spots."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "POTTER: 8TH", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Harry Potter came eighth. Not bad at all for a show you can only stream. It's the first streaming-only show to make the day's top ten."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AUDIENCES DOWN", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The catch? Christmas TV audiences keep shrinking, as more people stream. Last year the King's speech drew almost seven million. What did you watch? Follow for more news from the wizard."
+
+- id: wizard-news-ps-plus-leaving-january
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Six games are leaving PlayStation Plus in January. Play them while you can 🧙"
+  tags: [playstation plus, ps5, resident evil village, gaming, news]
+  sources:
+    - https://pushsquare.com/news/2026/12/6-ps-plus-extra-game-removals-for-january-2027-confirmed
+    - https://comicbook.com/gaming/news/playstation-ps-plus-games-january-2027-removed/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LEAVING SOON", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "PlayStation players, a quick warning. Six games are leaving the PlayStation Plus Extra and Premium catalogue in January."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "RE VILLAGE", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The biggest name on the list is Resident Evil Village, the horror hit with the famously tall vampire lady."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO MORE HEROES 3", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Also leaving are No More Heroes Three, the puzzle game Tin Hearts, the detective story Tails Noir, and Omega Quintet."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JANUARY 19", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "They disappear from the catalogue on January nineteenth. So if one is on your list, now is the time to finish it."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW GAMES SOON", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "The good news? Sony usually reveals the new games for January very soon. Which one would you save? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
