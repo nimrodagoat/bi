@@ -122,6 +122,251 @@
       pose: shrug
     hold: 0.5
     say: The good news? Sony usually reveals the new games for January very soon. Which one would you save? Follow for more news from the wizard.
+- id: wizard-news-2026-recap
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "2026 in pop culture, in under a minute 🧙"
+  tags: [2026 recap, year in review, pop culture, gta 6, news]
+  sources:
+    - https://gamesbeat.com/grand-theft-auto-vi-sets-records-for-november-and-every-other-month-circana/
+    - https://www.the-numbers.com/box-office-records/worldwide/all-movies/cumulative/released-in-2026
+    - https://variety.com/2026/film/box-office/avengers-doomsday-box-office-opening-weekend-record-dune-3-debut-1236980530/
+    - https://abcnews.com/GMA/Culture/spotify-wrapped-2026-top-artists-songs/story?id=138579516
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GOODBYE 2026", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Twenty twenty six is almost over. So here's the wizard's year in pop culture, in under a minute."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GTA 6", cue: 0.1, y: 0.36, size: 220}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Grand Theft Auto Six finally arrived, with the biggest game launch in American history, and won Game of the Year."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SPIDER-MAN + AVENGERS", cue: 0.1, y: 0.36, size: 100}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "At the cinema, Spider-Man Brand New Day made around two and a half billion dollars. Then Avengers Doomsday had the biggest opening weekend ever."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAD BUNNY", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In music, Bad Bunny was the world's most streamed artist on Spotify for a fifth time. And the internet spent the whole year pretending it was twenty sixteen."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HELLO 2027", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "What was your biggest moment of twenty twenty six? Tell the wizard below. Follow for more news from the wizard."
+
+- id: wizard-news-doomsday-1-5-billion
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Avengers: Doomsday just passed $1.5 billion, in only two weekends 🧙"
+  tags: [avengers doomsday, box office, marvel, billion, news]
+  sources:
+    - https://www.khaleejtimes.com/entertainment/avengers-doomsday-worldwide-box-office-15-billion-christmas
+    - https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-passes-15-billion-worldwide-heres-how-much-it-will-likely-end-its-box-office-run-with-a231715
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$1.5 BILLION", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Avengers Doomsday keeps smashing through the box office. It has now made more than one and a half billion dollars around the world."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "2 WEEKENDS", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It did that in just two weekends. It stayed number one in North America over Christmas, even with Jumanji opening against it."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NO. 3 OF 2026", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Worldwide, it's already the third biggest movie of twenty twenty six, behind Spider-Man Brand New Day and The Odyssey."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "$2.25B+?", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "One early forecast says it could finish above two and a quarter billion. But that's a guess, not a result."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAD REVIEWS?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Remember, critics gave it Marvel's worst reviews. The audience clearly didn't care. Did you see it twice? Follow for more news from the wizard."
+
+- id: wizard-news-fortnite-record
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Fortnite just had its biggest day ever: around 19 million players at once 🧙"
+  tags: [fortnite, player record, epic games, gaming, news]
+  sources:
+    - https://beebom.com/fortnite-breaks-all-time-player-count-during-treasure-hours/
+    - https://orbit-games.com/gaming-news/fortnite-sets-new-record-with-19-4-million-players/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "19 MILLION", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Fortnite is nine years old, and it just had its biggest moment ever. Around nineteen million people playing at the same time."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "DECEMBER 5", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It happened on December fifth, as one chapter of the game ended with a huge live event, and the next began."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "OLD RECORD: 14.3M", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The old record was about fourteen point three million, set at a finale event in November twenty twenty four. So this beat it by miles."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TRACKERS SAY", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "One catch. These numbers come from fan trackers that watch the servers. Epic Games hasn't confirmed an official figure."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STILL ALIVE", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "So for anyone who said Fortnite was dying, the numbers say otherwise. Were you one of the nineteen million? Follow for more news from the wizard."
+
+- id: wizard-news-ps-plus-january-2027
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "PlayStation Plus is giving four games in January instead of three 🧙"
+  tags: [playstation plus, ghost of yotei, ps5, free games, news]
+  sources:
+    - https://www.gosugamers.net/entertainment/news/79645-playstation-plus-january-2027-monthly-games-include-ghost-of-yotei-legends-and-party-animals
+    - https://screenrant.com/playstation-plus-essential-free-games-january-2027/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "4 GAMES", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "PlayStation players, your January games are here. And this month there are four of them, one more than usual."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GHOST OF YŌTEI", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The headliner is Ghost of Yotei Legends. But careful, it's a separate standalone release, not the full Ghost of Yotei game."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "PARTY ANIMALS", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "You also get Party Animals, the chaotic fighting game with floppy animals, plus Kena Bridge of Spirits and Tails of Iron Two."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JAN 5 - FEB 1", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "You can claim them from January fifth to February first, on every PlayStation Plus tier."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "CLAIM DECEMBER!", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And don't forget December's games, including Tony Hawk's Pro Skater three plus four, before January fourth. Which one will you play first? Follow for more news from the wizard."
+
+- id: wizard-news-2027-dates
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "2027 is here. Five pop culture dates to put in your calendar 🧙"
+  tags: [2027, golden globes, super bowl, grammys, news]
+  sources:
+    - https://www.rollingstone.com/tv-movies/tv-movie-news/nikki-glaser-hosting-2027-golden-globes-1235528642/
+    - https://www.cbsnews.com/news/grammy-awards-2027-nominations-list/
+    - https://thescore.com/nfl/news/3636219/jay-z-to-headline-super-bowl-lxi-halftime-show
+    - https://www.laughingplace.com/disney-merchandise/beyond-spider-verse-trailer-record/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "HELLO 2027", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Twenty twenty seven is here, or nearly, depending on where you are. So here are five dates to put in your calendar."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JAN 10: GLOBES", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "January tenth, the Golden Globes, hosted by Nikki Glaser for the third year in a row."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FEB 7 + FEB 14", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "February seventh, the Grammys, where Beyonce already has her hundredth nomination. One week later, Jay-Z headlines the Super Bowl halftime show."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ZELDA, SPRING", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "In the spring, the live-action Legend of Zelda movie finally arrives in cinemas, about forty years after the very first game."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JUNE 18", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And on June eighteenth, Spider-Man Beyond the Spider-Verse. Happy new year from the wizard! Follow for more news from the wizard."
+
+- id: wizard-news-golden-globes-host
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "The first big awards show of 2027 is days away. Here's who's hosting and who's favourite 🧙"
+  tags: [golden globes, nikki glaser, the odyssey, awards, news]
+  sources:
+    - https://www.rollingstone.com/tv-movies/tv-movie-news/nikki-glaser-hosting-2027-golden-globes-1235528642/
+    - https://www.thewrap.com/industry-news/awards/nikki-glaser-returns-golden-globes-host-2027/
+    - https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "GOLDEN GLOBES", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Awards season starts in just a few days. The Golden Globes are on Sunday, January tenth, on CBS and Paramount Plus."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NIKKI GLASER x3", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "The host is comedian Nikki Glaser, for the third year in a row. Back in twenty twenty five, she became the first woman ever to host the Globes on her own."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE ODYSSEY: 9", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The film to beat is Christopher Nolan's The Odyssey, with nine nominations. On the TV side, the Netflix series Beef leads with five."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JOKES INCOMING", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Glaser is known for roasting the famous faces in the room, so expect a few stars to squirm in their seats."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YOUR PICK?", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Who do you think should win Best Picture? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
