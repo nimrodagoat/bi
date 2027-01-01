@@ -15,24 +15,23 @@
 #   tags          YouTube tags
 #   description   optional; generated from the script if missing
 
-- id: wizard-news-golden-globes-host
+- id: wizard-news-new-years-box-office
   format: stickman
   style: whiteboard
-  backdrop: tent
+  backdrop: gameplay
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: The first big awards show of 2027 is days away. Here's who's hosting and who's favourite 🧙
+  title: 'Can Avengers: Doomsday win the box office for a third weekend in a row? 🧙'
   tags:
-  - golden globes
-  - nikki glaser
-  - the odyssey
-  - awards
+  - box office
+  - avengers doomsday
+  - new year
+  - movies
   - news
   sources:
-  - https://www.rollingstone.com/tv-movies/tv-movie-news/nikki-glaser-hosting-2027-golden-globes-1235528642/
-  - https://www.thewrap.com/industry-news/awards/nikki-glaser-returns-golden-globes-host-2027/
-  - https://au.variety.com/2026/film/news/golden-globes-nominations-2027-the-odyssey-beef-43338/
+  - https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/
+  - https://www.the-numbers.com/news/262010830-Weekend-projections-Avengers-Doomsday-adds-118-million-Jumanji-Open-World-opens-to-56-million
   shots:
   - scene: whiteboard
     camera:
@@ -41,17 +40,17 @@
       - 1.0
       steady: true
     big:
-      text: GOLDEN GLOBES
+      text: WEEKEND 3
       cue: 0.1
       y: 0.36
-      size: 150
+      size: 190
     wizard:
       x: 0.5
       y: 0.93
       scale: 1.05
       pose: point
       point: 0.9
-    say: Awards season starts in just a few days. The Golden Globes are on Sunday, January tenth, on CBS and Paramount Plus.
+    say: It's the first box office weekend of twenty twenty seven. And the big question is, can Avengers Doomsday stay on top for a third weekend in a row?
   - scene: whiteboard
     camera:
       zoom:
@@ -59,7 +58,25 @@
       - 1.0
       steady: true
     big:
-      text: NIKKI GLASER x3
+      text: $50-60M?
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The trackers at Box Office Pro think so. They expect it to make somewhere around fifty to sixty million dollars in North America this weekend.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: JUMANJI + DUNE
       cue: 0.1
       y: 0.36
       size: 140
@@ -67,27 +84,9 @@
       x: 0.5
       y: 0.93
       scale: 1.05
-      pose: cast
-      spell: true
-    say: The host is comedian Nikki Glaser, for the third year in a row. Back in twenty twenty five, she became the first woman ever to host the Globes on her own.
-  - scene: whiteboard
-    camera:
-      zoom:
-      - 1.0
-      - 1.0
-      steady: true
-    big:
-      text: 'THE ODYSSEY: 9'
-      cue: 0.1
-      y: 0.36
-      size: 150
-    wizard:
-      x: 0.5
-      y: 0.93
-      scale: 1.05
       pose: point
       point: 0.9
-    say: The film to beat is Christopher Nolan's The Odyssey, with nine nominations. On the TV side, the Netflix series Beef leads with five.
+    say: The challengers are Jumanji Open World, which opened with around fifty six million over Christmas, and Dune Part Three.
   - scene: whiteboard
     camera:
       zoom:
@@ -95,7 +94,7 @@
       - 1.0
       steady: true
     big:
-      text: JOKES INCOMING
+      text: FORECAST MISS?
       cue: 0.1
       y: 0.36
       size: 140
@@ -104,7 +103,7 @@
       y: 0.93
       scale: 1.05
       pose: idle
-    say: Glaser is known for roasting the famous faces in the room, so expect a few stars to squirm in their seats.
+    say: But forecasts can miss. Over Christmas, the same trackers expected more from Doomsday than the hundred and eighteen million it actually made.
   - scene: whiteboard
     camera:
       zoom:
@@ -112,7 +111,329 @@
       - 1.0
       steady: true
     big:
-      text: YOUR PICK?
+      text: SUNDAY
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: We'll know the real numbers on Sunday. What are you seeing this weekend? Follow for more news from the wizard.
+- id: wizard-news-public-domain-2027
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: As of today, Dracula and Frankenstein belong to everyone 🧙
+  tags:
+  - public domain
+  - dracula
+  - frankenstein
+  - 1931
+  - news
+  sources:
+  - https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/
+  - https://copyrightlately.com/public-domain-2027/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: PUBLIC DOMAIN DAY
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Happy new year! And happy Public Domain Day. Every January first, a whole year of old works becomes free for anyone in America to use.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DRACULA + FRANKENSTEIN
+      cue: 0.1
+      y: 0.36
+      size: 100
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: This year it's works from nineteen thirty one. That includes two monster classics, the films Dracula and Frankenstein, with Bela Lugosi and Boris Karloff.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: THE LOOK
+      cue: 0.1
+      y: 0.36
+      size: 190
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The novels were already free. What's new is the famous movie look, like Karloff's flat headed monster.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: AS TIME GOES BY
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Songs like As Time Goes By and Minnie the Moocher join them, along with Charlie Chaplin's film City Lights, and the first Babar book.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: ONLY 1931 PLUTO
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The catch? It's only the nineteen thirty one versions. Even Disney's dog Pluto goes free, but only his nineteen thirty one look. Follow for more news from the wizard.
+- id: wizard-news-netflix-january-2027
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: The biggest things coming to Netflix in January 2027 🧙
+  tags:
+  - netflix
+  - january 2027
+  - 3 body problem
+  - streaming
+  - news
+  sources:
+  - https://tomsguide.com/entertainment/netflix/new-on-netflix-in-january-2027-5-best-movies-and-shows-to-stream-plus-full-release-list
+  - https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-in-january-2027/
+  - https://www.showbizjunkies.com/tv/netflix-january-2027-releases/
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'NETFLIX: JANUARY'
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: New year, new things to watch. Here's what's coming to Netflix this January, according to the release lists.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 3 BODY PROBLEM 2
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: The biggest one is season two of the mind-bending sci-fi series Three Body Problem, expected in the middle of January.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: BLUE EYE SAMURAI
+      cue: 0.1
+      y: 0.36
+      size: 130
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Animation fans get season two of Blue Eye Samurai. And Ginny and Georgia returns with season four later in the month.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DENZEL + PATTINSON
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: For movies, there's a heist thriller starring Denzel Washington and Robert Pattinson. And on January ninth, another live NFL game.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DATES MAY VARY
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: Exact dates can differ by country, so check the app. Which one are you watching first? Follow for more news from the wizard.
+- id: wizard-news-january-2027-games
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: January 2027 is already packed with new games. One day has six 🧙
+  tags:
+  - video games
+  - january 2027
+  - until dawn 2
+  - new releases
+  - news
+  sources:
+  - https://www.thereviewgeek.com/january-2027-game-releases/
+  - https://www.shacknews.com/article/150148/2027-video-games
+  shots:
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: JANUARY GAMES
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Gamers, your first month of twenty twenty seven is already looking busy. Here are some of the big ones on the calendar.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: JAN 15
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: On January fifteenth, Stranger Than Heaven, the new game from the studio behind Yakuza, and the free to play action game Ananta.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: JAN 28
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Then January twenty eighth is huge. Until Dawn Two on PlayStation Five, the cosy witch game Witchbrook, and Tropico Seven, all on the same day.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: REMAKES TOO
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: There are remakes too, like Arizona Sunshine on January twenty first.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DATES SLIP
       cue: 0.1
       y: 0.36
       size: 180
@@ -122,169 +443,7 @@
       scale: 1.05
       pose: shrug
     hold: 0.5
-    say: Who do you think should win Best Picture? Follow for more news from the wizard.
-
-- id: wizard-news-new-years-box-office
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "Can Avengers: Doomsday win the box office for a third weekend in a row? 🧙"
-  tags: [box office, avengers doomsday, new year, movies, news]
-  sources:
-    - https://www.boxofficepro.com/weekend-preview-doomsday-to-ring-in-the-new-year-on-top/
-    - https://www.the-numbers.com/news/262010830-Weekend-projections-Avengers-Doomsday-adds-118-million-Jumanji-Open-World-opens-to-56-million
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "WEEKEND 3", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "It's the first box office weekend of twenty twenty seven. And the big question is, can Avengers Doomsday stay on top for a third weekend in a row?"
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "$50-60M?", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The trackers at Box Office Pro think so. They expect it to make somewhere around fifty to sixty million dollars in North America this weekend."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "JUMANJI + DUNE", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The challengers are Jumanji Open World, which opened with around fifty six million over Christmas, and Dune Part Three."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FORECAST MISS?", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "But forecasts can miss. Over Christmas, the same trackers expected more from Doomsday than the hundred and eighteen million it actually made."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SUNDAY", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "We'll know the real numbers on Sunday. What are you seeing this weekend? Follow for more news from the wizard."
-
-- id: wizard-news-public-domain-2027
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "As of today, Dracula and Frankenstein belong to everyone 🧙"
-  tags: [public domain, dracula, frankenstein, 1931, news]
-  sources:
-    - https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/
-    - https://copyrightlately.com/public-domain-2027/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "PUBLIC DOMAIN DAY", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Happy new year! And happy Public Domain Day. Every January first, a whole year of old works becomes free for anyone in America to use."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DRACULA + FRANKENSTEIN", cue: 0.1, y: 0.36, size: 100}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "This year it's works from nineteen thirty one. That includes two monster classics, the films Dracula and Frankenstein, with Bela Lugosi and Boris Karloff."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "THE LOOK", cue: 0.1, y: 0.36, size: 190}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The novels were already free. What's new is the famous movie look, like Karloff's flat headed monster."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "AS TIME GOES BY", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Songs like As Time Goes By and Minnie the Moocher join them, along with Charlie Chaplin's film City Lights, and the first Babar book."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "ONLY 1931 PLUTO", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The catch? It's only the nineteen thirty one versions. Even Disney's dog Pluto goes free, but only his nineteen thirty one look. Follow for more news from the wizard."
-
-- id: wizard-news-netflix-january-2027
-  format: stickman
-  style: whiteboard
-  backdrop: gameplay
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "The biggest things coming to Netflix in January 2027 🧙"
-  tags: [netflix, january 2027, 3 body problem, streaming, news]
-  sources:
-    - https://tomsguide.com/entertainment/netflix/new-on-netflix-in-january-2027-5-best-movies-and-shows-to-stream-plus-full-release-list
-    - https://www.whats-on-netflix.com/coming-soon/whats-coming-to-netflix-in-january-2027/
-    - https://www.showbizjunkies.com/tv/netflix-january-2027-releases/
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NETFLIX: JANUARY", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "New year, new things to watch. Here's what's coming to Netflix this January, according to the release lists."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "3 BODY PROBLEM 2", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "The biggest one is season two of the mind-bending sci-fi series Three Body Problem, expected in the middle of January."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "BLUE EYE SAMURAI", cue: 0.1, y: 0.36, size: 130}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Animation fans get season two of Blue Eye Samurai. And Ginny and Georgia returns with season four later in the month."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DENZEL + PATTINSON", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "For movies, there's a heist thriller starring Denzel Washington and Robert Pattinson. And on January ninth, another live NFL game."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DATES MAY VARY", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Exact dates can differ by country, so check the app. Which one are you watching first? Follow for more news from the wizard."
-
-- id: wizard-news-january-2027-games
-  format: stickman
-  style: whiteboard
-  backdrop: tent
-  narrator: wizard
-  series: THE WIZARD'S NEWS
-  day: 1
-  title: "January 2027 is already packed with new games. One day has six 🧙"
-  tags: [video games, january 2027, until dawn 2, new releases, news]
-  sources:
-    - https://www.thereviewgeek.com/january-2027-game-releases/
-    - https://www.shacknews.com/article/150148/2027-video-games
-  shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "JANUARY GAMES", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Gamers, your first month of twenty twenty seven is already looking busy. Here are some of the big ones on the calendar."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "JAN 15", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "On January fifteenth, Stranger Than Heaven, the new game from the studio behind Yakuza, and the free to play action game Ananta."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "JAN 28", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Then January twenty eighth is huge. Until Dawn Two on PlayStation Five, the cosy witch game Witchbrook, and Tropico Seven, all on the same day."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "REMAKES TOO", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "There are remakes too, like Arizona Sunshine on January twenty first."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DATES SLIP", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "Of course, game dates love to slip, so some of these may move. Which one are you buying? Follow for more news from the wizard."
-
+    say: Of course, game dates love to slip, so some of these may move. Which one are you buying? Follow for more news from the wizard.
 - id: wizard-news-ces-2027
   format: stickman
   style: whiteboard
@@ -292,40 +451,107 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "The world's biggest tech show turns 60 next week. Expect robots 🧙"
-  tags: [ces 2027, tech, robots, ai, news]
+  title: The world's biggest tech show turns 60 next week. Expect robots 🧙
+  tags:
+  - ces 2027
+  - tech
+  - robots
+  - ai
+  - news
   sources:
-    - https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio
-    - https://www.pcquest.com/tech-trends/ces-2027-the-biggest-tech-show-focuses-on-ai-and-robotics-big-reveals-and-an-india-angle-12936199
-    - https://wifihifi.com/ces-2027-a-preview-of-whats-to-come-for-the-60th-anniversary-event/
+  - https://audioxpress.com/news/ces-returns-january-with-ai-connected-mobility-and-new-opportunities-for-audio
+  - https://www.pcquest.com/tech-trends/ces-2027-the-biggest-tech-show-focuses-on-ai-and-robotics-big-reveals-and-an-india-angle-12936199
+  - https://wifihifi.com/ces-2027-a-preview-of-whats-to-come-for-the-60th-anniversary-event/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "CES 2027", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "Next week, the tech world heads to Las Vegas for CES, the biggest gadget show on the planet. It runs from January sixth to ninth."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "60 YEARS", cue: 0.1, y: 0.36, size: 200}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "This year is a big one. The show started in nineteen sixty seven, so this is its sixtieth anniversary."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "AI + ROBOTS", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The big themes? AI that can actually do tasks for you, and robots built for real jobs. Samsung is even rumoured to be considering its first humanoid robot."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "SMART RINGS", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "Health gadgets should be everywhere too, like smart rings and new ways to track blood pressure."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "NO TICKETS", cue: 0.1, y: 0.36, size: 180}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "The catch? You can't buy a ticket. CES is for the tech industry only. What gadget do you want to see? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: CES 2027
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: Next week, the tech world heads to Las Vegas for CES, the biggest gadget show on the planet. It runs from January sixth to ninth.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 60 YEARS
+      cue: 0.1
+      y: 0.36
+      size: 200
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: This year is a big one. The show started in nineteen sixty seven, so this is its sixtieth anniversary.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: AI + ROBOTS
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The big themes? AI that can actually do tasks for you, and robots built for real jobs. Samsung is even rumoured to be considering its first humanoid robot.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: SMART RINGS
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: Health gadgets should be everywhere too, like smart rings and new ways to track blood pressure.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: NO TICKETS
+      cue: 0.1
+      y: 0.36
+      size: 180
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: The catch? You can't buy a ticket. CES is for the tech industry only. What gadget do you want to see? Follow for more news from the wizard.
 - id: wizard-news-last-chance-deals
   format: stickman
   style: whiteboard
@@ -333,41 +559,108 @@
   narrator: wizard
   series: THE WIZARD'S NEWS
   day: 1
-  title: "Last chance: four gaming deals that end in the next week 🧙"
-  tags: [steam sale, ps plus, fortnite, deals, news]
+  title: 'Last chance: four gaming deals that end in the next week 🧙'
+  tags:
+  - steam sale
+  - ps plus
+  - fortnite
+  - deals
+  - news
   sources:
-    - https://www.pcgamer.com/games/steam-winter-sale-2026-live/
-    - https://www.player.one/steam-winter-sale-2026-starts-december-17-discounts-steam-awards-voting-164873
-    - https://www.gosugamers.net/entertainment/news/79645-playstation-plus-january-2027-monthly-games-include-ghost-of-yotei-legends-and-party-animals
-    - https://www.cgmagonline.com/news/fortnite-winterfest-2026/
+  - https://www.pcgamer.com/games/steam-winter-sale-2026-live/
+  - https://www.player.one/steam-winter-sale-2026-starts-december-17-discounts-steam-awards-voting-164873
+  - https://www.gosugamers.net/entertainment/news/79645-playstation-plus-january-2027-monthly-games-include-ghost-of-yotei-legends-and-party-animals
+  - https://www.cgmagonline.com/news/fortnite-winterfest-2026/
   shots:
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "LAST CHANCE", cue: 0.1, y: 0.36, size: 170}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "The holidays are ending, and so are some of the best gaming deals. Here's your last chance list."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "STEAM AWARDS: JAN 2", cue: 0.1, y: 0.36, size: 120}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
-      say: "First, voting in the Steam Awards closes on January second. Then the Steam Winter Sale itself ends on January fourth."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "PS PLUS: JAN 4", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
-      say: "PlayStation Plus members, December's games, like Tony Hawk's Pro Skater three plus four, can only be claimed until January fourth."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "FORTNITE: JAN 8", cue: 0.1, y: 0.36, size: 140}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
-      say: "And in Fortnite, Winterfest and all of its free presents are set to end around January eighth."
-    - scene: whiteboard
-      camera: {zoom: [1.0, 1.0], steady: true}
-      big: {text: "DON'T MISS OUT", cue: 0.1, y: 0.36, size: 150}
-      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
-      hold: 0.5
-      say: "So grab them while you still can, before the holiday magic wears off. Which deal are you getting? Follow for more news from the wizard."
-
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: LAST CHANCE
+      cue: 0.1
+      y: 0.36
+      size: 170
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: The holidays are ending, and so are some of the best gaming deals. Here's your last chance list.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'STEAM AWARDS: JAN 2'
+      cue: 0.1
+      y: 0.36
+      size: 120
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: cast
+      spell: true
+    say: First, voting in the Steam Awards closes on January second. Then the Steam Winter Sale itself ends on January fourth.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'PS PLUS: JAN 4'
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: point
+      point: 0.9
+    say: PlayStation Plus members, December's games, like Tony Hawk's Pro Skater three plus four, can only be claimed until January fourth.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: 'FORTNITE: JAN 8'
+      cue: 0.1
+      y: 0.36
+      size: 140
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: idle
+    say: And in Fortnite, Winterfest and all of its free presents are set to end around January eighth.
+  - scene: whiteboard
+    camera:
+      zoom:
+      - 1.0
+      - 1.0
+      steady: true
+    big:
+      text: DON'T MISS OUT
+      cue: 0.1
+      y: 0.36
+      size: 150
+    wizard:
+      x: 0.5
+      y: 0.93
+      scale: 1.05
+      pose: shrug
+    hold: 0.5
+    say: So grab them while you still can, before the holiday magic wears off. Which deal are you getting? Follow for more news from the wizard.
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
