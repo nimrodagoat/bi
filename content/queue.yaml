@@ -124,6 +124,247 @@
       pose: shrug
     hold: 0.5
     say: So grab them while you still can, before the holiday magic wears off. Which deal are you getting? Follow for more news from the wizard.
+- id: wizard-news-netflix-christmas-nfl-record
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Netflix's Christmas football game beat a record that stood since 1989 🧙"
+  tags: [netflix, nfl, christmas, bills, news]
+  sources:
+    - https://abcnews.com/Sports/wireStory/bills-christmas-day-win-draws-36m-us-viewers-139270450
+    - https://www.thewrap.com/media-platforms/tv/netflix-nfl-christmas-gameday-ratings-2026/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "36 MILLION", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The numbers are in for Christmas football on Netflix, and they're historic. The Bills against the Broncos averaged thirty six million viewers in America."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SINCE 1989", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "That makes it the most watched NFL game ever played on Christmas Day. The old record was from nineteen eighty nine."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MOST STREAMED", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's also the most streamed NFL game in history. At its peak in the fourth quarter, nearly forty two million people were watching."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BILLS WIN 24-20", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Buffalo won it twenty four to twenty. And the earlier game, Packers against Bears, drew around thirty million too."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "40M WORLDWIDE", cue: 0.1, y: 0.36, size: 150}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Around the world, the Bills game averaged nearly forty million viewers. That's a lot of people watching football on the couch at Christmas. Follow for more news from the wizard."
+
+- id: wizard-news-january-tv-2027
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Baywatch is back, and four more big TV returns this January 🧙"
+  tags: [tv premieres, baywatch, the pitt, ahsoka, news]
+  sources:
+    - https://www.cinemablend.com/television/2027-tv-premiere-date-schedule-network-streaming-series
+    - https://www.tvline.com/2350915/january-2027-tv-schedule-what-to-watch-printable-calendar-premieres-finales-streaming-list/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JANUARY TV", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The holidays are over, and TV is coming back in a big way this January. Here's what's on the way."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BAYWATCH: JAN 6", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Yes, really. A brand new Baywatch arrives on Fox on January sixth. The red swimsuits are back."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "THE PITT 3", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The next day, the hit hospital drama The Pitt returns for season three on HBO Max, with fifteen episodes, one a week."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "AHSOKA 2", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Star Wars fans get season two of Ahsoka on Disney Plus on January twentieth. And High Potential is back on ABC on the fifth."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "TOO MUCH TV?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Add Three Body Problem on Netflix, and that's a busy month for your couch. Which one are you watching? Follow for more news from the wizard."
+
+- id: wizard-news-vrchat-steam-record
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "An anime concert just gave a 10-year-old game its biggest day ever on Steam 🧙"
+  tags: [vrchat, steam, virtual concert, gaming, news]
+  sources:
+    - https://www.pcgamer.com/games/vr/vrchat-hits-a-new-all-time-concurrent-player-count-peak-on-steam-for-the-holidays-nearly-a-decade-after-release/
+    - https://www.invenglobal.com/articles/30519/vrchat-hits-a-record-89979-steam-players-over-christmas
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NEW RECORD", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "VRChat came to Steam almost ten years ago. And over Christmas, it just had its biggest moment ever on Steam."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "89,979", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "On December twenty sixth, eighty nine thousand, nine hundred and seventy nine people were in it at once on Steam."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "A CONCERT", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The reason? A virtual concert by the anime character Kaguya, held right inside the game."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "21 SHORT", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "The funny part? It missed ninety thousand by just twenty one players. So close."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "160,000", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "And counting every headset and platform, VRChat has had nearly one hundred and sixty thousand people at once before. Would you go to a concert in VR? Follow for more news from the wizard."
+
+- id: wizard-news-super-bowl-pregame
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Mariah Carey will sing the Super Bowl anthem, 25 years after the last time 🧙"
+  tags: [super bowl, mariah carey, national anthem, alicia keys, news]
+  sources:
+    - https://www.cleveland19.com/2026/12/08/mariah-carey-will-sing-national-anthem-super-bowl-lxi/
+    - https://goodmorningamerica.com/culture/story/alicia-keys-headline-super-bowl-lxi-pregame-show-138572301
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "SUPER BOWL LXI", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The Super Bowl is six weeks away, and the pregame lineup is stacked."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MARIAH CAREY", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "Mariah Carey will sing the national anthem. The last time she sang it at a Super Bowl was twenty five years ago."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LEGEND + WILSON", cue: 0.1, y: 0.36, size: 140}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "John Legend will perform Lift Every Voice and Sing, and country star Lainey Wilson will sing America the Beautiful."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "ALICIA KEYS", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "Alicia Keys opens the show with the opening ceremony. Then at halftime, as we know, it's Jay-Z."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "FEBRUARY 14", cue: 0.1, y: 0.36, size: 170}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "It all happens on February fourteenth, at SoFi Stadium near Los Angeles. A Valentine's Day Super Bowl. Who are you most excited to see? Follow for more news from the wizard."
+
+- id: wizard-news-children-of-blood-and-bone
+  format: stickman
+  style: whiteboard
+  backdrop: gameplay
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "One of the biggest fantasy books of the decade hits cinemas this month 🧙"
+  tags: [children of blood and bone, movies, fantasy, january 2027, news]
+  sources:
+    - https://ca.news.yahoo.com/children-blood-bone-movie-cast-131426205.html
+    - https://nerdist.com/article/children-of-blood-and-bone-movie-cast-list-release-date/
+    - https://www.boxofficemojo.com/title/tt6779038/credits/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "JANUARY 15", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "A fellow magic story is coming to cinemas. Children of Blood and Bone opens on January fifteenth, including in IMAX."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "BESTSELLER", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "It's based on the bestselling fantasy novel by Tomi Adeyemi, about a young woman fighting to bring magic back to her land."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "STAR CAST", cue: 0.1, y: 0.36, size: 190}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "The cast is huge. Thuso Mbedu leads, with Idris Elba, Viola Davis, Cynthia Erivo and Chiwetel Ejiofor."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "LONG WEEKEND", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "It's directed by Gina Prince Bythewood, who made The Woman King, and it opens on the long Martin Luther King Day weekend in America."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "YEARS IN THE MAKING", cue: 0.1, y: 0.36, size: 110}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "Fans have waited years for this adaptation. Filming finished back in twenty twenty five. Have you read the book? Follow for more news from the wizard."
+
+- id: wizard-news-metroid-direct
+  format: stickman
+  style: whiteboard
+  backdrop: tent
+  narrator: wizard
+  series: THE WIZARD'S NEWS
+  day: 1
+  title: "Nintendo's first big show of 2027 is next week, and it's all about one game 🧙"
+  tags: [nintendo direct, metroid, switch 2, gaming, news]
+  sources:
+    - https://www.shacknews.com/article/151681/metroid-ravenous-direct-2027
+    - https://comicbook.com/gaming/news/nintendo-direct-january-2027-metroid-ravenous/
+  shots:
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "NINTENDO DIRECT", cue: 0.1, y: 0.36, size: 130}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "Nintendo fans, mark your calendars. The first Nintendo Direct of twenty twenty seven is on January seventh."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "METROID", cue: 0.1, y: 0.36, size: 200}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: cast, spell: true}
+      say: "But it's not a normal Direct. The whole show is about one game, Metroid Ravenous."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "15 MINUTES", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: point, point: 0.9}
+      say: "It's about fifteen minutes long, starting at nine in the morning Eastern time, six Pacific."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "OUT JAN 28", cue: 0.1, y: 0.36, size: 180}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: idle}
+      say: "And you won't wait long to play it. Metroid Ravenous launches on Switch Two on January twenty eighth, Nintendo's first big game of the year."
+    - scene: whiteboard
+      camera: {zoom: [1.0, 1.0], steady: true}
+      big: {text: "MORE DIRECTS?", cue: 0.1, y: 0.36, size: 160}
+      wizard: {x: 0.5, y: 0.93, scale: 1.05, pose: shrug}
+      hold: 0.5
+      say: "A full Nintendo Direct with lots of games hasn't been announced yet. What game do you want Nintendo to show next? Follow for more news from the wizard."
+
 - id: grandpa-hearing-aid-bluetooth
   title: My grandpa's hearing aids connected to MY phone 🎧
   contact: Grandpa
